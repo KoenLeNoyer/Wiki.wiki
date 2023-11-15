@@ -32,7 +32,7 @@ Pour chaque erreur, il faut choisir une action. Sous `Gestion d'erreurs` > `Acti
 
 
 # Contrôle général de la fiche patient
-Pour chaque erreur : ouvre la fiche du patient ´méthode avancé: ctrl + click gauche sur nom dans la liste des erreurs´
+Pour chaque erreur : ouvre la fiche du patient `méthode avancé: ctrl + click gauche sur nom dans la liste des erreurs`
 
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/4b447c23-e6cd-428e-ae6a-f3cfb9e28896) 'gestion administrative' : contrôle si patient encore inscrit dans ta MM. 
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/b4111824-60c2-48c0-8564-a9e873d3b560) 'Historique de facturations' : vérifie si mutuelle, CT ou AFF a changé
