@@ -51,7 +51,11 @@ Si le dossier est refusé de nouveau le mois après :
 - [[Facturation Forfait - contactez les mutuelles]] 
 
 # Changement de donnée
-Si la mutuelle, la code titulaire ou le numéro d'affiliation (AFF) a changé: souvent après la mise à jour des membres ou après faire une mise à jour manuellement dans l'onglet historique de l'assurabilité, Beoogo aura déjà les bonnes données et il faut simplement faire `Gestion d'erreurs` > `Actions` > :x: refusé (à refacturer)
+Quand la mutuelle, la code titulaire ou le numéro d'affiliation (AFF) a changé:
+
+souvent après la mise à jour des membres ou après faire une mise à jour manuellement dans l'onglet historique de l'assurabilité, Beoogo aura déjà les bonnes données. 
+
+Alors il faut simplement faire `Gestion d'erreurs` > `Actions` > :x: refusé (à refacturer)
 
 # Erreurs
 ## Changement Code Titulaire (CT) ou Hospitalisation et pas d'influence sur facturation
