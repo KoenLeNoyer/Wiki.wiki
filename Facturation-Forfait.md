@@ -2,7 +2,12 @@
 
 # Etapes
 
-## A. Traitement des erreurs dans la facturation du mois précédent
+## A. Traitement des erreurs (refus)
+Avant d'envoyer une nouvelle facturation, il faut toujours avoir traité les erreurs dans la facturation précédente. Vous pouvez le faire avant le début du mois, mais il y a beaucoup de choses qui changent dans les dossiers chez les mutuelles sur le premier jour du mois. Donc, vous pouvez aussi le faire après le mis à jour des membres. Souvent des dossiers seront dans les erreurs et le retour des mis à jour des membres. 
+
+[[Facturation Forfait: Traitement des erreurs (refus)]]
+
+
 
 ## B. mis à jour des membres
 Au début du mois, nous allons synchroniser les données d'assurabilité (mutuelle, AFF, code titulaire etc) de MyCareNet vers Beoogo. Cela va fortement diminuer le nombre de refus dans la prochaine facturation. Sinon, chaque patient qui changeait de mutuelle ou même seulement code titulaire serait refusé.
