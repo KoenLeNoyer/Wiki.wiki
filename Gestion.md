@@ -6,6 +6,7 @@
 
 ## Subsides
 - [[COCOF]]
+- [[COCOM]]
 - [[ACS]]
 - [[Maribel]] et [[IFIC]]
 - [[Impulseo II]]
