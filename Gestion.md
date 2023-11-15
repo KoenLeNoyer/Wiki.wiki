@@ -1,4 +1,5 @@
 ## Finances
+
 ## Facturation
 - [[Facturation Forfait]]
 - [[Facturation AMU]]
@@ -13,7 +14,9 @@
 - [[Réduire et compenser]]
 - [[Innoviris]]
 - [[Roi Baudouin]]
+
 ## Personel
+
 ## Maintenance
 - [[IT]]
 - [[Bâtiment]]
