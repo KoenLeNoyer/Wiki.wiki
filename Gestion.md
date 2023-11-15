@@ -5,6 +5,13 @@
 - [[Facturation AMU]]
 - [[Facturation Assurances]]
 
+## Personel
+
+## Maintenance
+- [[IT]]
+- [[Bâtiment]]
+- [[co-pro]]
+
 ## Subsides
 - [[COCOF]]
 - [[COCOM]]
@@ -14,10 +21,3 @@
 - [[Réduire et compenser]]
 - [[Innoviris]]
 - [[Roi Baudouin]]
-
-## Personel
-
-## Maintenance
-- [[IT]]
-- [[Bâtiment]]
-- [[co-pro]]
