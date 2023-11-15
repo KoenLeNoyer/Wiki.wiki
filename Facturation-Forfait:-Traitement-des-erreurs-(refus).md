@@ -1,3 +1,5 @@
+❗ pour facturation en Beoogo
+
 # intro
 Avant d'envoyer une nouvelle facturation, il faut toujours avoir traité les erreurs dans la facturation précédente. Vous pouvez le faire avant le début du mois, mais il y a beaucoup de choses qui changent dans les dossiers chez les mutuelles sur le premier jour du mois. Donc, vous pouvez aussi le faire après le mis à jour des membres. 
 
