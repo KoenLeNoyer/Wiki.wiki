@@ -9,5 +9,5 @@ Subsides sur salaires, géré via Fe.Bi asbl.
 * [[Mini Accord]]
 
 ## Subsides non récurrents
-* [Micro-subside 2023]
-* [Prime d'encouragement]
+* [[Micro-subside 2023]]
+* [[Prime d'encouragement]]
