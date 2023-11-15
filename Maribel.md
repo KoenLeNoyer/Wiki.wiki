@@ -9,5 +9,5 @@ Subsides sur salaires, via la chambre 5 du Maribel, géré via Fe.Bi asbl.
 * [[Mini Accord]]
 
 ## Subsides non récurrents
-* [[Soutien personnel soignant 2023]] aka Micro-subside 2023
+* [[Soutien personnel soignant 2023]] aka micro-subside 2023
 * [[Prime d'encouragement 2021]] 
