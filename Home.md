@@ -1,6 +1,7 @@
 Welcome to the Y wiki!
+this is a test
 
-* [[Organisation]]
+* [[Organisation Le Noyer]]
 * [[Gestion]]
 * Accueil
 * Maintenance
