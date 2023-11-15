@@ -43,6 +43,8 @@ Pour chaque erreur : ouvre la fiche du patient `méthode avancé: ctrl + click 
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/db3c3b81-4432-4a3e-a99f-e60c9f38e009) 'Identité' : vérifie si BIS/NISS ou genre n'a pas changé. 
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/a5cf9483-40e1-4f0d-ab31-7a8ad8bca00a) 'Historique de l'assurabilité': vérifie si assurabilité est ok et données n'ont pas changé. 
 
+:bulb Dans la note administrative et le DSI en Medispring, il y a parfois aussi des infos intéressantes.
+
 # Erreurs bizarres ou cause introuvable
 💡 Si vous ne trouvez pas la cause de l'erreur: mets le sur `Gestion d'erreurs` > `Actions` > :x: refusé (à refacturer)
 
