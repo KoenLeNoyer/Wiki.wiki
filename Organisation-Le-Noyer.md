@@ -1,7 +1,11 @@
-# Organes de décision:
-* ASBL
-* AG
-* OA
-* CC
-* OS
-* OG
+# Organes de décision :
+* [[Le Noyer ASBL]]
+* [[AG - Assemblé Général]]
+* [[OA - Organe d'administration]]
+* [[CC - comité central]]
+* [[OS - organe de soin]]
+* [[OG - organe de gestion]]
+
+# Politiques
+* ROI & chartre
+* telework
