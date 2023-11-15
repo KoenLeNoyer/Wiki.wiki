@@ -1,5 +1,5 @@
 
-## intro
+# Mise à jour des membres
 Au début du mois, nous allons synchroniser les données d'assurabilité (mutuelle, AFF, code titulaire etc) de MyCareNet vers Beoogo. Cela va fortement diminuer le nombre de refus dans la prochaine facturation. Sinon, chaque patient qui changeait de mutuelle ou même seulement code titulaire serait refusé.
 
 **Les données sont téléchargées de MyCareNet vers Beoogo et le résultat se retrouve dans l'onglet 'historique de l'assurabilité'.** Si les données sont différentes qu'avant, une nouvelle ligne y est ajoutée. 
