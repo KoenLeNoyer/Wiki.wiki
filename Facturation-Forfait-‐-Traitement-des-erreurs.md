@@ -61,7 +61,7 @@ Si le dossier est refusé de nouveau le mois après :
 Si la mutuelle, la code titulaire ou le numéro d'affiliation (AFF) a changé: souvent après la mise à jour des membres ou après faire une mise à jour manuellement dans l'onglet historique de l'assurabilité, Beoogo aura déjà les bonnes données et il faut simplement faire `Gestion d'erreurs` > `Actions` > :x: refusé (à refacturer)
 
 # Erreurs
-## Changement Code Titulaire (CT) et pas d'influence sur facturation
+## Changement Code Titulaire (CT) ou Hospitalisation et pas d'influence sur facturation
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/fbc45850-a630-4fbe-9b11-fdf9001bf528)
 
 `Gestion d'erreurs` > `Actions` > ✔️ accepté
