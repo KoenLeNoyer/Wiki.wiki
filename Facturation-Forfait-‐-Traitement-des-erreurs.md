@@ -100,10 +100,10 @@ Personne en MRS ou MRPA?? alors une partie sera refusé, une partie acceptée :
 
 
 ## non en règle à la date première prestation effectuée
-Patient devenu non-en-ordre
-Renouvèle l'historique de l'assurabilité. 
-`Gestion d'erreurs` > `Actions` > :x: refusé (à refacturer)
-Le moment que le patient devient de nouveau en ordre, Beoogo va le refacturer. 
+- Patient devenu non-en-ordre
+- Renouvèle l'historique de l'assurabilité. 
+- `Gestion d'erreurs` > `Actions` > :x: refusé (à refacturer)
+- Au moment que le patient devient de nouveau en ordre, Beoogo va le refacturer. 
 
 
 
