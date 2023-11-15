@@ -21,6 +21,9 @@ Vous pouvez le faire avant le début du mois, mais il y a beaucoup de choses qui
 `Gestion d'erreurs` > `Actions` > ✔️ accepté
 
 ## Transfert vers autre MM
+![image](https://github.com/KoenLeNoyer/Y/assets/150908102/497009ae-25c8-4767-88d1-93457d0de7e5)
+(souvent, mais pas toujours)
+
 - Contrôlez date début forfait dans l'autre MM sur onglet `gestion administrative`
 - Désabonne manuellement en Beoogo: ajoute date fin forfait avec 🖍️ 
 - Désactive le dossier en Medispring
