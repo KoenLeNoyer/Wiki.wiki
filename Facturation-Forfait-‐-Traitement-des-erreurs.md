@@ -25,7 +25,7 @@ Pour chaque erreur, il faut choisir une action. Sous `Gestion d'erreurs` > `Acti
 
 **✖️ refusé (ne pas refacturer)**
 - la ligne ne sera pas refacturé
-- vous acceptez l'erreur et le forfait ne sera pas reçu pour cette ligne
+- vous acceptez l'erreur et le forfait ne sera jamais reçu pour cette ligne
 
 *… en attente*
 - Erreurs encore à traiter
