@@ -27,11 +27,11 @@ Dans Beoogo:
 
 * il y a plusieurs catégories de réponses:
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/293291d1-eddd-4c98-98fc-ca6baa8222b8)
-  *  **Déces**
+  * **Déces**
     * informer le médecin traitant
     * à désactiver en Medispring
     * changer date fin forfait avec 🖍️ en Beoogo
-  *  **nouvellement en ordre** 
+  * **nouvellement en ordre** 
     * changer Note Admin dans Medispring
     * renouvèle l'historique d'Assurabilité en Beoogo (la mis à jour des membres rénouvelle pas des anciens lignes dans l'historique, mais ils ont souvant changé. 
   * **nouvellement non-en-ordre**
