@@ -1,11 +1,8 @@
 ❗ manuel pour la facturation en [Beoogo](https://www.beoogo.com)
 
 # Etapes
-
-## A. Traitement des erreurs (refus)
-
-
-[[Facturation Forfait: Traitement des erreurs (refus)]]
+- A. [[Facturation Forfait: Traitement des erreurs (refus)]]
+[Traitement des erreurs ](Traitement des erreurs (refus))
 
 
 
