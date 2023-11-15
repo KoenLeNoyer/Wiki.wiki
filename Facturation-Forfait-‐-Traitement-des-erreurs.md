@@ -12,6 +12,7 @@ Vous pouvez le faire avant le début du mois, mais il y a beaucoup de choses qui
 - ouvre onglet 'MyCareNet'
 — Sélectionne une des Organismes Assureurs, ex: 100. 
 
+
 # Actions
 Pour chaque erreur, il faut choisir une action. Sous `Gestion d'erreurs` > `Actions` il y aura 4 options:
 
@@ -29,6 +30,7 @@ Pour chaque erreur, il faut choisir une action. Sous `Gestion d'erreurs` > `Acti
 
 *… en attente*
 - Erreurs encore à traiter
+
 
 
 # Contrôle général de la fiche patient
