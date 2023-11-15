@@ -1,6 +1,11 @@
 # intro
 Avant d'envoyer une nouvelle facturation, il faut toujours avoir traité les erreurs dans la facturation précédente. Vous pouvez le faire avant le début du mois, mais il y a beaucoup de choses qui changent dans les dossiers chez les mutuelles sur le premier jour du mois. Donc, vous pouvez aussi le faire après le mis à jour des membres. 
 
+ouvre la facturation du dernier mois: 
+- ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/7d884568-b85a-4a90-b749-c6f48326d0b4) FActuration éléctronique
+- tapez sur numéro de la dernière facturation, par exemple ´310´ pour facturation d'octobre 2023. 
+
+
 
 # Erreurs
 ## Changement code CT, mais pas d'influence sur facturation
