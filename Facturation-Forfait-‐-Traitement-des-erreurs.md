@@ -46,7 +46,7 @@ Pour chaque erreur : ouvre la fiche du patient `méthode avancé: ctrl + click 
 # Erreurs bizarres ou cause introuvable
 💡 Si vous ne trouvez pas la cause de l'erreur: mets le sur `Gestion d'erreurs` > `Actions` > :x: refusé (à refacturer)
 
-Souvent, il y a des petits bugs chez et entre mutuelles. 
+Souvent, il y a des petits bugs et délais chez et entre mutuelles. 
 
 Il y a une chance que le mois après le forfait sera bien accepté. 
 
