@@ -20,10 +20,11 @@ Dans Beoogo:
 * :exclamation: la synchronisation prends 36 heures! Donc revenez plus tard! 
 
 ### traiter les info
-* après +-36 heures, la synchronisation sera fini.  
+* après +-36 heures, la synchronisation sera fini:  
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/1adb666e-4fd3-4cf9-9f8e-f0997c5343b4)
+
+* il y a plusieurs catégories de réponses:
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/293291d1-eddd-4c98-98fc-ca6baa8222b8)
-* il y a plusieurs catégories de réponses
   * Déces > à désactiver en Medispring + changer date fin avec 🖍️ en Beoogo. 
   * nouvellement en ordre : 
     * changer Note Admin dans Medispring
