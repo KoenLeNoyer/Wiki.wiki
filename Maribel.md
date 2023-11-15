@@ -3,7 +3,7 @@
 Subsides sur salaires, via la chambre 5 du Maribel, géré via Fe.Bi asbl.
 
 ## subsides annuels 
-* [[Accords Sociaux]]
+* [[Accords Sociaux]] et [[IFIC]]
 * [[Maribel Social]]
 * [[Blouses Blanches]]
 * [[Mini Accord]]
