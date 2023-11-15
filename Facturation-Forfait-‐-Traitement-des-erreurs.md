@@ -33,7 +33,7 @@ Pour chaque erreur, il faut choisir une action. Sous `Gestion d'erreurs` > `Acti
 
 
 
-# Contrôle général de la fiche patient
+# Contrôle général (de la fiche patient)
 C'est une bonne idée de regarder la fiche patient pour chaque erreur. La description de l'erreur donnée par les mutuelles est souvent cryptique et/ou vague. Mais la méthode suivante permet de trouver pas mal des causes d'erreurs. 
 
 Pour chaque erreur : ouvre la fiche du patient `méthode avancé: ctrl + click gauche sur nom dans la liste des erreurs`
@@ -50,7 +50,10 @@ Souvent, il y a des petits bugs chez et entre mutuelles.
 
 Il y a une chance que le mois après le forfait sera bien accepté. 
 
-Si le dossier est refusé de nouveau le mois après > [[Facturation Forfait - contactez les mutuelles]] ou regarde si le patient n'est pas hospitalisé.
+Si le dossier est refusé de nouveau le mois après : 
+- fait un contrôle général de la fiche patient
+- Hospitalisation ou dans autre institution?
+- [[Facturation Forfait - contactez les mutuelles]] 
 
 
 # Erreurs
