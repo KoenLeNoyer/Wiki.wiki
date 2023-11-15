@@ -3,7 +3,18 @@
 ## A. Traitement des erreurs dans la facturation du mois précédent
 
 ## B. mis à jour des membres
-`cette etappe prends "36 heures!`
+Au début du mois, nous allons synchroniser les données d'assurabilité (Code Titulaire etc) entre MyCareNet et Beoogo. Cela va fortement diminuer le nombre de refus dans la prochaine facturation. Sinon, chaque patient qui changeait de mutuelle ou même seulement code titulaire serait refusé. 
+
+`la synchronisation prends 36 heures!`
+
+Dans Beoogo:
+* Tapez sur la petite valise (gestion administrative).
+* Si une fiche d'un patient est ouvert, fermez-le.
+* Dans le menu a gauche > Mis a jour des membres
+* tapez sur ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/4875f253-1f92-45fc-9973-de54fecea93a)
+* Dans la fenêtre "Demarrer une nouvelle mis à jour" > tapez immédiatement sur `Créer`
+
+
 
 ## C. regarder historique des dossiers suspense
 
