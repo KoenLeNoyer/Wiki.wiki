@@ -85,6 +85,11 @@ Change le sexe vers le sexe officiel en Beoogo et `Gestion d'erreurs` > `Actions
 
 Cela veut dire qu'ils ont déjà payé un forfait pour ce patient: Transfert vers autre MM? Double facturation? 
 
+## (Pseudo-)code nomenclature non autorisé 
+Patient ne peut pas être inscrit au forfait. 
+
+C'est le cas pour des gens avec code titulaire (CT) 180/307 = mutuelle avec carte europeene. Ne peuvent pas s'inscrire au forfait. 
+Il y a des autres raisons! 
 
 ## Transfert vers autre MM
 
