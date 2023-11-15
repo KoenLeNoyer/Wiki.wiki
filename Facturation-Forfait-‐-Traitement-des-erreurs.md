@@ -57,7 +57,7 @@ Si le dossier est refusé de nouveau le mois après :
 
 
 # Erreurs
-## Changement code CT, mais pas d'influence sur facturation
+## Changement Code Titulaire (CT) et pas d'influence sur facturation
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/fbc45850-a630-4fbe-9b11-fdf9001bf528)
 
 `Gestion d'erreurs` > `Actions` > ✔️ accepté
