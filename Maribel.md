@@ -1,4 +1,4 @@
-#Maribel
+#intro
 
 Subsides sur salaires, géré via Fe.Bi asbl.
 
