@@ -22,7 +22,16 @@ Dans Beoogo:
 ### traiter les info
 * après +-36 heures, la synchronisation sera fini.  
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/1adb666e-4fd3-4cf9-9f8e-f0997c5343b4)
-* 
+![image](https://github.com/KoenLeNoyer/Y/assets/150908102/293291d1-eddd-4c98-98fc-ca6baa8222b8)
+* il y a plusieurs catégories de réponses
+  * Déces > à désactiver en Medispring + changer date fin avec 🖍️ en Beoogo. 
+  * nouvellement en ordre : 
+    * changer Note Admin dans Medispring
+    * renouvèle l'historique d'Assurabilité en Beoogo (la mis à jour des membres rénouvelle pas des anciens lignes dans l'historique, mais ils ont souvant changé. 
+  * nouvellement non-en-ordre: 
+    * ajoute Note Admin 'NEO + date début NEO'
+    * suivez [[procédure NEO]] (donc au minimum un coup de tel)
+
 
 
 
