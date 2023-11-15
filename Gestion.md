@@ -11,5 +11,7 @@
 - [[Maribel]] et [[IFIC]]
 - [[Impulseo II]]
 - [[Réduire et compenser]]
+- [[Innoviris]]
+- [[Roi Baudouin]]
 ## Personel
 ## Maintenance
