@@ -42,11 +42,13 @@ Pour chaque erreur : ouvre la fiche du patient `méthode avancé: ctrl + click 
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/a5cf9483-40e1-4f0d-ab31-7a8ad8bca00a) 'Historique de l'assurabilité': vérifie si assurabilité est ok et données n'ont pas changé. 
 
 # Erreurs bizarres ou cause introuvable
-💡 Si vous ne trouvez pas la cause de l'erreur: mets le sur `Gestion d'erreurs` > `Actions` > :x: refusé (à refacturé)
+💡 Si vous ne trouvez pas la cause de l'erreur: mets le sur `Gestion d'erreurs` > `Actions` > :x: refusé (à refacturer)
 
-Souvent, il y a des petits bugs chez et entre mutuelles. Il y a une chance que le mois après le dossier sera bien facturé. 
+Souvent, il y a des petits bugs chez et entre mutuelles. 
 
-Si le dossier est refusé de nouveau le mois après > [[Facturation Forfait - contactez les mutuelles]].
+Il y a une chance que le mois après le forfait sera bien accepté. 
+
+Si le dossier est refusé de nouveau le mois après > [[Facturation Forfait - contactez les mutuelles]] ou regarde si le patient n'est pas hospitalisé.
 
 
 # Erreurs
