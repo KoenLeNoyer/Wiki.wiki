@@ -5,7 +5,7 @@
 ## B. mis à jour des membres
 Au début du mois, nous allons synchroniser les données d'assurabilité (Code Titulaire etc) entre MyCareNet et Beoogo. Cela va fortement diminuer le nombre de refus dans la prochaine facturation. Sinon, chaque patient qui changeait de mutuelle ou même seulement code titulaire serait refusé. 
 
-`la synchronisation prends 36 heures!`
+:exclamation: la synchronisation prends 36 heures!
 
 Dans Beoogo:
 * Tapez sur la petite valise (gestion administrative).
