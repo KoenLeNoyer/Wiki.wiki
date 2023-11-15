@@ -8,4 +8,5 @@
 
 # Politiques
 * ROI & chartre
-* telework
+* politique télétravail
+* politique salarial
