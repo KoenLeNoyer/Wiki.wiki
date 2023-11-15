@@ -13,17 +13,17 @@ Vous pouvez le faire avant le début du mois, mais il y a beaucoup de choses qui
 — Sélectionne une des Organismes Assureurs, ex: 100. 
 
 # actions
-Pour chaque erreur il faut choisir une action. Sous `Gestion d'erreurs` > `Actions` il y aura 4 options:
+Pour chaque erreur, il faut choisir une action. Sous `Gestion d'erreurs` > `Actions` il y aura 4 options:
 
-*✔️ accepté*
-  — Utilise-le rarement ! 
-  - seulement utilisé pour erreurs qui n'ont pas "pas d'influence sur la facturation")
+**✔️ accepté**
+  - Utilisé rarement ! ce statut est pour les lignes qui n'ont pas d'erreurs. 
+  - seulement à utiliser pour erreurs qui n'ont pas "pas d'influence sur la facturation")
   - le forfait ne sera plus facturé
 
-*❌ refusé (a refacturer)*
+**❌ refusé (a refacturer)**
  - la ligne sera refacturée dans la prochaine facturation
 
-*✖️ refusé (ne pas refacturer)*
+**✖️ refusé (ne pas refacturer)**
 - la ligne ne sera pas refacturé
 - vous acceptez l'erreur et le forfait ne sera pas reçu pour cette ligne
 
