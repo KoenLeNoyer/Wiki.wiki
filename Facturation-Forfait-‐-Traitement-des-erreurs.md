@@ -84,7 +84,7 @@ Patient ne peut pas être inscrit au forfait.
 C'est le cas pour des gens avec code titulaire (CT) 180/307 = mutuelle avec carte europeene. Ne peuvent pas s'inscrire au forfait. 
 Il y a des autres raisons! 
 
-## Bénéficiaire hospitalisé à la date première prestation effectuée
+## Hospitalisé à la date première prestation effectuée
 
 erreur pour M, K et I: 
 je refacture chaque mois deux fois, si c'est refusé 2e fois je laisse tomber. 
@@ -98,10 +98,12 @@ Personne en MRS ou MRPA?? alors une partie sera refusé, une partie acceptée :
 - Désabonne manuellement en Beoogo: ajoute date fin forfait avec 🖍️ 
 - Désactive le dossier en Medispring
 
-## Désabonné au guichet de la mutuelle
-## Flux d'inscription pas migré entre mutuelles
-## Non en ordre
-## Plus inscrit au MM (raisons mistérieuses)
-## Hospitalistion
+
+## non en règle à la date première prestation effectuée
+Patient devenu non-en-ordre
+Renouvèle l'historique de l'assurabilité. 
+`Gestion d'erreurs` > `Actions` > :x: refusé (à refacturer)
+Le moment que le patient devient de nouveau en ordre, Beoogo va le refacturer. 
+
 
 
