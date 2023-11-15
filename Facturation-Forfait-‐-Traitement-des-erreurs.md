@@ -6,13 +6,13 @@ Avant d'envoyer une nouvelle facturation, il faut toujours avoir traité les err
 Vous pouvez le faire avant le début du mois, mais il y a beaucoup de choses qui changent dans les dossiers chez les mutuelles sur le premier jour du mois. Donc, vous pouvez aussi le faire après le mis à jour des membres. 
 
 
-# ouvrir la facturation du dernier mois 
+# Ouvrir la facturation du dernier mois 
 - ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/7d884568-b85a-4a90-b749-c6f48326d0b4) Facturation électronique
 - tape sur numéro de la dernière facturation, par exemple ´310´ pour facturation d'octobre 2023. 
 - ouvre onglet 'MyCareNet'
 — Sélectionne une des Organismes Assureurs, ex: 100. 
 
-# actions
+# Actions
 Pour chaque erreur, il faut choisir une action. Sous `Gestion d'erreurs` > `Actions` il y aura 4 options:
 
 **✔️ accepté**
@@ -32,11 +32,13 @@ Pour chaque erreur, il faut choisir une action. Sous `Gestion d'erreurs` > `Acti
 
 
 # Contrôle général de la fiche patient
+C'est une bonne idée de regarder la fiche patient pour chaque erreur. La description de l'erreur donnée par les mutuelles est souvent cryptique et/ou vague. Mais la méthode suivante permet de trouver pas mal des causes d'erreurs. 
+
 Pour chaque erreur : ouvre la fiche du patient `méthode avancé: ctrl + click gauche sur nom dans la liste des erreurs`
 
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/4b447c23-e6cd-428e-ae6a-f3cfb9e28896) 'gestion administrative' : contrôle si patient encore inscrit dans ta MM. 
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/b4111824-60c2-48c0-8564-a9e873d3b560) 'Historique de facturations' : vérifie si mutuelle, CT ou AFF a changé
-  - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/db3c3b81-4432-4a3e-a99f-e60c9f38e009) 'Identité' : vérifie si Bis n'a pas changé dans un vrai NNIS. 
+  - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/db3c3b81-4432-4a3e-a99f-e60c9f38e009) 'Identité' : vérifie si BIS/NISS ou genre n'a pas changé. 
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/a5cf9483-40e1-4f0d-ab31-7a8ad8bca00a) 'Historique de l'assurabilité': vérifie si assurabilité est ok. 
 
 💡 Si vous ne trouvez pas la cause de l'erreur: mets le sur `Gestion d'erreurs` > `Actions` > :x: refusé (à refacturé)
