@@ -64,6 +64,7 @@ Si le dossier est refusé de nouveau le mois après :
 
 ## Bénéficiaire non affilié à la MM 
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/66b35054-4400-4c5c-b558-1f90fd8df4dc)
+
 Cette erreur peut être bcp des choses, fait un contrôle général de la fiche du patient 
 
 causes possibles: transferts, désabonnement, non-en-ordre, dossier (temporairement clôturé)
