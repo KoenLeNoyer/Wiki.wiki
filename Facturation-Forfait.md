@@ -27,14 +27,14 @@ Dans Beoogo:
 
 * il y a plusieurs catégories de réponses:
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/293291d1-eddd-4c98-98fc-ca6baa8222b8)
-  A.  **Déces**
+  *  **Déces**
     * informer le médecin traitant
     * à désactiver en Medispring
     * changer date fin forfait avec 🖍️ en Beoogo
-  B.  **nouvellement en ordre** 
+  *  **nouvellement en ordre** 
     * changer Note Admin dans Medispring
     * renouvèle l'historique d'Assurabilité en Beoogo (la mis à jour des membres rénouvelle pas des anciens lignes dans l'historique, mais ils ont souvant changé. 
-  C. **nouvellement non-en-ordre**
+  * **nouvellement non-en-ordre**
     * ajoute Note Admin 'NEO + date début NEO'
     * suivez [[procédure NEO]] (donc au minimum un coup de tel)
 
