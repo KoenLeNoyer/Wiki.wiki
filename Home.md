@@ -1,5 +1,5 @@
 Welcome to the Y wiki!
 
-Gestion
-Accueil
-Maintenance
+* [[Gestion]]
+* Accueil
+* Maintenance
