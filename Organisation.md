@@ -1,5 +1,5 @@
 # Organes de décision :
-* [[ASBL]]
+* [[ASBL]] - [[publications ASBL]]
 * [[AG - Assemblé Général]] - [[PV AG]]
 * [[OA - Organe d'administration]] - [[PV OA]]
 * [[CC - comité central]] - [[PV CC]]
