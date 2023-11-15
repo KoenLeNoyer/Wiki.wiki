@@ -59,10 +59,9 @@ Si le dossier est refusé de nouveau le mois après > [[Facturation Forfait - co
 
 ## Bénéficiaire non affilié à la MM 
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/497009ae-25c8-4767-88d1-93457d0de7e5)
-Cette erreur peut être bcp des choses: 
-- ouvre la fiche patient en Beoogo sur onglet 
-![image](https://github.com/KoenLeNoyer/Y/assets/150908102/e9f999e4-29d9-4c97-a798-65285b5eeede) Gestion administrative
+Cette erreur peut être bcp des choses, fait un contrôle général de la fiche du patient (expliqué en haut).
 
+causes possibles: transferts, désabonnement, non-en-ordre, dossier (temporairement clôturé)
 
 ## Transfert vers autre MM
 
