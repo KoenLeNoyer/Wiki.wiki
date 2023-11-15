@@ -92,8 +92,13 @@ C'est le cas pour des gens avec code titulaire (CT) 180/307 = mutuelle avec cart
 Il y a des autres raisons! 
 
 ## Bénéficiaire hospitalisé à la date première prestation effectuée
+
+erreur pour M, K et I: 
 je refacture chaque mois deux fois, si c'est refusé 2e fois je laisse tomber. 
 Mais il y a une règle sur quand on peut facturer et pas. à rechercher. 
+
+erreur pour K et/ou I:
+Personne en MRS ou MRPA?? alors une partie sera refusé, une partie acceptée : regarde dans les détails d'erreurs si c'est pour
 
 ## Transfert vers autre MM
 - Contrôlez date début forfait dans l'autre MM sur onglet `gestion administrative`
