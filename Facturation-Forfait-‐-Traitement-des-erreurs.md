@@ -12,12 +12,14 @@ Vous pouvez le faire avant le début du mois, mais il y a beaucoup de choses qui
 - ouvre onglet 'MyCareNet'
 — Sélectionne une des Organismes Assureurs, ex: 100. 
 
-# en général
+# traitement des erreurs en général
 - ouvre la fiche du patient (ctrl + click gauche sur nom dans liste des erreurs)
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/4b447c23-e6cd-428e-ae6a-f3cfb9e28896) 'gestion administrative' : contrôle si patient encore inscrit dans ta MM. 
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/b4111824-60c2-48c0-8564-a9e873d3b560) 'Historique de facturations' : vérifie si mutuelle, CT ou AFF a changé
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/db3c3b81-4432-4a3e-a99f-e60c9f38e009) 'Identité' : vérifie si Bis n'a pas changé dans un vrai NNIS. 
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/a5cf9483-40e1-4f0d-ab31-7a8ad8bca00a) 'Historique de l'assurabilité': vérifie si assurabilité est ok. 
+
+> Si vous ne trouvez pas la cause de l'erreur: mets le sur `Gestion d'erreurs` > `Actions` > :x: refusé (à refacturé)
 
 
 
