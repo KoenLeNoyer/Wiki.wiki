@@ -11,8 +11,6 @@ il ne faut normalement rien changer
 
 cliquez sur `Démarrer`
 
-![image](https://github.com/KoenLeNoyer/Y/assets/150908102/839f4b95-dd16-4dab-b20a-aa233207d8aa)
-
 attendez quelques minutes
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/a128a0a6-0711-426a-ba63-f42fda3c9019)
 
