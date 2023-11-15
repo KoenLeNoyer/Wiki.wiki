@@ -4,6 +4,7 @@ Avant d'envoyer une nouvelle facturation, il faut toujours avoir traité les err
 
 # Erreurs
 ## Changement code CT, mais pas d'influence sur facturation
+![image](https://github.com/KoenLeNoyer/Y/assets/150908102/fbc45850-a630-4fbe-9b11-fdf9001bf528)
 mettez sur ✔️ accepté
 
 ## Transfert vers autre MM
