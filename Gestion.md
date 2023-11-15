@@ -1,8 +1,8 @@
 ## Finances
 ## Facturation
-### Facturation Forfait
-### Facturation AMU
-### Facturation Assurances
+- Facturation Forfait
+- Facturation AMU
+- Facturation Assurances
 
 ## Subsides
 - [[COCOF]]
