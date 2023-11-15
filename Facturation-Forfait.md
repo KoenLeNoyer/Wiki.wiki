@@ -4,12 +4,5 @@
 
 1. [[Facturation Forfait ‐ Traitement des erreurs]]
 1. [[Facturation Forfait - Mis à jour des membres]]
-
-
-
-
-
-
-## C. regarder historique des dossiers suspense
-
-## D. envoyer la nouvelle facturation
+1. [[Facturation Forfait - regarder historique des dossiers suspense]]
+1. [[Facturation Forfait - envoyer la facturation]]
