@@ -4,7 +4,13 @@ Avant d'envoyer une nouvelle facturation, il faut toujours avoir traité les err
 
 # Erreurs
 ## Changement code CT, mais pas d'influence sur facturation
+mettez sur ✔️ accepté
+
 ## Transfert vers autre MM
+- Contrôlez date début forfait dans l'autre MM sur onglet `gestion administrative`
+- Désabonne manuellement en Beoogo: ajoute date fin forfait avec 🖍️ 
+- Désactive le dossier en Medispring
+
 ## Désabonné au guichet de la mutuelle
 ## Flux d'inscription pas migré entre mutuelles
 ## Non en ordre
