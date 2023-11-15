@@ -73,6 +73,10 @@ Cette erreur peut être bcp des choses, fait un contrôle général de la fiche 
 
 causes possibles 👍  changement de mutuelle (mais flux pas encore migré), transfert vers autre MM, désabonnement, non-en-ordre, dossier (temporairement clôturé)
 
+## Code sexe bénéficiaire inconnu
+![image](https://github.com/KoenLeNoyer/Y/assets/150908102/474ecc48-0b66-45e6-aa8f-40351d9ee313)
+La mutuelle s'intéresse seulement au genre officiel sur la carte d'identité. Change le sexe en Beoogo vers le sexe officiel. En Medispring le patient peut avoir un autre genre, mais soyez attentive qu'avec chaque synchronisation des données de Medispring vers Beoogo cette erreur va se reproduire. Solution long terme est que la mutuelle ne regarde plus la sexe dans la facturation forfait 💭 
+
 ## Transfert vers autre MM
 
 (souvent, mais pas toujours)
