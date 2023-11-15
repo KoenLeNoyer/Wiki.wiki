@@ -1,4 +1,4 @@
-❗ Facturation en Beoogo ❗ 
+❗ Facturation en [Beoogo](https://www.beoogo.com)❗ 
 
 # Etapes
 
