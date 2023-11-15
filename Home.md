@@ -7,7 +7,7 @@ this is a **test**
 * [[Organisation]]
 * [[Gestion]]
 * [[Accueil]]
-* M
+* [[Médecine Générale]]
 * K
 * I
 * AS
