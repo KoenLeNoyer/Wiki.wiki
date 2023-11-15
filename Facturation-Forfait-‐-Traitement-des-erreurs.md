@@ -96,9 +96,6 @@ je refacture chaque mois deux fois, si c'est refusé 2e fois je laisse tomber.
 Mais il y a une règle sur quand on peut facturer et pas. à rechercher. 
 
 ## Transfert vers autre MM
-
-(souvent, mais pas toujours)
-
 - Contrôlez date début forfait dans l'autre MM sur onglet `gestion administrative`
 - Désabonne manuellement en Beoogo: ajoute date fin forfait avec 🖍️ 
 - Désactive le dossier en Medispring
