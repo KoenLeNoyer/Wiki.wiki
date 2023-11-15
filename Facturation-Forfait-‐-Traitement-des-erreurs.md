@@ -91,6 +91,10 @@ Patient ne peut pas être inscrit au forfait.
 C'est le cas pour des gens avec code titulaire (CT) 180/307 = mutuelle avec carte europeene. Ne peuvent pas s'inscrire au forfait. 
 Il y a des autres raisons! 
 
+## Bénéficiaire hospitalisé à la date première prestation effectuée
+je refacture chaque mois deux fois, si c'est refusé 2e fois je laisse tomber. 
+Mais il y a une règle sur quand on peut facturer et pas. à rechercher. 
+
 ## Transfert vers autre MM
 
 (souvent, mais pas toujours)
