@@ -10,3 +10,4 @@
 * ROI & chartre
 * politique télétravail
 * politique salarial
+* politique dons
