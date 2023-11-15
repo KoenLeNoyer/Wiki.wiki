@@ -5,7 +5,7 @@
 ## B. mis à jour des membres
 Au début du mois, nous allons synchroniser les données d'assurabilité (Code Titulaire etc) entre MyCareNet et Beoogo. Cela va fortement diminuer le nombre de refus dans la prochaine facturation. Sinon, chaque patient qui changeait de mutuelle ou même seulement code titulaire serait refusé. 
 
-## Initialiser la mise à jour des membres
+### Initialiser la mise à jour des membres
 
 Dans Beoogo:
 * Tapez sur la petite valise (gestion administrative).
@@ -15,7 +15,7 @@ Dans Beoogo:
 * Dans la fenêtre "Demarrer une nouvelle mis à jour" > tapez immédiatement sur `Créer`
 * :exclamation: la synchronisation prends 36 heures! Donc revenez plus tard! 
 
-## traiter les info
+### traiter les info
 * après +-36 heures, la synchronisation sera fini. 
 * 
 
