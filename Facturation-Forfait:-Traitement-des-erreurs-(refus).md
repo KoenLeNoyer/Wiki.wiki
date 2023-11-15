@@ -1,7 +1,10 @@
-## Types des erreurs :
-- changement code CT, mais pas d'influence sur facturation
-- transfert vers autre MM
-- Désabonné au guichet de la mutuelle
-- flux d'inscription pas migré entre mutuelles
-- non en ordre
+# Types des erreurs :
+## Changement code CT, mais pas d'influence sur facturation
+## Transfert vers autre MM
+## Désabonné au guichet de la mutuelle
+## Flux d'inscription pas migré entre mutuelles
+## Non en ordre
+## Plus inscrit au MM (raisons mistérieuses)
+## Hospitalistion
+
 
