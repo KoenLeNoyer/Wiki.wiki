@@ -20,8 +20,15 @@ Vous pouvez le faire avant le début du mois, mais il y a beaucoup de choses qui
 
 `Gestion d'erreurs` > `Actions` > ✔️ accepté
 
-## Transfert vers autre MM
+## Bénéficiaire non affilié à la MM 
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/497009ae-25c8-4767-88d1-93457d0de7e5)
+Cette erreur peut être bcp des choses: 
+- ouvre la fiche patient en Beoogo sur onglet 
+![image](https://github.com/KoenLeNoyer/Y/assets/150908102/e9f999e4-29d9-4c97-a798-65285b5eeede) Gestion administrative
+
+
+## Transfert vers autre MM
+
 (souvent, mais pas toujours)
 
 - Contrôlez date début forfait dans l'autre MM sur onglet `gestion administrative`
