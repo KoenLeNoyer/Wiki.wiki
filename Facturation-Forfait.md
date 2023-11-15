@@ -1,7 +1,7 @@
 ❗ manuel pour la facturation en [Beoogo](https://www.beoogo.com)
 
 # Etapes
-1. [Facturation Forfait: Traitement des erreurs (refus)](Traitement des erreurs (refus))
+1. [Traitement des erreurs (refus)](Facturation Forfait: Traitement des erreurs (refus))
 2. [mis à jour des membres]
 Au début du mois, nous allons synchroniser les données d'assurabilité (mutuelle, AFF, code titulaire etc) de MyCareNet vers Beoogo. Cela va fortement diminuer le nombre de refus dans la prochaine facturation. Sinon, chaque patient qui changeait de mutuelle ou même seulement code titulaire serait refusé.
 
