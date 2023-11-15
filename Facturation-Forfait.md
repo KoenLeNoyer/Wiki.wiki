@@ -1,3 +1,5 @@
+en Beoogo
+
 # Etapes
 
 ## A. Traitement des erreurs dans la facturation du mois précédent
