@@ -9,4 +9,6 @@ une fenêtre 'nouvelle facturation' se ouvre
 
 il ne faut normalement rien changer
 
-cliquez sur ´Démarrer`
+cliquez sur `Démarrer`
+
+![image](https://github.com/KoenLeNoyer/Y/assets/150908102/839f4b95-dd16-4dab-b20a-aa233207d8aa)
