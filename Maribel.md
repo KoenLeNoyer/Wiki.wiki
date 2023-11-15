@@ -2,7 +2,7 @@
 
 Subsides sur salaires, géré via Fe.Bi asbl.
 
-## Liste des subsides annuels:
+## subsides annuels 
 * [[Accords Sociaux]]
 * [[Maribel Social]]
 * [[Blouses Blanches]]
