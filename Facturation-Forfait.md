@@ -1,4 +1,4 @@
-❗ Facturation en [Beoogo](https://www.beoogo.com)❗ 
+❗ manuel pour la facturation en [Beoogo](https://www.beoogo.com)
 
 # Etapes
 
