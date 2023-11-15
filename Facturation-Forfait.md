@@ -9,7 +9,7 @@ Les données sont téléchargées de MyCareNet vers Beoogo et le résultat se re
 
 La synchronisation est lente pour protéger les serveurs du MyCareNet contre une surcharge au début de chaque mois. 
 
-### Initialiser la mise à jour des membres
+### Initialiser
 
 Dans Beoogo:
 * Tapez sur la petite valise (gestion administrative).
@@ -19,7 +19,7 @@ Dans Beoogo:
 * Dans la fenêtre "Demarrer une nouvelle mis à jour" > tapez immédiatement sur `Créer`
 * :exclamation: la synchronisation prends 36 heures! Donc revenez plus tard! 
 
-### traiter les info
+### traiter le retour
 * après +-36 heures, la synchronisation sera fini:  
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/1adb666e-4fd3-4cf9-9f8e-f0997c5343b4)
 
