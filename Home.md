@@ -4,7 +4,7 @@ Welcome to the Y w
 iki!
 this is a **test**
 
-* [[Organisation Le Noyer]]
+* [[Organisation]]
 * [[Gestion]]
 * Accueil
 * M
