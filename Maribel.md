@@ -10,4 +10,4 @@ Subsides sur salaires, géré via Fe.Bi asbl.
 
 ## Subsides non récurrents
 * [[Micro-subside 2023]]
-* [[Prime d'encouragement (COVID)]]
+* [[Prime d'encouragement COVID]]
