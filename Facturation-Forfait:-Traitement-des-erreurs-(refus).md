@@ -1,4 +1,4 @@
-# Types des erreurs :
+Types des erreurs :
 ## Changement code CT, mais pas d'influence sur facturation
 ## Transfert vers autre MM
 ## Désabonné au guichet de la mutuelle
