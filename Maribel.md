@@ -1,6 +1,6 @@
 ## intro
 
-Subsides sur salaires, géré via Fe.Bi asbl.
+Subsides sur salaires, via la chambre 5 du Maribel, géré via Fe.Bi asbl.
 
 ## subsides annuels 
 * [[Accords Sociaux]]
