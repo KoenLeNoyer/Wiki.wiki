@@ -15,3 +15,6 @@
 - [[Roi Baudouin]]
 ## Personel
 ## Maintenance
+- [[IT]]
+- [[Bâtiment]]
+- [[co-pro]]
