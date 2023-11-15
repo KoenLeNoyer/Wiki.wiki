@@ -1,5 +1,5 @@
 # Organes de décision :
-* [[Le Noyer ASBL]]
+* [[ASBL]]
 * [[AG - Assemblé Général]]
 * [[OA - Organe d'administration]]
 * [[CC - comité central]]
