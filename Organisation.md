@@ -1,10 +1,10 @@
 # Organes de décision :
 * [[ASBL]]
-* [[AG - Assemblé Général]]
-* [[OA - Organe d'administration]]
-* [[CC - comité central]]
+* [[AG - Assemblé Général]] - [[PV AG]]
+* [[OA - Organe d'administration]] - [[PV OA]]
+* [[CC - comité central]] - [[PV CC]]
 * [[OS - organe de soin]]
-* [[OG - organe de gestion]]
+* [[OG - organe de gestion]] - [[PV OG]]
 
 # Politiques
 * ROI & chartre
