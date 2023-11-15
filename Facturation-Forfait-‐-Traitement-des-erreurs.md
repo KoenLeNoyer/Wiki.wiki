@@ -12,7 +12,26 @@ Vous pouvez le faire avant le début du mois, mais il y a beaucoup de choses qui
 - ouvre onglet 'MyCareNet'
 — Sélectionne une des Organismes Assureurs, ex: 100. 
 
-# traitement des erreurs en général
+# actions
+Pour chaque erreur il faut choisir une action. Sous `Gestion d'erreurs` > `Actions` il y aura 4 options:
+
+✔️ accepté 
+  — Utilise-le rarement ! 
+  - seulement utilisé pour erreurs qui n'ont pas "pas d'influence sur la facturation")
+  - le forfait ne sera plus facturé
+
+❌ refusé (a refacturer)
+ - la ligne sera refacturée dans la prochaine facturation
+
+✖️ refusé (ne pas refacturer)
+- la ligne ne sera pas refacturé
+- vous acceptez l'erreur et le forfait ne sera pas reçu pour cette ligne
+
+… en attente
+Erreurs encore à traiter
+
+
+# Contrôle général de la fiche patient
 - ouvre la fiche du patient (ctrl + click gauche sur nom dans liste des erreurs)
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/4b447c23-e6cd-428e-ae6a-f3cfb9e28896) 'gestion administrative' : contrôle si patient encore inscrit dans ta MM. 
   - sur onglet ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/b4111824-60c2-48c0-8564-a9e873d3b560) 'Historique de facturations' : vérifie si mutuelle, CT ou AFF a changé
