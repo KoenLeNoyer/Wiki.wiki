@@ -2,7 +2,7 @@
 
 # Etapes
 
-[Facturation Forfait ‐ Traitement des erreurs](Facturation Forfait ‐ Traitement des erreurs)
+[[Facturation Forfait ‐ Traitement des erreurs]]
 
 2. [mis à jour des membres]
 Au début du mois, nous allons synchroniser les données d'assurabilité (mutuelle, AFF, code titulaire etc) de MyCareNet vers Beoogo. Cela va fortement diminuer le nombre de refus dans la prochaine facturation. Sinon, chaque patient qui changeait de mutuelle ou même seulement code titulaire serait refusé.
