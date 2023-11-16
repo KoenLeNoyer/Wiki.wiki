@@ -1,7 +1,7 @@
-![Sans titre](https://github.com/KoenLeNoyer/Y/assets/150908102/2a4da7ac-7b2a-4829-ab8e-cd12b3396f52)
 
-Welcome to Y!
-this is a **test**
+![20230224-05b5540f4bcd321751f057c9c39e560372efe8e4](https://github.com/KoenLeNoyer/Y/assets/150908102/d4c19917-cbff-4b6e-9d3c-9c4eff30b4d9)
+
+this is a **test** for a potential wiki
 
 * [[Organisation]]
 * [[Gestion]]
