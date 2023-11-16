@@ -1,6 +1,6 @@
 Si vous avez fait les étapes suivantes, vous pouvez envoyer la facturation. 
 
-##Ajouter une facturation
+## Ajouter une facturation
 
 Dans la facturation, cliquez sur `àjouter un facturation`
 
