@@ -8,8 +8,8 @@ L'archivage des dossiers médicaux est essentiel pour assurer la confidentialit�
 Nous sommes obligés de garder les données médicales pour une période de 30 ans. Le patient reste propriétaire de son dossier (sauf notes personnelles du Médecin). Si le patient demande son dossier, un copier restera toujours chez nous. Il n’y a pas de différence de réglementation entre archiver des dossiers des ex-patients morts ou vivants. 
 
 ## Désactivation des dossiers en Medispring
-Les dossiers sont désactives quand :
--	Le patient se désabonne (ou s’inscrit comme AMU chez un autre soignant)
+Les dossiers sont désactivés quand :
+- Le patient se désabonne (ou s’inscrit comme AMU chez un autre soignant)
 - Le patient est désabonné par la Maison Médicale (procédure spécifique)
 - Le patient meurt
 - Dehors forfait : le patient ne venait pas depuis > 2 ans (voyez procédure spécifique)
