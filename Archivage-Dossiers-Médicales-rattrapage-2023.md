@@ -1,4 +1,16 @@
-## Procédure pour les 350 dossiers ‘rattrapage’:
+
+## Procédure attrapage 2023
+Adapté au volume d’attrapage
+
+A cause d’une incohérence entre les procédures théorétiques et le travail effectivement faites durant les dernières années, nous savaient que une campagne de rattrapage était nécessaire. 
+Les rails des dossiers étaient tellement rempli que c’était devenu très dur pour ajouter des nouveaux dossiers papiers. Même vite prendre un dossier papier était devenu un exercice physique pour l’accueillant. On avait aussi des difficultés parfois à trouver le dossir. 
+
+Donc une **reset** des procédures et une campagne de nettoyage était nécessaire. Plusieurs personnes le demandaient. 
+
+Dans l’été 2023, après décision en OG, Yullisa a enlevé 350 dossiers inactifs du local à dossier. Un part considérable était déjà désactivé depuis plus que 5 ans, le record était 15 ans. C’était claire que les procédures et méthodes utilisées jusqu’à ce moment n'était plus cohérentes. 
+
+
+## Etapes
 
 Etape 1: **Enlever dossiers inactifs** 
 - du local à dossier => 350 enlevés par Yulissa (été 2023)
