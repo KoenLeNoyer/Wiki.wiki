@@ -1,12 +1,13 @@
-Procédure Archivage 2024
-Model pour procédure idéal
-Intro [ChatGPT]
+
+# Model pour procédure idéal
+
+## Intro [ChatGPT]
 L'archivage des dossiers médicaux est essentiel pour assurer la confidentialité, la sécurité et l'accessibilité aux informations médicales des patients. Ce manuel fournit des instructions détaillées sur la manière d'archiver les dossiers médicaux dans la maison médicale Le Noyer. Suivez attentivement ces étapes pour garantir un archivage efficace et organisé. 
 
-Cadre Légal
+## Cadre Légal
 Nous sommes obligés de garder les données médicales pour une période de 30 ans. Le patient reste propriétaire de son dossier (sauf notes personnelles du Médecin). Si le patient demande son dossier, un copier restera toujours chez nous. Il n’y a pas de différence de réglementation entre archiver des dossiers des ex-patients morts ou vivants. 
 
-Désactivation des dossiers en Medispring
+## Désactivation des dossiers en Medispring
 Les dossiers sont désactives quand :
 •	Le patient se désabonne (ou s’inscrit comme AMU chez un autre soignant)
 •	Le patient est désabonné par la Maison Médicale (procédure spécifique)
@@ -24,7 +25,7 @@ Méthodes alternatives :
 •	Nous gardons une liste en Excel avec chaque dossier désactivé => ne marche pas car tout le monde à la possibilité technique de désactiver en Medispring et nous raterons 1/3 des désactivations. 
 •	Dans le future nous demandons à Medispring la possibilité de sortir des listes avec date de désactivation du dossier, ceci n’est pas encore possible.
 
-Préparation des dossiers médicaux pour l’archivage
+## Préparation des dossiers médicaux pour l’archivage
 Pour chaque dossier enlevé du local à dossiers :
 En Medispring :
 •	Soyez sure que le dossier est inactive 
@@ -40,12 +41,12 @@ o	DC : date du dernier contact	« DC : 13/09/2023 »
 •	Mettez un cachet avec « Archivé + Année » 
 •	fermer bien l’enveloppe
 
-Trier de A-Z de large volumes des dossiers
+## Trier de A-Z de large volumes des dossiers
 Si vous avez multiple dossiers à archiver, trier les d’abord de A-Z. 
 Utiliser le sol pour aller plus vite et trier sur un pilier par lettre dans un cercle autour de vous. Après vous triez dans la lettre individuelle. Donc d’abord 26 piliers, après dans la A, dans le B, dans le C.  
 Si vous avez des problèmes avec l’alphabet : il y a plein de video sur YouTube pour vous aider de l’apprendre.
  
-Archiver dossiers dans la cave
+## Archiver dossiers dans la cave
 Mettez le dossier dans le tiroir/ la boite. C’est hyper important que vous trier bien. Sinon le dossier sera de facto perdu. Si vous voyez des dossiers dedans qui sont pas trier juste, merci de re-trier la boite/le tirroir. 
 Avant 2023 il y avait un archive séparé pour les Décédés (marqué DCD) : ça sert à rien pour les garder séparément, donc nous sommes en train de les trier entre les autres dossiers archivés. 
 En 2023/2024 nous allons vers seulement 2 archives :
@@ -57,7 +58,7 @@ Dans les tiroirs et boites dans la cave, de A-Z.
 
 
 
-Détruire dossiers
+## Détruire dossiers
 Lister les dossiers détruits dans un registre/liste ? 
 Des poubelles spéciaux seront loué chez une firme spécialisé, quand c’est plein => appelez la firme.   
 Procédure nettoyage 2023 :
