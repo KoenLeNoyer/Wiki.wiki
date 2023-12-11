@@ -1,5 +1,5 @@
 
-# procédure standard
+# Procédure standard
 
 ## Intro [ChatGPT]
 L'archivage des dossiers médicaux est essentiel pour assurer la confidentialité, la sécurité et l'accessibilité aux informations médicales des patients. Ce manuel fournit des instructions détaillées sur la manière d'archiver les dossiers médicaux dans la maison médicale Le Noyer. Suivez attentivement ces étapes pour garantir un archivage efficace et organisé. 
@@ -70,7 +70,7 @@ Les rails des dossiers était tellement remplit que c’était devenu très dur 
 Donc une reset des procédures et une campagne de nettoyage était nécessaire. Plusieurs personnes le demandait. 
 Dans l’été 2023, après décision en OG, Yullisa a enlevé 350 dossiers inactifs du local à dossier. Un part considérable était déjà désactivé depuis plus que 5 ans, le record était 15 ans. C’était claire que les procédures et méthodes utilisés jusqu’à ce moment était insuffisants et inconsistants. 
  
-Procédure pour les 350 dossiers ‘oubliés’:
+##Procédure pour les 350 dossiers ‘oubliés’:
 
 Étappe 1 : 	100% done
 -	Enlever dossiers inactifs du local à dossier
