@@ -10,9 +10,9 @@ Etape 2 :	100% done
 
 Etape 3 :	100% done
 
--	Re-chercher de nouveau chaque dossier en MediSpring pour :
-  - noter « Dossier Archivé 2023 »
-  - Contrôle inactif/actif
+-	Re-chercher de nouveau chaque dossier en MediSpring pour 
+    - noter « Dossier Archivé 2023 »
+    - Contrôle inactif/actif
 
 Etape 4 : 	100% done
 
