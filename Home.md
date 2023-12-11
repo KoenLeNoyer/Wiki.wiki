@@ -1,6 +1,6 @@
 
 Ceci n'est pas un test 
-_ce wiki est public, donc il n'y a pas des données personnelles, ni présentiels dedans._ 
+_ ce wiki est public, donc il n'y a pas des données personnelles, ni présentiels dedans. _ 
 
 * [[Organisation]]
 * [[Gestion]]
