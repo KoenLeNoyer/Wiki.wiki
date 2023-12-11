@@ -1,8 +1,10 @@
 
-## Procédure attrapage 2023
+## rattrapage 2020-2023
+
 Adapté au volume d’attrapage
 
-A cause d’une incohérence entre les procédures théorétiques et le travail effectivement faites durant les dernières années, nous savaient que une campagne de rattrapage était nécessaire. 
+À cause d’une incohérence entre les procédures théorétiques et le travail effectivement faites durant les dernières années, nous savaient qu'une campagne de rattrapage était nécessaire. 
+
 Les rails des dossiers étaient tellement rempli que c’était devenu très dur pour ajouter des nouveaux dossiers papiers. Même vite prendre un dossier papier était devenu un exercice physique pour l’accueillant. On avait aussi des difficultés parfois à trouver le dossir. 
 
 Donc une **reset** des procédures et une campagne de nettoyage était nécessaire. Plusieurs personnes le demandaient. 
