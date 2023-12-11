@@ -6,8 +6,7 @@
 Etape 2 :	100% done
 -	Mettez en enveloppes et notez nom + date naissance
 -	Rechercher dans MediSpring et notez date dernier contact + cachet
--	Fermer bien enveloppe
--	Trier de A-Z
+-	Trier de A-Z (boulot physique ! pas fait en une heure pour 350 dossiers)
 
 Etape 3 :	100% done
 
