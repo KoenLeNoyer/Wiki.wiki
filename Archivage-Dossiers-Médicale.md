@@ -85,15 +85,16 @@ Etape 2 :	100% done
 
 Etape 3 :	100% done
 -	Re-chercher de nouveau chaque dossier en Medispring pour :
-o	noter « Dossier Archivé 2023 »
-o	controle inactif/actif
+  - noter « Dossier Archivé 2023 »
+  - controle inactif/actif
 
 Etape 4 : 	100% done
--	Trier les 150 (?) dossiers qui trainaient dèjà de aout 2020 sur le plateau entre les 350 dossiers. 
+- Trier les 150 (?) dossiers qui trainaient dèjà de aout 2020 sur le plateau entre les 350 dossiers. 
 
 Etape 5 : 
 De A > Z : 
--	Regarder date du dernier contact dossiers existants dans tiroirs
+- Regarder date du dernier contact dossiers existants dans les tiroirs
+- 
 
 
 
