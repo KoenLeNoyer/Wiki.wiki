@@ -11,3 +11,8 @@
 * politique télétravail
 * politique salarial
 * politique dons
+
+<table>
+<tr><td>a</td></tr>
+<tr><td>b</td></tr>
+</table>
