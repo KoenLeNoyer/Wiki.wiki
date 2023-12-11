@@ -32,7 +32,8 @@ Le code pour les AMU est simplement [AMU].
 # exporter RDV depuis MediSpring
 * Dans Outils > Rapports > Statistiques > Agenda 
 * Sélectionner les options :
-![image](https://github.com/KoenLeNoyer/Facturation-/assets/150908102/d11e22c6-2875-4585-82d9-7876e92c3fb2)
+![285797076-d11e22c6-2875-4585-82d9-7876e92c3fb2](https://github.com/KoenLeNoyer/Wiki/assets/150908102/9533a52f-6620-4f0d-8eee-c3f601f47a83)
+
 * [Télécharger]
 * enregistre l'Excel aussi dans le dossier sous 'EXPORTS TRIMESTRIELS'
 
