@@ -1,15 +1,11 @@
-## Procédure pour les 350 dossiers ‘ratrapage’:
-
-1. banana
-1. citron
-1. mlqsdjf
+## Procédure pour les 350 dossiers ‘rattrapage’:
 
 1. **Enlever dossiers inactifs** 
- - du local à dossier => 350 enlevé par Yulissa (été 2023)
+ - du local à dossier => 350 enlevés par Yulissa (été 2023)
 100% done
 
 
-2. **preparation dossier pour archivage**
+2. **Préparation dossier pour archivage**
 - Mettez en enveloppes et notez nom + date naissance
 - Rechercher dans MediSpring et notez date dernier contact + cachet
 100% done
@@ -25,13 +21,13 @@
     - Contrôle inactif/actif => trouvé une 20 anomalies (dossier rouvert, ou jamais inactifs)
 100% done, fini 11/12/2023
 
-1. **Enlever anciens dossiers (+30 ans)**
+5. **Enlever anciens dossiers (+30 ans)**
   - Dans les tiroirs (+boites au-dessus), de A > Z 
   - Ouvrir enveloppe si pas de date du dernier contact (ni date archivée, ni date dégrossie) et cherche la dernière date.
   - notez "DC : date" sur l'enveloppe
   - si > 30 ans => lister + détruire dossier
 
-0. **Mettez nouveaux dans l'archive existante**
+6. **Mettez nouveaux dans l'archive existante**
 Trier les 500 dossiers d'étape précédente entre les dossiers déjà dans les tiroirs. 
 15% done (on fait au même moment qu'étape 5)
 
@@ -40,20 +36,20 @@ Trier les 500 dossiers d'étape précédente entre les dossiers déjà dans les 
 Nous avons encore travail pour 3 à 6 mois, pour finir étape 5 et 6.
 
 
-0. **intégrer DCD entre les autres dossiers archivés**
+7. **intégrer DCD entre les autres dossiers archivés**
 Dans les tiroirs (+boites) Trier les DCD entre les autres. Car il n'y a aucune raison pour avoir les dossiers DCD séparée. Les autres peuvent mourir après désabonnement aussi. 
 - pas assez de place maintenant pour les mettre ensemble. 
 
 5% done (en suspense)
 
-0. **ranger**
+8. **ranger**
 déplacer les dossiers vers autre local
 
 problème 1: pas assez des tiroirs, mais si remplacer tous tiroirs par boites, besoin de 80 boites ! Solution: tirroirs en bas contre le mur avec 2 boites au déssus. Plus que 23 boites et tiroirs commencent à plier + devient dangereux et lourd.
 
 problème 2: dossiers médicaux ne peuvent pas être ensemble avec matériaux de l'atelier couture (trop accessible !). Les dossiers doivent être dans un local fermé en clés ou seulement l'équipe a accès.  
 
-0. **petits dossiers**
+9. **petits dossiers**
 à voir aussi la boite devant bureau Luisa. 
 
 
