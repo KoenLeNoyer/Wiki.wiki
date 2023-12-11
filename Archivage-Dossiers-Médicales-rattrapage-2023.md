@@ -28,6 +28,7 @@ Etape 5: **Enlever anciens dossiers (+30 ans)**
   - si > 30 ans => lister + détruire dossier
 
 Etape 6:  **Mettez nouveaux dans l'archive existante**
+
 Trier les 500 dossiers d'étape précédente entre les dossiers déjà dans les tiroirs. 
 15% done (on fait au même moment qu'étape 5)
 
@@ -37,12 +38,14 @@ Nous avons encore travail pour 3 à 6 mois, pour finir étape 5 et 6.
 
 
 Etape 7: **intégrer DCD entre les autres dossiers archivés**
+
 Dans les tiroirs (+boites) Trier les DCD entre les autres. Car il n'y a aucune raison pour avoir les dossiers DCD séparée. Les autres peuvent mourir après désabonnement aussi. 
   - pas assez de place maintenant pour les mettre ensemble. 
 
 5% done (en suspense)
 
 Etape 8:  **ranger**
+
 déplacer les dossiers vers autre local
 
 problème 1: pas assez des tiroirs, mais si remplacer tous tiroirs par boites, besoin de 80 boites ! Solution: tirroirs en bas contre le mur avec 2 boites au déssus. Plus que 23 boites et tiroirs commencent à plier + devient dangereux et lourd.
@@ -50,6 +53,7 @@ problème 1: pas assez des tiroirs, mais si remplacer tous tiroirs par boites, b
 problème 2: dossiers médicaux ne peuvent pas être ensemble avec matériaux de l'atelier couture (trop accessible !). Les dossiers doivent être dans un local fermé en clés ou seulement l'équipe a accès.  
 
 Etape 9:  **petits dossiers**
+
 à voir aussi la boite devant bureau Luisa. 
 
 
