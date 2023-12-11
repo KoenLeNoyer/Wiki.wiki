@@ -1,7 +1,7 @@
 ## Procédure pour les 350 dossiers ‘ratrapage’:
 
 Étappe 1 : 	100% done
--	Enlever dossiers inactifs du local à dossier
+-	Enlever dossiers inactifs du local à dossier => 350 enlevé par Yulissa (été 2023)
 
 Etape 2 :	100% done
 -	Mettez en enveloppes et notez nom + date naissance
