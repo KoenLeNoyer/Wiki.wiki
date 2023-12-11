@@ -19,7 +19,7 @@ La désactivation du dossier se fait en Medispring, sur la fiche administrative.
 
 Nous laissons le dossier papier dans le local à dossiers. Cela permet d’encore facilement retrouver le dossier pour finaliser ou envoyer l’original au patient. Ci non, le dossier risque d’être quelque part dans les étapes suivantes. 
 
-Enlever les dossiers papiers du local à dossiers 
+## Enlever les dossiers papiers du local à dossiers 
 Une fois par ans, nous enlevons tous les dossiers inactifs du local à dossiers. 
 Méthode proposé :
 Le gestionnaire fournira la liste des patients actifs. Tous dossiers qui ne sont pas sur cette liste doivent être enlevé du local à dossiers. 
