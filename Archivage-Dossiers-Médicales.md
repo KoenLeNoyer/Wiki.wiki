@@ -63,12 +63,4 @@ Dans les tiroirs et boites dans la cave, de A-Z.
 
 ## Détruire dossiers
 Lister les dossiers détruits dans un registre/liste ? 
-Des poubelles spéciaux seront loué chez une firme spécialisé, quand c’est plein => appelez la firme.   
-Procédure nettoyage 2023 :
-Adapté au volume d’attrapage
-
-A cause d’une incohérence entre les procédures théorétiques et le travail effectivement faites durant les dernières années nous savaient que une campagne de nettoyage / rattrapage était nécessaire. 
-Les rails des dossiers était tellement remplit que c’était devenu très dur pour ajouter des nouveaux dossiers papiers. Même vite prendre un dossier papier était devenu un exercice physique pour l’accueillant. On avait aussi des dossiers perdus. 
-Donc une reset des procédures et une campagne de nettoyage était nécessaire. Plusieurs personnes le demandait. 
-Dans l’été 2023, après décision en OG, Yullisa a enlevé 350 dossiers inactifs du local à dossier. Un part considérable était déjà désactivé depuis plus que 5 ans, le record était 15 ans. C’était claire que les procédures et méthodes utilisés jusqu’à ce moment était insuffisants et inconsistants. 
-
+Des poubelles spéciales sont loués chez une firme spécialisée, quand c’est plein => Martin appelle la firme 
