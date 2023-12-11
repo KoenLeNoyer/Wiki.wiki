@@ -7,7 +7,7 @@ Adapté au volume d’attrapage
 
 Les rails des dossiers étaient tellement rempli que c’était devenu très dur pour ajouter des nouveaux dossiers papiers. Même vite, prendre un dossier papier était devenu un exercise physique pour l’accueillant. On avait aussi des difficultés parfois à trouver le dossier. 
 
-Donc une **reset** des procédures et une campagne de nettoyage était nécessaire. Plusieurs personnes le demandaient. 
+Donc une **reset** des procédures et une campagne de nettoyage était nécessaire. Plusieurs personnes et secteurs le demandaient. 
 
 Dans l’été 2023, après décision en OG, Yullisa a enlevé 350 dossiers inactifs du local à dossier. Un part considérable était déjà désactivé depuis plus que 5 ans, le record était 15 ans. C’était claire que les procédures et méthodes utilisées jusqu’à ce moment n'était plus cohérentes. 
 
