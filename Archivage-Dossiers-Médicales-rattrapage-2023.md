@@ -1,31 +1,31 @@
 ## Procédure pour les 350 dossiers ‘rattrapage’:
 
 1. **Enlever dossiers inactifs** 
- - du local à dossier => 350 enlevés par Yulissa (été 2023)
+  - du local à dossier => 350 enlevés par Yulissa (été 2023)
 100% done
 
 
 2. **Préparation dossier pour archivage**
-- Mettez en enveloppes et notez nom + date naissance
-- Rechercher dans MediSpring et notez date dernier contact + cachet
+  - Mettez en enveloppes et notez nom + date naissance
+  - Rechercher dans MediSpring et notez date dernier contact + cachet
 100% done
 
 3. **trier**
-- Trier de A-Z (boulot physique ! pas fait en une heure pour 350 dossiers)
-- Trier les 150 dossiers qui étaient déjà d'aout 2020 (COVID!) sur le plateau entre les 350 dossiers. => 500 dossiers ensemble. 
+  - Trier de A-Z (boulot physique ! pas fait en une heure pour 350 dossiers)
+  - Trier les 150 dossiers qui étaient déjà d'aout 2020 (COVID!) sur le plateau entre les 350 dossiers. => 500 dossiers ensemble. 
 100% done
 
 4. **finalisation en Medispring**
-- regarder de nouveau les 500 dossiers en MediSpring pour 
-    - noter « Dossier Archivé 2023 » (si pas déjà noté pour dossiers archivé en été 2020)
-    - Contrôle inactif/actif => trouvé une 20 anomalies (dossier rouvert, ou jamais inactifs)
+  - regarder de nouveau les 500 dossiers en MediSpring pour 
+      - noter « Dossier Archivé 2023 » (si pas déjà noté pour dossiers archivé en été 2020)
+      - Contrôle inactif/actif => trouvé une 20 anomalies (dossier rouvert, ou jamais inactifs)
 100% done, fini 11/12/2023
 
 5. **Enlever anciens dossiers (+30 ans)**
-  - Dans les tiroirs (+boites au-dessus), de A > Z 
-  - Ouvrir enveloppe si pas de date du dernier contact (ni date archivée, ni date dégrossie) et cherche la dernière date.
-  - notez "DC : date" sur l'enveloppe
-  - si > 30 ans => lister + détruire dossier
+    - Dans les tiroirs (+boites au-dessus), de A > Z 
+    - Ouvrir enveloppe si pas de date du dernier contact (ni date archivée, ni date dégrossie) et cherche la dernière date.
+    - notez "DC : date" sur l'enveloppe
+    - si > 30 ans => lister + détruire dossier
 
 6. **Mettez nouveaux dans l'archive existante**
 Trier les 500 dossiers d'étape précédente entre les dossiers déjà dans les tiroirs. 
@@ -38,7 +38,7 @@ Nous avons encore travail pour 3 à 6 mois, pour finir étape 5 et 6.
 
 7. **intégrer DCD entre les autres dossiers archivés**
 Dans les tiroirs (+boites) Trier les DCD entre les autres. Car il n'y a aucune raison pour avoir les dossiers DCD séparée. Les autres peuvent mourir après désabonnement aussi. 
-- pas assez de place maintenant pour les mettre ensemble. 
+  - pas assez de place maintenant pour les mettre ensemble. 
 
 5% done (en suspense)
 
