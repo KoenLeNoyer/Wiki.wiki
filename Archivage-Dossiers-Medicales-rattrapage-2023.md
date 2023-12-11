@@ -5,7 +5,7 @@ Adapté au volume d’attrapage
 
 À cause d’une incohérence entre les procédures et le travail effectué durant les dernières années, nous savaient qu'une campagne de rattrapage était nécessaire. 
 
-Les rails des dossiers étaient tellement rempli que c’était devenu très dur pour ajouter des nouveaux dossiers papiers. Même vite, prendre un dossier papier était devenu un exercise physique pour l’accueillant. On avait aussi des difficultés parfois à trouver le dossier. 
+Les rails des dossiers étaient tellement rempli que c’était devenu très dur pour ajouter des nouveaux dossiers papiers. Même vite, prendre un dossier papier était devenu un exercise physique pour l’accueillant. On avait aussi des difficultés parfois à trouver un dossier. 
 
 Donc une **reset** des procédures et une campagne de nettoyage était nécessaire. Plusieurs personnes et secteurs le demandaient. 
 
