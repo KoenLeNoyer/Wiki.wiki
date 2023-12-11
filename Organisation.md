@@ -13,6 +13,6 @@
 * politique dons
 
 <table>
-<tr><td>a</td></tr>
-<tr><td>b</td></tr>
+<tr><td>a</td><td>a</td></tr>
+<tr><td>b</td><td>a</td></tr>
 </table>
