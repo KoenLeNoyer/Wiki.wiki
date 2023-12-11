@@ -1,5 +1,5 @@
 
-Ceci n'est pas une test
+Ceci n'est pas un test
 
 * [[Organisation]]
 * [[Gestion]]
