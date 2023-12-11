@@ -10,11 +10,13 @@ Etape 2 :	100% done
 -	Trier de A-Z
 
 Etape 3 :	100% done
+
 -	Re-chercher de nouveau chaque dossier en MediSpring pour :
   - noter « Dossier Archivé 2023 »
   - Contrôle inactif/actif
 
 Etape 4 : 	100% done
+
 - Trier les 150 dossiers qui étaient déjà d'aout 2020 (COVID!) sur le plateau entre les 350 dossiers. => 500 dossiers ensemble. 
 
 Etape 5 :       15% done
@@ -25,8 +27,10 @@ Dans les tiroirs (+boites au-dessus), de A > Z :
   - si > 30 ans => lister + détruire dossier
 
 Etape 6:        15% done (on fait au même moment qu'étape 5)
+
 Trier les 500 dossiers d'étape précédente entre les dossiers déjà dans les tiroirs. 
 
 Etape 7:        5% done (en suspense)
+
 Dans les tiroirs (+boites) Trier les DCD entre les autres. Car il n'y a aucune raison pour avoir les dossiers DCD séparée. Les autres peuvent mourir après désabonnement aussi. 
 
