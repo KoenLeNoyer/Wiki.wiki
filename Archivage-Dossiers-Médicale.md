@@ -9,11 +9,11 @@ Nous sommes obligés de garder les données médicales pour une période de 30 a
 
 ## Désactivation des dossiers en Medispring
 Les dossiers sont désactives quand :
-•	Le patient se désabonne (ou s’inscrit comme AMU chez un autre soignant)
-•	Le patient est désabonné par la Maison Médicale (procédure spécifique)
-•	Le patient meurt
-•	Dehors forfait : le patient ne venait pas depuis > 2 ans (voyez procédure spécifique)
-•	En forfait : le patient ne venait pas depuis > 5 ans (voyez procédure spécifique)
+-	Le patient se désabonne (ou s’inscrit comme AMU chez un autre soignant)
+- Le patient est désabonné par la Maison Médicale (procédure spécifique)
+- Le patient meurt
+- Dehors forfait : le patient ne venait pas depuis > 2 ans (voyez procédure spécifique)
+- En forfait : le patient ne venait pas depuis > 5 ans (voyez procédure spécifique)
 La désactivation du dossier se fait en Medispring, sur la fiche administrative. Seulement par Koen et Roman.  
 Nous laissons le dossier papier dans le local à dossiers. Cela permet d’encore facilement retrouver le dossier pour finaliser ou envoyer l’original au patient. Ci non, le dossier risque d’être quelque part dans les étapes suivantes. 
 
@@ -22,24 +22,25 @@ Une fois par ans, nous enlevons tous les dossiers inactifs du local à dossiers.
 Méthode proposé :
 Le gestionnaire fournira la liste des patients actifs. Tous dossiers qui ne sont pas sur cette liste doivent être enlevé du local à dossiers. 
 Méthodes alternatives :
-•	Nous gardons une liste en Excel avec chaque dossier désactivé => ne marche pas car tout le monde à la possibilité technique de désactiver en Medispring et nous raterons 1/3 des désactivations. 
-•	Dans le future nous demandons à Medispring la possibilité de sortir des listes avec date de désactivation du dossier, ceci n’est pas encore possible.
+- Nous gardons une liste en Excel avec chaque dossier désactivé => ne marche pas car tout le monde à la possibilité technique de désactiver en Medispring et nous raterons 1/3 des désactivations. 
+- Dans le future nous demandons à Medispring la possibilité de sortir des listes avec date de désactivation du dossier, ceci n’est pas encore possible.
 
 ## Préparation des dossiers médicaux pour l’archivage
 Pour chaque dossier enlevé du local à dossiers :
 En Medispring :
-•	Soyez sure que le dossier est inactive 
-•	Mettez dans la Note Administrative :  « Dossier archivé 2024 »
-•	Rechercher la date du dernier contact avec le patient
+- Soyez sure que le dossier est inactive 
+- Mettez dans la Note Administrative :  « Dossier archivé 2024 »
+- Rechercher la date du dernier contact avec le patient
+
 Mettez en enveloppes : 
-•	Enlever de la farde jaune
-•	mettez le dossier dans une enveloppe A4
-•	Notez sur l’enveloppe en orientation paysage:
-o	Nom + Prénom			« DUBOIS Alain »
-o	DN : date de naissance		« DN : 11/09/2001 »
-o	DC : date du dernier contact	« DC : 13/09/2023 »
-•	Mettez un cachet avec « Archivé + Année » 
-•	fermer bien l’enveloppe
+- Enlever de la farde jaune
+- mettez le dossier dans une enveloppe A4
+- Notez sur l’enveloppe en orientation paysage:
+  - Nom + Prénom			« DUBOIS Alain »
+  - DN : date de naissance		« DN : 11/09/2001 »
+  - DC : date du dernier contact	« DC : 13/09/2023 »
+- Mettez un cachet avec « Archivé + Année » 
+- fermer bien l’enveloppe
 
 ## Trier de A-Z de large volumes des dossiers
 Si vous avez multiple dossiers à archiver, trier les d’abord de A-Z. 
