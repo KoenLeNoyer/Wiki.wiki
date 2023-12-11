@@ -83,7 +83,7 @@ Etape 2 :	100% done
 -	Fermer bien enveloppe
 -	Trier de A-Z
 
-Etape 3 :	50% done
+Etape 3 :	100% done
 -	Re-chercher de nouveau chaque dossier en Medispring pour :
 o	noter « Dossier Archivé 2023 »
 o	controle inactif/actif
