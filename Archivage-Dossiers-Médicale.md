@@ -14,7 +14,9 @@ Les dossiers sont désactivés quand :
 - Le patient meurt
 - Dehors forfait : le patient ne venait pas depuis > 2 ans (voyez procédure spécifique)
 - En forfait : le patient ne venait pas depuis > 5 ans (voyez procédure spécifique)
+
 La désactivation du dossier se fait en Medispring, sur la fiche administrative. Seulement par Koen et Roman.  
+
 Nous laissons le dossier papier dans le local à dossiers. Cela permet d’encore facilement retrouver le dossier pour finaliser ou envoyer l’original au patient. Ci non, le dossier risque d’être quelque part dans les étapes suivantes. 
 
 Enlever les dossiers papiers du local à dossiers 
