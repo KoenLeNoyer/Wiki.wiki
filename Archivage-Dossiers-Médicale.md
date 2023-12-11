@@ -71,33 +71,4 @@ A cause d’une incohérence entre les procédures théorétiques et le travail 
 Les rails des dossiers était tellement remplit que c’était devenu très dur pour ajouter des nouveaux dossiers papiers. Même vite prendre un dossier papier était devenu un exercice physique pour l’accueillant. On avait aussi des dossiers perdus. 
 Donc une reset des procédures et une campagne de nettoyage était nécessaire. Plusieurs personnes le demandait. 
 Dans l’été 2023, après décision en OG, Yullisa a enlevé 350 dossiers inactifs du local à dossier. Un part considérable était déjà désactivé depuis plus que 5 ans, le record était 15 ans. C’était claire que les procédures et méthodes utilisés jusqu’à ce moment était insuffisants et inconsistants. 
- 
-## Procédure pour les 350 dossiers ‘ratrapage’:
-
-Étappe 1 : 	100% done
--	Enlever dossiers inactifs du local à dossier
-
-Etape 2 :	100% done
--	Mettez en enveloppes et notez nom + date naissance
--	Rechercher dans Medispring et notez date dernier contact + cachet
--	Fermer bien enveloppe
--	Trier de A-Z
-
-Etape 3 :	100% done
--	Re-chercher de nouveau chaque dossier en Medispring pour :
-  - noter « Dossier Archivé 2023 »
-  - controle inactif/actif
-
-Etape 4 : 	100% done
-- Trier les 150 (?) dossiers qui trainaient dèjà de aout 2020 sur le plateau entre les 350 dossiers. 
-
-Etape 5 : 
-De A > Z : 
-- Regarder date du dernier contact dossiers existants dans les tiroirs
-- 
-
-
-
-
-
 
