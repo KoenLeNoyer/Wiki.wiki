@@ -1,4 +1,4 @@
 Dossiers Medicales papiers:
-- [[Demande copie Dossier Médicale]]
-- [[Archivage Dossiers Médicales]] (procédure standard)
+- [[Demande copie Dossier Medicale]]
+- [[Archivage Dossiers Medicales]] (procédure standard)
 - [[Archivage Dossiers Médicales rattrapage 2023]]
