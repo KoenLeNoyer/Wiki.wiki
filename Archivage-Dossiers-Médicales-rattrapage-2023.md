@@ -11,7 +11,7 @@ Donc une **reset** des procédures et une campagne de nettoyage était nécessai
 
 Dans l’été 2023, après décision en OG, Yullisa a enlevé 350 dossiers inactifs du local à dossier. Un part considérable était déjà désactivé depuis plus que 5 ans, le record était 15 ans. C’était claire que les procédures et méthodes utilisées jusqu’à ce moment n'était plus cohérentes. 
 
-En septembre 2023, après feu vert de l'OG et l'OS, des étudiants sont engagés pour nous aider à bien rattraper. Et finalement de mettre tous en ordre pour finir avec une seule archive, qui est à jour, facilement accessible, avec des procédures claires. Ceci est un vrai boulot, un processus qui prendra du temps et la coopération de tous. 
+En septembre 2023, après feu vert de l'OG et l'OS, des étudiants sont engagés (2-3 fois par semaine, en bloc des 4h) pour nous aider à bien rattraper. Et finalement de mettre tous en ordre pour finir avec une seule archive, qui est à jour, facilement accessible, avec des procédures claires. Ceci est un vrai boulot, un processus qui prendra du temps et la coopération de tous. 
 
 ## Etapes
 
