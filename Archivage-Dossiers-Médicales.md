@@ -50,14 +50,19 @@ Utiliser le sol pour aller plus vite et trier sur un pilier par lettre dans un c
 Si vous avez des problèmes avec l’alphabet : il y a plein de video sur YouTube pour vous aider de l’apprendre.
  
 ## Archiver dossiers dans la cave
-Mettez le dossier dans le tiroir/ la boite. C’est hyper important que vous trier bien. Sinon le dossier sera de facto perdu. Si vous voyez des dossiers dedans qui sont pas trier juste, merci de re-trier la boite/le tirroir. 
+Mettez le dossier dans le tiroir/ la boite. C’est hyper important que vous trier bien. Sinon le dossier sera de facto perdu. Si vous voyez des dossiers dedans qui sont pas trier juste, merci de re-trier la boite/le tirroir.
+
+Enlever dossiers > 30 ans
+Dans les tiroirs et boites dans la cave, de A-Z.
+
+## DCD et petits dossiers
 Avant 2023 il y avait un archive séparé pour les Décédés (marqué DCD) : ça sert à rien pour les garder séparément, donc nous sommes en train de les trier entre les autres dossiers archivés. 
+
 En 2023/2024 nous allons vers seulement 2 archives :
 -	les grands dossiers (incluant les dégrossissements). 
 -	les petits dossiers 
 
-Enlever dossiers > 30 ans
-Dans les tiroirs et boites dans la cave, de A-Z.
+
 
 
 
