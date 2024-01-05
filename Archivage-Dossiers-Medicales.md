@@ -1,6 +1,4 @@
-
-# Procédure standard
-BROUILLON de proposition
+`BROUILLON de proposition`
 
 ## Intro (par ChatGPT)
 L'archivage des dossiers médicaux est essentiel pour assurer la confidentialité, la sécurité et l'accessibilité aux informations médicales des patients. Ce manuel fournit des instructions détaillées sur la manière d'archiver les dossiers médicaux dans la maison médicale Le Noyer. Suivez attentivement ces étapes pour garantir un archivage efficace et organisé. 
