@@ -47,7 +47,6 @@ Mettez en enveloppes :
 ## Trier de A-Z de large volumes des dossiers
 Si vous avez multiple dossiers à archiver, trier les d’abord de A-Z. 
 Utiliser le sol pour aller plus vite et trier sur un pilier par lettre dans un cercle autour de vous. Après vous triez dans la lettre individuelle. Donc d’abord 26 piliers, après dans la A, dans le B, dans le C.  
-Si vous avez des problèmes avec l’alphabet : il y a plein de video sur YouTube pour vous aider de l’apprendre.
  
 ## Archiver dossiers dans la cave
 Mettez le dossier dans le tiroir/ la boite. C’est hyper important que vous trier bien. Sinon le dossier sera de facto perdu. Si vous voyez des dossiers dedans qui sont pas trier juste, merci de re-trier la boite/le tirroir.
