@@ -37,7 +37,7 @@ Mettez en enveloppes :
 - Enlever de la farde jaune
 - mettez le dossier dans une enveloppe A4
 - Notez sur l’enveloppe en orientation paysage:
-  - Nom + Prénom			« DUBOIS Alain »
+  - Nom + Prénom			« DUBOIS Marie-Antoinette »
   - DN : date de naissance		« DN : 11/09/2001 »
   - DC : date du dernier contact	« DC : 13/09/2023 »
 - Mettez un cachet avec « Archivé + Année » 
