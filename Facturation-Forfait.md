@@ -9,4 +9,4 @@
 1. [[Envoyer la facturation|Facturation Forfait - Envoyer la facturation]]
 
 # Facturations refusé
-[[Facturation forfait - renvoyé]]
+[[Renvoyez une facturation|Facturation forfait Renvoyez]]
