@@ -7,3 +7,6 @@
 1. [[Suivi dossiers en recherche|Facturation Forfait - Suivi dossiers en recherche]] (a faire)
 1. [[Vérifier montant mensuel Forfait|Facturation Forfait Vérifier montant mensuel Forfait]]
 1. [[Envoyer la facturation|Facturation Forfait - Envoyer la facturation]]
+
+# Facturations refusé
+[[Facturation forfait - renvoyé]]
