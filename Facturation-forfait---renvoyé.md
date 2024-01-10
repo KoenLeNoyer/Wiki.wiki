@@ -3,12 +3,18 @@ Quand un fichier est refusé dans son entièrté:
 
 alors vous aura deux options:
 ## renvoyé toute la facturation pour un OA.
-![image](https://github.com/KoenLeNoyer/Wiki/assets/150908102/10581045-876d-418f-a869-a0210e0afe7b)
-
 À faire en cas de bug de communication vers la mutuelle ou bug de traitement des fichiers en interne chez la mutuelle. 
 
 
+![image](https://github.com/KoenLeNoyer/Wiki/assets/150908102/10581045-876d-418f-a869-a0210e0afe7b)
+
+
+
+
 ## envoyé une facturation après adaptions
+À faire en cas de trop d'erreurs (>5%). Par example beaucoup des NEO au début d'année. 
+
+
 - sur l'onglet résume, pour le OA concernant, cliquez : 
 ![image](https://github.com/KoenLeNoyer/Wiki/assets/150908102/fe032528-9522-4ffe-aca5-a4ec692a5121)
 - après mettez tous les lignes sur 'refusé, à refacturer'
