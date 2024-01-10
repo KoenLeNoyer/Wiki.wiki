@@ -20,5 +20,6 @@ alors vous aura deux options:
 - mettez tous les lignes sur 'refusé, à refacturer'
 ![image](https://github.com/KoenLeNoyer/Wiki/assets/150908102/3ebfaad7-c0ac-47c1-9919-494e5038bf7f)
 - retournez dans la dernière facturation, sur l'onglet 'contenu', et enlèvent un par un les lignes que tu ne veux pas refacturer en les mettant sur 'refusé, ne pas refacturer'
+![image](https://github.com/KoenLeNoyer/Wiki/assets/150908102/6cb4cbee-046a-4d22-b0d5-a6ad59e39a28)
 - 'Ajoutez une nouvelle facturation' et tu sélectionnes seulement le OA concerné. Tu auras une deuxieme facturation avec le même numéro de facturation, mais cela n'est pas grave. Envoie la nouvelle facturation.
 
