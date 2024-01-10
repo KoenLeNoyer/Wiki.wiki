@@ -1,0 +1,18 @@
+Quand un fichier est refusé dans son entièrté:
+![image](https://github.com/KoenLeNoyer/Wiki/assets/150908102/fef27f2b-af84-4280-9e0c-e4f45b65fe97)
+
+alors vous aura deux options:
+## renvoyé toute la facturation pour un OA.
+![image](https://github.com/KoenLeNoyer/Wiki/assets/150908102/10581045-876d-418f-a869-a0210e0afe7b)
+
+À faire en cas de bug de communication vers la mutuelle ou bug de traitement des fichiers en interne chez la mutuelle. 
+
+
+## envoyé une facturation après adaptions
+- sur l'onglet résume, pour le OA concernant, cliquez : 
+![image](https://github.com/KoenLeNoyer/Wiki/assets/150908102/fe032528-9522-4ffe-aca5-a4ec692a5121)
+- après mettez tous les lignes sur 'refusé, à refacturer'
+![image](https://github.com/KoenLeNoyer/Wiki/assets/150908102/3ebfaad7-c0ac-47c1-9919-494e5038bf7f)
+- après retourne dans la dernière facturation et enlèvent des lignes que tu ne veux pas refacturer en les mettant sur 'refusé, ne pas refacturer'
+- 'Ajoutez une nouvelle facturation' et tu sélectionnes seulement le OA concerné. Tu auras une deuxieme facturation avec le même numéro de facturation, mais cela n'est pas grave. Envoie la nouvelle facturation.
+
