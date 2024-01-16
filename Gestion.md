@@ -1,5 +1,8 @@
 ## Finances
 
+## suivi patients
+- lister patients
+
 ## Facturation
 - [[Facturation Forfait]]
 - [[Facturation AMU]]
