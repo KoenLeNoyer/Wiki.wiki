@@ -2,6 +2,7 @@
 
 ## suivi patients
 - lister patients
+- [[compte annuel des patients]]
 
 ## Facturation
 - [[Facturation Forfait]]
