@@ -10,5 +10,7 @@
 1. [[Vérifier montant mensuel Forfait|Facturation Forfait Vérifier montant mensuel Forfait]]
 1. [[Envoyer la facturation|Facturation Forfait - Envoyer la facturation]]
 
-## Facturations refusé
+## Facturation refusée
 [[Renvoyez une facturation|Facturation forfait Renvoyez]]
+
+# Chiffres
