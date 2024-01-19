@@ -1,3 +1,3 @@
 Dans Medilist
 
-dans le [[forfait]] blablabla
+dans le [[facturation forfait]] blablabla
