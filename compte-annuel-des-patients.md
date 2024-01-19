@@ -1,6 +1,6 @@
 Dans Medilist
 
-dans le [[facturation forfait]] blablabla
+dans le [[facturation forfaite]] blablabla
 
 * banana
 * 
