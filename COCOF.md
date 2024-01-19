@@ -7,3 +7,4 @@ La Commission communautaire française de la Région de Bruxelles-Capitale ou CO
 Il existe de même au sein de la Région une Commission communautaire flamande (la VGC-Vlaamse Gemeenschapscommissie) et une Commission communautaire commune (COCOM). 
 
 # Subside COCOF
+![Sans titre](https://github.com/KoenLeNoyer/Wiki/assets/150908102/6902ed50-e8f8-499b-9e32-45fd8000b566)
