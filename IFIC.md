@@ -21,6 +21,8 @@ Le Fébi envoie le décompte à compléter en début d'année (février en 2024)
 
 Les anciens décomptes se trouvent dans le dossier suivant : Y:\ORGANE DE GESTION\Gestion du Personnel\IFIC
 
-Il s'agit d'un fichier excel ou doivent être renseignés tous les employés de la maison médicale ainsi que le calcul de leur DELTA (écart entre leur salaire actuel IFIC et leur ancien barême appliqué) PAR MOIS (attention aux changements d'ancienneté en cours d'année et aux changements de temps de travail pouvant affecter le salaire). Les détails sont précisés dans les notes explicatives jointes avec la demande.
+Il s'agit d'un fichier excel ou doivent être renseignés tous les employés de la maison médicale ainsi que le calcul de leur DELTA (écart entre leur salaire actuel IFIC et leur ancien barême appliqué) PAR MOIS (attention aux changements d'ancienneté en cours d'année et aux changements de temps de travail pouvant affecter le salaire ; S'il y a des changements au cours du mois, c'est le dernier jour du mois qui prime). Les détails sont précisés dans les notes explicatives jointes avec la demande.
 
-Pour compléter la première page.......................................
+Pour compléter la première page, il est possible d'extraire un rapport à cet effet sur le site de notre secrétariat social SDWorx : COMMENT ??????
+
+Concernant l'applicabilité du barême IFIC, il y a quelques subtilités : .........................
