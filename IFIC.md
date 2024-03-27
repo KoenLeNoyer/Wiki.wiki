@@ -21,8 +21,26 @@ Le Fébi envoie le décompte à compléter en début d'année (février en 2024)
 
 Les anciens décomptes se trouvent dans le dossier suivant : Y:\ORGANE DE GESTION\Gestion du Personnel\IFIC
 
-Il s'agit d'un fichier excel ou doivent être renseignés tous les employés de la maison médicale ainsi que le calcul de leur DELTA (écart entre leur salaire actuel IFIC et leur ancien barême appliqué) PAR MOIS (attention aux changements d'ancienneté en cours d'année et aux changements de temps de travail pouvant affecter le salaire ; S'il y a des changements au cours du mois, c'est le dernier jour du mois qui prime). Les détails sont précisés dans les notes explicatives jointes avec la demande.
+## Etape 1 - Renseigner les données de chaque employé
 
-Pour compléter la première page, il est possible d'extraire un rapport à cet effet sur le site de notre secrétariat social SDWorx : COMMENT ??????
+Pour compléter cette première page, SD Worx nous envoie chaque année un rapport spécialement prévu pour ça. Celui-ci permet de compléter les informations concernant les barèmes, codes de fonction etc... ATTENTION IL Y A PARFOIS DES ERREURS DEDANS, PARTICULIÈREMENT CONCERNANT "L'APPLICABILITÉ DU BARÈME IFIC".
 
-Concernant l'applicabilité du barême IFIC, il y a quelques subtilités : .........................
+QUELQUES INFOS UTILES : 
+
+- Chaque employé est représenté par un numéro car "anonyme", la liste des numéros attribués à chaque employé est trouvable dans le dossier de l'année passée ; Si un employé à plusieurs contrat : il faut une ligne et un numéro par contrat.
+- L'applicabilité du barème IFIC : On a fait le choix d'appliquer ou pas le nouveau barème aux employés au moment de sa mise en place. Se référer à l'applicabilité IFIC des années précédente. TOUT NOUVEL EMPLOYÉ après mai 2018 est automatiquement considéré comme applicable à l'IFIC".
+
+- Code IFIC : code décrivant la profession (Pour les gestionnaires et coordinateurs, il n'y a pas de code de fonction, mettre "manquant")
+- Barème de référence : code de l'ancien barème minimum (A appliquer pour professions de soin, commençant par 6)
+- Catégorie barème : nouveau barème minimum IFIC (CAT xx)
+-> Ces chiffres s'obtiennent dans la liste des barèmes fournie par l'IFIC
+
+- Barème de départ : Le barème effectivement appliqué par la maison médicale (parfois supérieur à celui de l'IFIC)
+
+Les autres détails sont précisés dans les notes explicatives jointes avec la demande.
+
+## Etape 2 : Calculer les deltas
+
+Utiliser le calculateur à l'aide des données encodées pour calculer les deltas (écarts entre ancien barème et barème IFIC) POUR CHAQUE MOIS (Attention au changements d'ancienneté et changement de régime horaire ; Si changement au cours du mois -> compter le dernier jour du mois).
+
+## Etape 3 : 
