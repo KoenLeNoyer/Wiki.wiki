@@ -45,4 +45,29 @@ Utiliser le calculateur à l'aide des données encodées pour calculer les delta
 
 ## Etape 3 - Calculer les deltas des heures complémentaires des employés applicable à l'IFIC
 
-Utiliser l'export "relevé heures complémentaires" du payroll de SDWorx
+Utiliser l'export "relevé heures complémentaires" du payroll de SDWorx.
+
+Additionner le nombre d'heures complémentaires pour chaque employé de cette partie du tableau :
+
+![Heures complémentaires](https://github.com/KoenLeNoyer/Wiki/assets/157110978/9dcefd83-3907-4e48-a2e6-3a1d88aa583f)
+
+Calculez ensuite le delta horaire dans le calculateur (minimum ou maximum de l'année en ancienneté et en temps horaire au choix ?? ;) )
+
+## Etape 4 - Les étudiants
+
+Même principe - uniquement avec les étudiants sous contrat, pas les étudiants intérimaires car leur employeur est Start People)
+
+## Etape 5 - les suppléments
+
+Très petits montants
+
+Utiliser le même doc que pour les heures complémentaires.
+
+Additionner le total des chiffres marqués en verts dans ce tableau en cumulant les suppléments des heures rattrapées (à gauche) et des heures payées (à droite).
+
+PAR EXEMPLE pour les prestations le soir des jours ouvrables payés à 20% de plus, aditionner les chiffres des employés assujetis à l'IFIC de ces deux colones : 
+
+
+![Heures supplémentaires](https://github.com/KoenLeNoyer/Wiki/assets/157110978/62bac0be-096a-46b5-845b-398473ab1420)
+
+BRAVO
