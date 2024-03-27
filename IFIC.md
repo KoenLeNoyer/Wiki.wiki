@@ -30,17 +30,19 @@ QUELQUES INFOS UTILES :
 - Chaque employé est représenté par un numéro car "anonyme", la liste des numéros attribués à chaque employé est trouvable dans le dossier de l'année passée ; Si un employé à plusieurs contrat : il faut une ligne et un numéro par contrat.
 - L'applicabilité du barème IFIC : On a fait le choix d'appliquer ou pas le nouveau barème aux employés au moment de sa mise en place. Se référer à l'applicabilité IFIC des années précédente. TOUT NOUVEL EMPLOYÉ après mai 2018 est automatiquement considéré comme applicable à l'IFIC".
 
-- Code IFIC : code décrivant la profession (Pour les gestionnaires et coordinateurs, il n'y a pas de code de fonction, mettre "manquant")
-- Barème de référence : code de l'ancien barème minimum (A appliquer pour professions de soin, commençant par 6)
-- Catégorie barème : nouveau barème minimum IFIC (CAT xx)
--> Ces chiffres s'obtiennent dans la liste des barèmes fournie par l'IFIC
+- Ces chiffres s'obtiennent dans la liste des barèmes fournie par l'IFIC :
+1. Code IFIC : code décrivant la profession (Pour les gestionnaires et coordinateurs, il n'y a pas de code de fonction, mettre "manquant")
+2. Barème de référence : code de l'ancien barème minimum (A appliquer pour professions de soin, commençant par 6)
+3. Catégorie barème : nouveau barème minimum IFIC (CAT xx)
 
 - Barème de départ : Le barème effectivement appliqué par la maison médicale (parfois supérieur à celui de l'IFIC)
 
 Les autres détails sont précisés dans les notes explicatives jointes avec la demande.
 
-## Etape 2 : Calculer les deltas
+## Etape 2 - Calculer les deltas
 
 Utiliser le calculateur à l'aide des données encodées pour calculer les deltas (écarts entre ancien barème et barème IFIC) POUR CHAQUE MOIS (Attention au changements d'ancienneté et changement de régime horaire ; Si changement au cours du mois -> compter le dernier jour du mois).
 
-## Etape 3 : 
+## Etape 3 - Calculer les deltas des heures complémentaires des employés applicable à l'IFIC
+
+Utiliser l'export "relevé heures complémentaires" du payroll de SDWorx
