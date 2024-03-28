@@ -1,7 +1,9 @@
 # Collecte des données dans le cadre du financement des mesures de fin de carrière
 
 
-Données trimestrielles à fournir pour les travailleurs ayant des RTT compensées par un autre travailleur SUR CE SITE :
+Données trimestrielles à fournir pour les travailleurs ayant des RTT ET les travailleurs désignés comme compensateurs de ces heures.
+
+SUR CE SITE :
 
 https://www.inami.fgov.be/fr/programmes-web/collecte-de-donnees-mrpa-mrs-et-csj
 
