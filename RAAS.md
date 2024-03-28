@@ -1,7 +1,9 @@
 # Collecte des données dans le cadre du financement des mesures de fin de carrière
 
 
-Données trimestrielles à fournir pour les travailleurs ayant des RTT ET les travailleurs désignés comme compensateurs de ces heures.
+Données trimestrielles à fournir pour :
+- les travailleurs ayant des RTT
+- les travailleurs désignés comme compensateurs de ces heures.
 
 SUR CE SITE :
 
