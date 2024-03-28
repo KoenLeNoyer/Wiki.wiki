@@ -23,5 +23,6 @@
 - [[Maribel]] et [[IFIC]]
 - [[Impulseo II]]
 - [[Réduire et compenser]]
+- [[RAAS]] de l'INAMI -> financement des mesures de fin de carrière
 - [[Innoviris]]
 - [[Roi Baudouin]]
