@@ -15,3 +15,5 @@ Modifier le nom, sélectionner le bon trimestre et enregistrer.
 Il suffit de compléter 
 - le nombre de jours presté pour les temps pleins provenant de la colonne "jours assimilés" du rapport
 - le nombre d'heures prestées pour les temps partiels provenant de la colonne "heures assimilées" du rapport (calculer le prorata en fonction du nombre d'heure si plusieurs fonctions ou financement). EXEMPLE si seulement 12h de kiné sur 31 faire le calcul **(12/31) x le nombre d'heure**
+
+Enregistrer les docs dans le dossier : Y:\ORGANE DE GESTION\Gestion du Personnel\RAAS\RTT INAMI
