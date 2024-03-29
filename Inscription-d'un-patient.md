@@ -31,7 +31,7 @@ A mettre chez Laura ou un médecin
 
 ## Créer un numéro de dossier
 
-## Vérifier le format de l'adresse
+## Vérifier le format de l'adresse et ajouter les moyens de contact
 
 ## Synchroniser avec Beeogo
 
