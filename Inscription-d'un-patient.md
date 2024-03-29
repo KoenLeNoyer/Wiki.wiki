@@ -27,11 +27,27 @@ A mettre chez Laura ou un médecin
 
 ### Avec carte d'identité
 
+![avec CI](https://github.com/KoenLeNoyer/Wiki/assets/157110978/a82e4d7a-70cf-41b2-89fb-749e3b47eb40)
+
 ### Sans carte d'identité
+
+![Sans CI](https://github.com/KoenLeNoyer/Wiki/assets/157110978/88658cd2-921a-4ba0-a362-985d69bd510b)
 
 ## Créer un numéro de dossier
 
+Aller chercher le dernier numéro de dossier dans le fichier txt suivant :
+
+Y:\dernier numero de dossier.txt
+
+Utiliser le nombre présenté + 1, ne pas oublier de mettre à jour le nombre et sauvegarder.
+
+Encoder le numéro AVANT DE SYNCHONISER AVEC BEEOGO sinon le numéro de dossier ne se synchronisera plus et le numéro de dossier BEEOGO sera différent, ce qui peut poser des problèmes. A et emplacement : 
+
+![Num Dossier](https://github.com/KoenLeNoyer/Wiki/assets/157110978/181233a0-1de7-4226-8a2e-99ff018d2ea1)
+
 ## Vérifier le format de l'adresse et ajouter les moyens de contact
+
+Utiliser le format suivant, même si la carte d'identité 
 
 ## Synchroniser avec Beeogo
 
