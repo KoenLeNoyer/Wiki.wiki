@@ -2,7 +2,7 @@
 
 
 Données trimestrielles à fournir pour :
-- les travailleurs ayant des RTT (les soignants et les horaires difficiles SAUF les travailleurs subventionnés COCOF -> Réduire et compenser)
+- les travailleurs ayant des RTT de catégorie 1 et 2 NON SUBVENTIONNÉ PAR LA COCOF (Catégories de subsides RTT)
 - les travailleurs désignés comme compensateurs de ces heures.
 
 SUR CE SITE :
