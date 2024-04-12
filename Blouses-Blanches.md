@@ -1,0 +1,23 @@
+Subside pour 6h AS et 12h infi
+
+## Contrôle trimestriel
+
+Il y a un contrôle trimestriel à faire, en même temps que celui du Maribel social. Il faut vérifier :
+- le temps de travail payé par Maribel(QBIS) (subside maribel social + fond blouse blanche) 
+- les heures totales de travail (Q) 
+- les heure de travail payées par ce subside uniquement (Maribel jobtime)
+- Les heures effectivement prestées au prorata des heures "maribel jobtime -> _**("Heures prestées totales"/"Q") * "Maribel jobtime"**_ 
+-> les heures effectivement prestées se trouve en faisant une extraction du payroll SDworx, document "relevé des prestations et des absences"
+
+## Contrôle des données annuelles
+
+Vers avril, il faut refaire un contrôle des données annuelles. Il est possible de faire une extraction du relevé des prestations et des absences pour l'année et ne pas oublier que les heures prestées sont au prorata des heures subsidiées "maribel jobtime".
+
+-> pour confirmer le rapport reçu, il faut se connecter à l'extranet maribel : 
+https://jobs.afosoc-vesofo.org/
+
+Aller dans l'onglet "Mes Dossiers" et cliquer sur le dossier maribel social de l'année précédente : 
+
+![FBB](https://github.com/KoenLeNoyer/Wiki/assets/157110978/a642aa37-fe60-414a-be43-19d531775ef6)
+
+Aller dans l'onglet décompte et valider le décompte si tout est correct (Le document du décompte est disponible en cliquant sue le lien "Décompte du dossier d'attribution")
