@@ -9,7 +9,7 @@ SUR CE SITE :
 
 https://www.inami.fgov.be/fr/programmes-web/collecte-de-donnees-mrpa-mrs-et-csj
 
-Seul les gestionnaires autorisés peuvent se connecter au programme web grâce à une connexion E-HEALTH. (POUR AJOUTER GESTIONNAIRE????)
+Seul les gestionnaires autorisés peuvent se connecter au programme web grâce à une connexion E-HEALTH.
 
 Les donnée se trouvent en faisant un export de MYSDWORX, choisir :
 
