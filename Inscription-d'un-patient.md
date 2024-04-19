@@ -41,14 +41,37 @@ Y:\dernier numero de dossier.txt
 
 Utiliser le nombre présenté + 1, ne pas oublier de mettre à jour le nombre et sauvegarder.
 
-Encoder le numéro AVANT DE SYNCHONISER AVEC BEEOGO sinon le numéro de dossier ne se synchronisera plus et le numéro de dossier BEEOGO sera différent, ce qui peut poser des problèmes. A et emplacement : 
+Encoder le numéro AVANT DE SYNCHONISER AVEC BEEOGO sinon le numéro de dossier ne se synchronisera plus et le numéro de dossier BEEOGO sera différent, ce qui peut poser des problèmes. Encoder à cet emplacement : 
 
 ![Num Dossier](https://github.com/KoenLeNoyer/Wiki/assets/157110978/181233a0-1de7-4226-8a2e-99ff018d2ea1)
 
 ## Vérifier le format de l'adresse et ajouter les moyens de contact
 
-Utiliser le format suivant, même si la carte d'identité 
+Utiliser le format suivant : [[Encodage d'adresse dans Medispring]], même si la carte d'identité fait autrement.
+
+Le numéro de rue se met automatiquement avec la rue et le numéro de boite au lieu du numéro, ne pas oublier de changer ça aussi.
+
+Rajouter le numéro de téléphone et l'adresse mail du patient si possible. Si adresse mail d'un parent, indiquer son nom dans la remarque.
+
+Si un champs est vide, la synchronisation avec BEEOGO ne se fera pas. Si pas de tél ou mail -> supprimer le champs
 
 ## Synchroniser avec Beeogo
 
+Synchroniser avec BEEOGO lorsque toutes les infos sont correctes
+
+(BEEOGO est la plateforme que nous utilisons pour la facturation du forfait)
+
+![ModBEEOGO](https://github.com/KoenLeNoyer/Wiki/assets/157110978/dc681ae8-9cef-496b-a354-adbfe841de1d)
+
 ## Activer l'inscription au forfait
+
+Cliquer sur le symbole BEEOGO (planète) sous la photo du patient
+
+![Forfait](https://github.com/KoenLeNoyer/Wiki/assets/157110978/52d7be84-2552-4c94-aae2-9b5541f83ecb)
+
+![Foorfait](https://github.com/KoenLeNoyer/Wiki/assets/157110978/193c66f0-4d8a-46f6-afa7-7c66b37dcaa4)
+
+Puis rien à modifier, simplement cliquer sur envoyer.
+
+La mutuelle du patient sera facturée au début du mois prochain !
+
