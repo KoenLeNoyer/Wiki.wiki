@@ -51,3 +51,5 @@ Dans le payroll de mySDWorx : sortir le rapport "Relevé des prestations et des 
 Ne pas oublier les indépendants -> XXXXX
 
 ## Extraction des heures inconfortables
+
+XXXRelevé d'heures incofortables du payroll???XXX
