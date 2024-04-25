@@ -33,3 +33,21 @@ Il s'agit d'un subside que l'on reçoit par trimestre (depuis l'année 2024)
 Il est calculé sur base de notre masse salariale (càd les coûts salariaux : salaire brut + charges patronales - subsides à l’emploi perçus) par rapport à la masse salariale totale du secteur.
 
 Le **cadastre** est a compléter et à envoyer entre **MAI et JUILLET** via la plateforme [LINKSAS](https://cadastre-maisons-medicales.be/)
+
+Toutes les instructions sont reçue par mail en avril.
+
+## Extraction du coût salarial
+
+Dans le payroll de mySDWorx : sortir le rapport XXX
+
+## Extraction des subsides (concernant les salaires)
+
+## Extraction des heures prestées
+
+Dans le payroll de mySDWorx : sortir le rapport "Relevé des prestations et des absences" sur la période de l'année -> Utiliser la colonne "total des prestations"
+
+> Cette colonne fait la somme des colonnes "prestations " et "heures supplémentaires"
+
+Ne pas oublier les indépendants -> XXXXX
+
+## Extraction des heures inconfortables
