@@ -3,7 +3,7 @@
 Subsides sur salaires, via la chambre 5 du Maribel, géré via Fe.Bi asbl.
 
 ## subsides annuels 
-* [[Accords Sociaux 2000-2005-2011]]
+* [[Accords Sociaux 2000-2005]]
 * [[IFIC]]
 * [[Congés supplémentaires]]
 * [[Maribel Social]]
