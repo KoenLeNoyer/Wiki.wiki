@@ -1,5 +1,7 @@
 # Rappel concernant les accords sociaux 2000 - 2005
 
+Plus d'infos : [Site MARIBEL CP330 Chambre 5](https://www.fe-bi.org/fr/secteurs/Fonds/2481/cp-330-autres-etablissements-et-services-de-sante-maribel-chambre-5-habitations-protegees-maisons-medicales-et-services-du-sang-de-la-croix-rouge)
+
 ## L’accord social 2000 
 
 concerne les mesures d’harmonisation salariale dans le secteur des Maisons Médicales ou « Centres de Santé intégrés ». Elles sont définies dans la CCT du 18/11/2002 et concernent :
@@ -30,4 +32,4 @@ Il s'agit d'un subside que l'on reçoit par trimestre (depuis l'année 2024)
 
 Il est calculé sur base de notre masse salariale (càd les coûts salariaux : salaire brut + charges patronales - subsides à l’emploi perçus) par rapport à la masse salariale totale du secteur.
 
-Le **cadastre** est a compléter et à envoyer entre **MAI et JUILLET**
+Le **cadastre** est a compléter et à envoyer entre **MAI et JUILLET** via la plateforme [LINKSAS](https://cadastre-maisons-medicales.be/)
