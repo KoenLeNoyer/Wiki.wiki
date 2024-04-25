@@ -20,7 +20,7 @@
 - [[COCOF]]
 - [[COCOM]]
 - [[ACS]]
-- [[Maribel]] et [[IFIC]]
+- [[Maribel]]
 - [[Impulseo II]]
 - [[Réduire et compenser]]
 - [[RAAS]] de l'INAMI -> financement des mesures de fin de carrière
