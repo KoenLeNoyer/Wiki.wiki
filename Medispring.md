@@ -1,2 +1,2 @@
-- [[Impression medispring]]
-- [[Encodage d'adresse medispring]]
+- [[Impression d'un document dans medispring]]
+- [[Encodage des patients dans Medispring]]
