@@ -63,6 +63,32 @@ Synchroniser avec BEEOGO lorsque toutes les infos sont correctes
 
 ![ModBEEOGO](https://github.com/KoenLeNoyer/Wiki/assets/157110978/dc681ae8-9cef-496b-a354-adbfe841de1d)
 
+## Imprimer le document d'inscription
+
+Créer une consultation dans le dossier puis dans la partie plan d'action, créer un document "abonnement FR"
+
+![consult](https://github.com/KoenLeNoyer/Wiki/assets/157110978/05dde59b-1568-4c8e-a487-5b796d5a38e2)
+
+![Document](https://github.com/KoenLeNoyer/Wiki/assets/157110978/c8807d28-c169-4ba8-8d3e-2b93032c02d5)
+
+![desti](https://github.com/KoenLeNoyer/Wiki/assets/157110978/b4dd7c5c-1cdd-40b5-ab64-c5f2826dbd13)
+
+![abo](https://github.com/KoenLeNoyer/Wiki/assets/157110978/8d6e9182-99ce-4fc1-9664-fb4f0eab9327)
+
+Imprimer le document
+
+Si souci -> [[Impression document medispring]]
+
+Puis compléter date et signature
+
+- Si le patient a plus de 18 ans, il DOIT signer par lui même
+- Si le patient a moins de 14 ans, un parent DOIT signer pou lui -> DANS CE CAS INDIQUER LE NUM DE REGISTRE NATIONAL DU PARENT SUR LE DOCUMENT
+- Si le patient a entre 14 et 18 ans, on préfère que la patient signe lui même mais un parent peut légalement signer le document (DANS CE CAS NE PAS OUBLIER LE NISS DU PARENT)
+
+Si désinscription à distance : NE JAMAIS ENVOYER UN DOCUMENT SIGNÉ PAR MAIL AU PATIENT. 
+- D'abord envoyer le document vierge
+- A la réception, le signer et le renvoyer
+
 ## Activer l'inscription au forfait
 
 Cliquer sur le symbole BEEOGO (planète) sous la photo du patient
