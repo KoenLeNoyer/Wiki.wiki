@@ -1,2 +1,2 @@
 - [[Medispring]]
-- [[Telephonie]]
+- [[Téléphonie]]
