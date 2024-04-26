@@ -47,7 +47,7 @@ Encoder le numéro AVANT DE SYNCHONISER AVEC BEEOGO sinon le numéro de dossier 
 
 ## Vérifier le format de l'adresse et ajouter les moyens de contact
 
-Utiliser le format suivant : [[Encodage d'adresse dans Medispring]], même si la carte d'identité fait autrement.
+Utiliser le format suivant : [[Encodage des patients dans Medispring]], même si la carte d'identité fait autrement.
 
 Le numéro de rue se met automatiquement avec la rue et le numéro de boite au lieu du numéro, ne pas oublier de changer ça aussi.
 
@@ -77,7 +77,7 @@ Créer une consultation dans le dossier puis dans la partie plan d'action, crée
 
 Imprimer le document
 
-Si souci -> [[Impression document medispring]]
+Si souci -> [[Impression d'un document dans medispring]]
 
 Puis compléter date et signature
 
