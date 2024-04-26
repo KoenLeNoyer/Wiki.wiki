@@ -4,7 +4,10 @@ Lors de l'impression d'un document dans Medispring, privilégier l'impression vi
 
 ![imprimer](https://github.com/KoenLeNoyer/Wiki/assets/157110978/a718d540-6449-482c-b72f-8e229af57c59)
 
-L'impression partira directement vers l'inprimante par défaut
+L'impression partira directement vers l'imprimante par défaut
+
+
+***
 
 En utilisant ce bouton, on a plus de choix concernant l'impression mais le format du document peut être fortement modifié :
 
