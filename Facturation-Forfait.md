@@ -14,3 +14,7 @@
 [[Renvoyez une facturation|Facturation forfait Renvoyez]]
 
 # Chiffres
+
+# Théorie
+
+[[Cas spéciaux]] (patients en institution ou hospitalisés)
