@@ -17,4 +17,4 @@
 
 # Théorie
 
-[[Cas spéciaux]] (patients en institution ou hospitalisés)
+[[Cas spéciaux du forfait]] (patients en institution ou hospitalisés)
