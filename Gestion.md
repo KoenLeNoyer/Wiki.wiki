@@ -22,7 +22,6 @@
 - [[ACS]]
 - [[Maribel]]
 - [[Impulseo II]]
-- [[Réduire et compenser]]
-- [[RAAS]] de l'INAMI -> financement des mesures de fin de carrière
+- [[Mesures de fin de carrière]] -> RTT
 - [[Innoviris]]
 - [[Roi Baudouin]]
