@@ -42,14 +42,33 @@ Dans le payroll de mySDWorx : sortir le rapport XXX
 
 ## Extraction des subsides (concernant les salaires)
 
+Pour les subsides non-médecins, il suffit d'additionner tous les subsides COCOF, Actiris et Maribel (Blouse blanche, Social, mini-accord)
+
 ## Extraction des heures prestées
 
 Dans le payroll de mySDWorx : sortir le rapport "Relevé des prestations et des absences" sur la période de l'année -> Utiliser la colonne "total des prestations"
 
 > Cette colonne fait la somme des colonnes "prestations " et "heures supplémentaires"
 
-Ne pas oublier les indépendants -> XXXXX
+Ne pas oublier les indépendants -> les heures prestées sont consignées dans le doc suivant :
 
-## Extraction des heures inconfortables
+Y:\ORGANE DE GESTION\Gestion du Personnel\INDEPENDANTS\prestations independants 2022-2023-2024
 
-XXXRelevé d'heures incofortables du payroll???XXX
+## Extraction des infos du contrat
+
+Pour toute les infos de type barèmes, temps de travail contractuel, ancienneté, possibilité d'aller chercher l'info dans les contrats.
+
+PLUS SIMPLE : Toutes ces infos sont reprises dans le rapport SDWorxx destiné à remplir le rapport IFIC, reçu en début d'année. Le doc se trouve ici si il a bien été rangé :
+
+Y:\ORGANE DE GESTION\Gestion du Personnel\IFIC
+
+POUR LES TEMPS DE TRAVAIL CONTRACTUEL : si changement de temps de travail au cours de l'année, faire une moyenne. 
+> (Exemple 9 mois à 32h/semaine et 3 mois à 25h/semaine -> [(32 x 9) + (25 x 3)]/12 = 30.25h/sem
+
+## Extraction des heures inconfortables (entre 19 et 20h)
+
+Un rapport a été créé dans le Payroll SDWORX : 
+
+Il s'appelle : Prestations de soirée (heure) 
+
+Il faut sélectionner la bonne période et additionner les heures des deux colonnes (L'une est pour les employés, l'autre pour les ouvriers).
