@@ -38,6 +38,14 @@ Toutes les instructions sont reçue par mail en avril.
 
 ## Extraction du coût salarial
 
+Il y a toujours des incohérences entre les rapports SD Worx, le bilan et ....
+
+Les chiffres à utiliser sont ceux présentés sur le BILAN !!
+
+Problème: les chiffres sur le bilan ne différencient pas les médecins des non-médecins : Il va falloir user de ruse.
+
+XXXXXX TECHNIQUE SECRETE A RAJOUTER ICI XXXXXX
+
 Dans le payroll de mySDWorx : sortir le rapport XXX
 
 ## Extraction des subsides (concernant les salaires)
