@@ -58,9 +58,19 @@ Dans le payroll de mySDWorx : sortir le rapport "Relevé des prestations et des 
 
 > Cette colonne fait la somme des colonnes "prestations " et "heures supplémentaires"
 
-Ne pas oublier les indépendants -> les heures prestées sont consignées dans le doc suivant :
+Ne pas oublier **les indépendants** -> les heures prestées sont consignées dans le doc suivant :
 
 Y:\ORGANE DE GESTION\Gestion du Personnel\INDEPENDANTS\prestations independants 2022-2023-2024
+
+**Pour les assistants** -> Demander aux assistants leur récapitulatif d'année académique (ATTENTION leur année académique va de octobre a fin septembre, ici on a besoin de janvier a fin décembre)
+
+OU faire un calcul sur sur base des 38h/sem (38h x 52 semaines = 1976h) MOINS 10 jours fériés (10 x 7.6h = 76h) MOINS 20 jours de congé (20 x 7.6h = 152h) MOINS les congés maladie (nombre de jours x 7.6h). -> calcul pas très précis mais suffisant
+
+> Assistant présent toute l'année = 1748h - les heures de maladie
+
+> Assistant qui a commencé en octobre = 433h - les heures de maladie
+
+> Assistant qui a terminé fin septembre = 1315h - les heures de maladie
 
 ## Extraction des infos du contrat
 
