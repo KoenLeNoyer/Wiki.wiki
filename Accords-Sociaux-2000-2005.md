@@ -62,7 +62,7 @@ Ne pas oublier **les indépendants** -> les heures prestées sont consignées da
 
 Y:\ORGANE DE GESTION\Gestion du Personnel\INDEPENDANTS\prestations independants 2022-2023-2024
 
-**Pour les assistants** -> Demander aux assistants leur récapitulatif d'année académique (ATTENTION leur année académique va de octobre a fin septembre, ici on a besoin de janvier a fin décembre)
+**Pour les assistants** -> Demander aux assistants leur récapitulatif d'année académique (ATTENTION leur année académique va de octobre jusque fin septembre, ici on a besoin de janvier jusque fin décembre)
 
 OU faire un calcul sur sur base des 38h/sem (38h x 52 semaines = 1976h) MOINS 10 jours fériés (10 x 7.6h = 76h) MOINS 20 jours de congé (20 x 7.6h = 152h) MOINS les congés maladie (nombre de jours x 7.6h). -> calcul pas très précis mais suffisant
 
