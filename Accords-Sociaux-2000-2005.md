@@ -46,6 +46,8 @@ Problème: les chiffres sur le bilan ne différencient pas les médecins des non
 
 XXXXXX TECHNIQUE SECRETE A RAJOUTER ICI XXXXXX
 
+Utilisation des chiffres du Bilan qui ne sont pas égaux à ceux du rapport SDWorx !!
+
 Dans le payroll de mySDWorx : sortir le rapport XXX
 
 ## Extraction des subsides (concernant les salaires)
