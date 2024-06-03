@@ -11,6 +11,7 @@ Contrat entre la mutuelle du patient, le patient et la maison médicale
 - Le patient s'engage à à annuler ses rendez-vous à l'avance
 - Horaire d'ouverture de la maison médicale (ouverture, fermeture, week-end, temps de midi)
 - Système de la garde bruxelloise en cas d'urgence quand la MM est fermée (Le patient paie un ticket modérateur, le reste est facturé à la MM)
+- XXXXXXXXXXXXX système si médecin en vacance XXXX
 - Si le patient souhaite se désinscrire, il doit se présenter à l'accueil et signer les documents de désinscription, il sera désinscrit à la fin du mois en cours / S'il doit faire une consult à l'extérieur entre temps, on peut lui rembourser s'il apporte l'attestation de soin.
 
 ## Activités de la maison médicale
