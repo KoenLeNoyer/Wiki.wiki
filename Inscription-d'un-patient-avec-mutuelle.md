@@ -5,7 +5,7 @@
 Contrat entre la mutuelle du patient, le patient et la maison médicale
 
 - Les rendez vous sont gratuits pour le patient
-- Le patient s'engage à ne consulter des médecins généralistes et des kinésithérapeutes qu'à la maison médicale sinon il ne sera pas remboursé
+- Le patient s'engage à ne consulter des médecins généralistes, infirmiers et des kinésithérapeutes qu'à la maison médicale sinon il ne sera pas remboursé
 - Le patient s'engage à rester en ordre de mutuelle et dans le cas contraire, à nous le signaler avec la raison
 - Le patient s'engage à venir à l'heure au rendez-vous et ne sera pas reçu si plus de 10 min de retard
 - Le patient s'engage à à annuler ses rendez-vous à l'avance
