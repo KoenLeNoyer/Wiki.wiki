@@ -37,6 +37,16 @@ A mettre chez Laura ou un médecin
 
 ![Sans CI](https://github.com/KoenLeNoyer/Wiki/assets/157110978/88658cd2-921a-4ba0-a362-985d69bd510b)
 
+## Vérifier l'assurabilité
+
+Le bouclier doit être **vert**. 
+
+![bouclier](https://github.com/KoenLeNoyer/Wiki/assets/157110978/7715b791-ea8e-42e5-8c8d-fa77f45e7524)
+
+-> S'il est rouge, cela signifie que le patient n'est pas en ordre/n'a pas de mutuelle. ON NE PEUT PAS L'INSCRIRE DANS CE CAS
+
+-> S'il est gris, c'est que l'utilisateur n'est pas connecté à E-Health
+
 ## Créer un numéro de dossier
 
 Aller chercher le dernier numéro de dossier dans le fichier txt suivant :
