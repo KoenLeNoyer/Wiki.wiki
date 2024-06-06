@@ -18,13 +18,21 @@ Il est important que les personnes de la même famille aient leur adresse encod�
 -> MODIFIER EN UTILISANT LES RÈGLES SUIVANTES
 
 ALLEE
+
 ALLEES
+
 AV.
+
 BLVD.
+
 CH.
+
 CLOS
+
 PL.
+
 RUE
+
 SQ.
 
 Puis nom de la rue en toute lettre et en Français. 
