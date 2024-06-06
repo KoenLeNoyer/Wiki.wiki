@@ -38,13 +38,17 @@ Toutes les instructions sont reçue par mail en avril.
 
 ## Extraction du coût salarial
 
-Il y a toujours des incohérences entre les rapports SD Worx, le bilan et ....
+Nous avons besoin des totaux des salaire brut et des charges patronales divisés en deux catégories (pour les médecins ET pour les non-médecins)
 
 Les chiffres à utiliser sont ceux présentés sur le BILAN !!
 
-Problème: les chiffres des rapportes extraits de mySDWorx ne correspondent pas exactement aux chiffres du bilan et les chiffres sur le bilan ne différencient pas les médecins des non-médecins : Il va falloir user de ruse.
+Problème: les chiffres des rapportes extraits de mySDWorx ne correspondent pas exactement aux chiffres du bilan et les chiffres sur le bilan ne différencient pas les médecins des non-médecins.
 
-La technique est de prendre le chiffre du Bilan et de le diviser au prorata par rapport aux chiffres du rapport SDWorx le plus récent.
+La technique utilisée est de prendre le chiffre du Bilan et de le diviser au prorata par rapport aux chiffres du rapport SDWorx le plus récent.
+
+Le bilan se trouve ici : Y:\COMITE DE COORDINATION\Suivi FInances MM
+
+Le rapport SDWorx à utiliser est le suivant : 
 
 > Exemple : 
 
@@ -54,7 +58,7 @@ La technique est de prendre le chiffre du Bilan et de le diviser au prorata par 
 
 >  -> pour les médecins : (50.000 / 90.000) x 85.000 = 47.222,2
 
-Dans le payroll de mySDWorx : sortir le rapport XXX
+
 
 ## Extraction des subsides (concernant les salaires)
 
