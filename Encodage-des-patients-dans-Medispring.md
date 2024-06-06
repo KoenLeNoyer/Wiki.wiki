@@ -55,7 +55,7 @@ Uccle,
 Forest, 
 Watermael-Boitsfort
 
-# Encodage des contacts
+# Encodage des moyens de contact
 
 - Ne pas laisser de lignes vides, ça empêche la synchronisation avec BEEOGO
 - Si téléphone d'un parent ou d'un proche, noter le lien avec la personne et son nom dans la remarque à côté
