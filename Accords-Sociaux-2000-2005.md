@@ -42,11 +42,17 @@ Il y a toujours des incohérences entre les rapports SD Worx, le bilan et ....
 
 Les chiffres à utiliser sont ceux présentés sur le BILAN !!
 
-Problème: les chiffres sur le bilan ne différencient pas les médecins des non-médecins : Il va falloir user de ruse.
+Problème: les chiffres des rapportes extraits de mySDWorx ne correspondent pas exactement aux chiffres du bilan et les chiffres sur le bilan ne différencient pas les médecins des non-médecins : Il va falloir user de ruse.
 
-XXXXXX TECHNIQUE SECRETE A RAJOUTER ICI XXXXXX
+La technique est de prendre le chiffre du Bilan et de le diviser au prorata par rapport aux chiffres du rapport SDWorx le plus récent.
 
-Utilisation des chiffres du Bilan qui ne sont pas égaux à ceux du rapport SDWorx !!
+> Exemple : 
+
+>  - Le salaire brut total des médecins est de 50.000 et des non médecins de 40.000 dans le rapport SD Worx (Total 90.000)
+
+>  - Le total des salaires bruts dans le bilan est de 85.000
+
+>  -> pour les médecins : (50.000 / 90.000) x 85.000 = 47.222,2
 
 Dans le payroll de mySDWorx : sortir le rapport XXX
 
