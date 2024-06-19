@@ -7,6 +7,7 @@
 ## Facturation
 - [[Facturation Forfait]]
 - [[Facturation AMU]]
+- [[Facturation Fedasil]]
 - [[Facturation Assurances]]
 
 ## Personel
