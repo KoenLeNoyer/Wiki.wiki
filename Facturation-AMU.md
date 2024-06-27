@@ -126,4 +126,76 @@ Pour faire des attestations sur papier:
 Pour envoyer vers le CPAS: 
 - dans les auto-filtres: je trie d'abord sur date de RDV et après sur Nom du patient. 
  
+# Envoi vers le CPAS
 
+## CPAS 1030
+
+### Pour les MG 
+
+Remplir une enveloppe A4 avec :
+
+- L'annexe 8 (facture signée par un médecin administrateur de préférence, par un médecin si pas possible).
+- L'annexe 12 (détail des prestations facturées) 
+- Toutes les attestations de soin
+
+Noter comme destinataire sur l'enveloppe :
+
+> CPAS de Schaerbeek
+
+> Département DES
+
+> Section Hôpitaux
+
+Mentionner aussi :
+
+> Facturation AMU Médecine générale
+
+Et la déposer au CPAS de Schaerbeek (Pas à l'entrée bénéficiaire, mais au bâtiment B (?? a confirmer) dans la cours arrière)
+
++ envoyer l'annexe 12 par mail à l'adresse suivante :
+
+> Mo.docteur@cpas-schaerbeek.brussels
+
+### Pour les Kinés
+
+Remplir une enveloppe A4 avec :
+
+- Facture avec détail des prestations
+- attestations de soin
+- réquisitoires du CPAS
+
+Noter comme destinataire sur l'enveloppe :
+
+> CPAS de Schaerbeek
+
+> Département DES
+
+> Section Hôpitaux
+
+Mentionner aussi :
+
+> Facturation AMU Kinésithérapie
+
+Et la déposer au CPAS de Schaerbeek (Pas à l'entrée bénéficiaire, mais au bâtiment B (?? a confirmer) dans la cours arrière)
+
+## CPAS 1000
+
+Remplir une enveloppe A4 avec :
+
+- Factures avec détail des prestations (1 pour MG et 1 pour Kiné)
+- attestations de soin
+- réquisitoires du CPAS si consultations Kiné
+
+Noter comme destinataire sur l'enveloppe :
+
+> CPAS 1000 Bruxelles
+
+> BO - Secteur facturation
+
+> Cellule facturation autres aide
+
+Avec mention :
+
+> Facturation AMU
+
+Déposer l'enveloppe au CPAS rue Haute 296
