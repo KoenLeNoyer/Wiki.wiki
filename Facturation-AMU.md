@@ -161,8 +161,9 @@ Et la déposer au CPAS de Schaerbeek (Pas à l'entrée bénéficiaire, mais au b
 Remplir une enveloppe A4 avec :
 
 - Facture avec détail des prestations
-- attestations de soin
-- réquisitoires du CPAS
+- Attestations de soin
+- Réquisitoires du CPAS
+- Prescriptions du médecin
 
 Noter comme destinataire sur l'enveloppe :
 
@@ -185,6 +186,7 @@ Remplir une enveloppe A4 avec :
 - Factures avec détail des prestations (1 pour MG et 1 pour Kiné)
 - attestations de soin
 - réquisitoires du CPAS si consultations Kiné
+- prescriptions du médecin si consultations Kiné
 
 Noter comme destinataire sur l'enveloppe :
 
