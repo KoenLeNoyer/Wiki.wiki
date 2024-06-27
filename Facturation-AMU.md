@@ -152,7 +152,7 @@ Mentionner aussi :
 
 Et la déposer au CPAS de Schaerbeek (Pas à l'entrée bénéficiaire, mais au bâtiment B (?? a confirmer) dans la cours arrière)
 
-2 .Envoyer l'annexe 12 par mail à l'adresse suivante :
+2. Envoyer l'annexe 12 par mail à l'adresse suivante :
 
 > Mo.docteur@cpas-schaerbeek.brussels
 
