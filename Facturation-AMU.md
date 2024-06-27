@@ -132,7 +132,7 @@ Pour envoyer vers le CPAS:
 
 ### Pour les MG 
 
-Remplir une enveloppe A4 avec :
+1. Remplir une enveloppe A4 avec :
 
 - L'annexe 8 (facture signée par un médecin administrateur de préférence, par un médecin si pas possible).
 - L'annexe 12 (détail des prestations facturées) 
@@ -152,7 +152,7 @@ Mentionner aussi :
 
 Et la déposer au CPAS de Schaerbeek (Pas à l'entrée bénéficiaire, mais au bâtiment B (?? a confirmer) dans la cours arrière)
 
-+ envoyer l'annexe 12 par mail à l'adresse suivante :
+2 .Envoyer l'annexe 12 par mail à l'adresse suivante :
 
 > Mo.docteur@cpas-schaerbeek.brussels
 
