@@ -6,5 +6,9 @@ Réduire et compenser est une XXXXXXXXXXXXXXXXXX
 
 Il suffit d'envoyer les fiches de paie des travailleurs concernés (les travailleurs compensant le temps de travail des RTT) à l'adresse _info@reduireetcompenser.be_ à la fin de chaque trimestre.
 
-Les fiches de paie se trouvent dans l'application eDocs de mysdworx
+Les fiches de paie se trouvent dans l'application eDocs de mysdworx.
+
+On les range ensuite dans ce dossier, dans le sous dossier de l'année concernée :
+
+Y:\ORGANE DE GESTION\Gestion du Personnel\Secrétariat social\RELEVES MENSUELS\R&C
 
