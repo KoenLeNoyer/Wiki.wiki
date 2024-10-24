@@ -7,4 +7,16 @@ La Commission communautaire française de la Région de Bruxelles-Capitale ou CO
 Il existe de même au sein de la Région une Commission communautaire flamande (la VGC-Vlaamse Gemeenschapscommissie) et une Commission communautaire commune (COCOM). 
 
 # Subside COCOF
-![Sans titre](https://github.com/KoenLeNoyer/Wiki/assets/150908102/6902ed50-e8f8-499b-9e32-45fd8000b566)
+
+La COCOF subside actuellement (2024) un temps plein d'accueil et un mi-temps de promotion à la santé.
+
+## Relevé mensuel
+
+Chaque mois, un excel comprenant le nom et le temps de travail subventionné des travailleurs subventionné doit être envoyé à l'adresse mail suivante : 
+
+_maisonmedicale@spfb.brussels_
+
+Les tableaux précédents se situent dans ce dossier, dans le sous-dossier de l'année concernée :
+
+Y:\ORGANE DE GESTION\Gestion du Personnel\Secrétariat social\RELEVES MENSUELS\RELEVES MENSUELS COCOF
+
