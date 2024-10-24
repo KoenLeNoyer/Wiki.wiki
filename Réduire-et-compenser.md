@@ -1,6 +1,6 @@
 # Principe
 
-Réduire et compenser est une XXXXXXXXXXXXXXXXXX
+Réduire et compenser est un service de la COCOF permettant de compenser les heures de RTT des employés subventionnés par la COCOF. Il faut leur envoyer un relevé trimestriel.
 
 # Relevé trimestriel
 
