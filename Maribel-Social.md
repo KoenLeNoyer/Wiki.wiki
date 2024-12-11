@@ -13,7 +13,7 @@ Il y a un contrôle trimestriel à faire, en même temps que celui du fond blous
 
 Vers avril, il faut refaire un contrôle des données annuelles. Il est possible de faire une extraction du relevé des prestations et des absences pour l'année et ne pas oublier que les heures prestées sont au prorata des heures subsidiées "maribel jobtime".
 
--> pour confirmer le rapport reçu, il faut se connecter à l'extranet maribel : 
+-> pour confirmer le rapport reçu, il faut se connecter à l'extranet maribel avec l'identifiant de l'OG : 
 https://jobs.afosoc-vesofo.org/
 
 Aller dans l'onglet "Mes Dossiers" et cliquer sur le dossier maribel social de l'année précédente : 
@@ -21,3 +21,20 @@ Aller dans l'onglet "Mes Dossiers" et cliquer sur le dossier maribel social de l
 ![Maribel social](https://github.com/KoenLeNoyer/Wiki/assets/157110978/5661351c-e389-46d6-ada3-7acd262fe002)
 
 Aller dans l'onglet décompte et valider le décompte si tout est correct (Le document du décompte est disponible en cliquant sue le lien "Décompte du dossier d'attribution")
+
+## Rapport annuel
+
+En automne, Maribel envoie une demande de rapport comprenant un questionnaire et un aperçu des employés Maribel. (F13)
+
+- Se connecter sur l'extranet Maribel avec l'identifiant de l'OG : https://jobs.afosoc-vesofo.org/
+
+-> section "Mes dossiers" -> dossier d'attribution 2023 -> l'onglet "Formulaires" -> formulaire F13 - Rapport annuel
+
+- Si demandé : sélectionner que nous ne disposons pas d'organe de concertation / cocher "oui" pour dire que nous dépendons d'un "délégué syndical inter-centre"
+
+- Créer une nouvelle demande et compléter le formulaire (en 2023 -> oui à toute les questions)
+
+- Imprimer l'aperçu des employés maribel en annexe du mail de maribel, le faire signer par les membres de l'OA et le joindre au formaulaire
+
+- ENVOYER 
+
