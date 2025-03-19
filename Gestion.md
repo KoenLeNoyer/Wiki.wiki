@@ -9,6 +9,7 @@
 - [[Facturation AMU]]
 - [[Facturation Fedasil]]
 - [[Facturation Assurances]]
+- [[Remboursements Patients]]
 
 ## Personel
 
