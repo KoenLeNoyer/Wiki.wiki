@@ -2,7 +2,9 @@ Lorsque des patients au forfait consultent des soignants (MG, Kiné, infi) à l'
 
 Si la consultation de ces soignants est justifiée, c'est la maison médicale qui s'occupe de rembourser ses soins au patients.
 
-En général, la MM rembourse uniquement la partie mutuelle, sauf dans 
+- En général, la MM rembourse uniquement **la partie mutuelle**, sauf dans le cas particulier ou le patient est en difficulté financière.
+
+- La MM rembourse directement le patient, qui doit payer sa consultation sur le moment SAUF pour la garde Bruxelloise ou autre exception (difficulté financière)
 
 ## Situations dans lesquelles la MM rembourse
 
