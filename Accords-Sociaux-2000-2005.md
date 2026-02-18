@@ -4,7 +4,7 @@ Plus d'infos : [Site MARIBEL CP330 Chambre 5](https://www.fe-bi.org/fr/secteurs/
 
 ## L’accord social 2000 
 
-concerne les mesures d’harmonisation salariale dans le secteur des Maisons Médicales ou « Centres de Santé intégrés ». Elles sont définies dans la CCT du 18/11/2002 et concernent :
+concerne les mesures d’**harmonisation salariale** dans le secteur des Maisons Médicales ou « Centres de Santé intégrés ». Elles sont définies dans la CCT du 18/11/2002 et concernent :
 
 ·         L’harmonisation des échelles barémiques du personnel du secteur avec les échelles barémiques du personnel des hôpitaux privés
 
@@ -20,7 +20,7 @@ concerne les mesures d’harmonisation salariale dans le secteur des Maisons Mé
 
 ## L’accord social 2005 
 
-concerne la prime d’attractivité définie dans la CCT du 30/06/2006.
+concerne la **prime d’attractivité** définie dans la CCT du 30/06/2006.
 
 Pour financer le surcoût de la prime d’attractivité, la Chambre des Maisons Médicales a reçu une dotation spécifique.
 
