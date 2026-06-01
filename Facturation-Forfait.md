@@ -4,8 +4,8 @@
 
 ## envoyer la facturation forfait électronique
 
-1. [[Traitement des erreurs|Facturation Forfait ‐ Traitement des erreurs]]
 1. [[Mis à jour des membres|Facturation Forfait Mis à jour des membres]]
+1. [[Traitement des erreurs|Facturation Forfait ‐ Traitement des erreurs]]
 1. [[Suivi dossiers en recherche|Facturation Forfait - Suivi dossiers en recherche]] (a faire)
 1. [[Vérifier montant mensuel Forfait|Facturation Forfait Vérifier montant mensuel Forfait]]
 1. [[Envoyer la facturation|Facturation Forfait - Envoyer la facturation]]
