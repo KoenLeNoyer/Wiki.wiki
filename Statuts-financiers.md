@@ -98,7 +98,10 @@ __ACTION__:
 
 ## [SISTERHOUSE]
 Résidence de BelRefugée pour femmes et enfants: [[https://www.belrefugees.be/en/shelter-and-welcome/](https://www.belrefugees.be/en/shelter-and-welcome/)]
-_The Sister’s House welcomes single migrant women in a non-mixed, safe, and supportive environment._ Toujours avec code [FEDASIL]. La facturation est la même que pour les autres gens avec statut Fedasil. 
+
+_The Sister’s House welcomes single migrant women in a non-mixed, safe, and supportive environment._ 
+
+Toujours avec code [FEDASIL]. La facturation est la même que pour les autres gens avec statut Fedasil. 
 
 ## [FORFAIT]
 Code inutile, ce statut est le standard pour 85% de nos patients, donc c'est pas nécessaire pour le mettre dans la note administrative.
