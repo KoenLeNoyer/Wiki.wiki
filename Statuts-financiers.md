@@ -32,6 +32,11 @@ Le macaron AMU apparait seulement après qu'un médecin ouvre le dossier. Cela f
 
 Un patient AMU aura toujours un BIS ou NISS. S'il n'a pas il n'est probablement pas (encore) AMU. Dans ces cas, envoyer un email vers la gestion '[AMU]' pour rechercher le dossier. 
 
+ACTION:
+- Médecins: le médecin facture au moment de la consultation
+- Accueil: l'accueil voie qu'on ils coche le patient comme 'présent dans la salle d'attente' le statut et lui demande la validité de sa carte de santé. 
+- gestion: faire liste mensuelle (ou plus) des consultations AMU pour permettre au médecins de controler leur facturations AMU. 
+
 ## [FEDASIL]
 Pour les consultations des [FEDASIL] il faut normalement demander un réquisitoire avant la consultation. Mais ils tolèrent les demandes aussi jusqu'au trois mois après. Dans le passé cela ne fonctionnait pas bien, l'accueil oubliait dans la majorité des cas. 
 
