@@ -41,7 +41,7 @@ ACTION:
 - **Kiné/Infi**: il est de facto impossible de facturer les soins AMU kiné/infi aujourd'hui. 
 
 ## [FEDASIL]
-Pour les consultations des [FEDASIL] il faut normalement demander un réquisitoire avant la consultation. Mais ils tolèrent les demandes aussi jusqu'au trois mois après. Dans le passé cela ne fonctionnait pas bien, l'accueil oubliait dans la majorité des cas. 
+Pour les consultations des [FEDASIL] il faut normalement demander un réquisitoire avant la consultation. Mais ils tolèrent les demandes aussi jusqu'au trois mois après. Pour des raisons d'efficacité et pour avoir tous les réquisitoires ensemble, nous les demandons maintenant groupés.
 
 __ACTION__:
 - **Accueil**: L'accueil ne doit plus demander le réquisitoire au moment de la consultation ! Vous pouvez tjs vérifier les données de contact du patient, car change bcp. 
