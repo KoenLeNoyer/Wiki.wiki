@@ -11,13 +11,6 @@ Cela ce voie facilement en Medispring avec le petit monde qui est:
 - <img width="41" height="31" alt="image" src="https://github.com/user-attachments/assets/85a74527-e358-40fa-8a00-31651f3053d5" /> le patient n'est plus en forfait! S'il consulte encore cela n'est pas normal, recherche le statut financier ! 
 - Purpre: le patient est en forfait, mais il sera désabonné bientôt. 
 
-# Hors Forfait
-**Ce statut se trouve sur la première ligne dans la note administrative.**
-
-La note sera aussi marquée comme 
-<img width="236" height="33" alt="image" src="https://github.com/user-attachments/assets/617b3783-f95c-48c8-8b6c-65bcd76bb5bf" />
-
-
 ## [NEO]
 Un patient en forfait qui n'est pas en ordre avec la mutuelle est Non En Ordre ou NEO. 
 Tant que le patient reste NEO nous recevons pas de forfait mensuelle. 
@@ -26,6 +19,11 @@ __ACTION__:
 - Accueil: demander au patient de contacter la mutuelle et / ou prendre RDV chez AS pour rechercher la situation. 
 - soignants: demander au patient de contacter la mutuelle et / ou prendre RDV chez AS pour rechercher la situation. 
 - gestion: il y a toute une procédure NEO (appelez, envoyez des lettres, etc)
+# Hors Forfait
+**Ce statut se trouve sur la première ligne dans la note administrative.**
+
+La note sera aussi marquée comme 
+<img width="236" height="33" alt="image" src="https://github.com/user-attachments/assets/617b3783-f95c-48c8-8b6c-65bcd76bb5bf" />
 
 ## [AMU]
 Le patient à droite à l'Aide Médicale Urgent via le CPAS. Cette aide peut aussi être non-urgent. Normallement il aura aussi un petit macaron orange 'AMU' sous le nom du patient en Medispring. 
