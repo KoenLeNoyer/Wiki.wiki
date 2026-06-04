@@ -45,8 +45,8 @@ Pour les consultations des [FEDASIL] il faut normalement demander un réquisitoi
 
 __ACTION__:
 - **Accueil**: L'accueil ne doit plus demander le réquisitoire au moment de la consultation ! Vous pouvez tjs vérifier les données de contact du patient, car change bcp. 
-- **Gestion**: lister tous les deux mois les consultations FEDASIL. Un accueillant demandera les réquisitoires. Après la gestion facture la liste. 
-– Soignants : faire des attestations de soins après la demande de la gestion ou à la fin du traitement (pour kiné). 
+- **Gestion**: lister tous les deux mois les consultations FEDASIL. Un accueillant demandera les réquisitoires. Après la gestion facture la liste.
+- **Soignants** : faire des attestations de soins après la demande de la gestion ou à la fin du traitement (pour kiné). 
 
 
 ## [CEE]
