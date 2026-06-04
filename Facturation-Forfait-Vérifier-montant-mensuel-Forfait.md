@@ -10,6 +10,7 @@ Si les montants changent, change le en Beoogo **AVANT DE FACTURER!!!!**
 ajoute une nouvelle ligne avec le ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/14ccb28a-d0a7-422c-8b04-a96c588cb97b)
 
 mettez les nouvelles montant aussi sur: 
+
 `
     \ORGANE DE GESTION\Facturation des SOINS\FORFAIT\Chiffres\historique du montant forfait dans Le Noyer.xlsx
 `
