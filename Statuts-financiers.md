@@ -36,7 +36,7 @@ ACTION:
 - **Médecins**: le médecin eFacture au moment de la consultation. Une fois par semaine il envoie ces eFacturations.
 - **Accueil**: au moment 'présent dans la salle d'attente' l'accueil voie le statut et vérifie la validité de la carte de santé. Si la carte n'est pas valable demande au patient de contacter CPAS ou donne RDV chez AS interne. 
 - **Gestion**: faire liste mensuelle (ou plus) des consultations AMU pour permettre au médecins de controler leur facturations AMU oublié. 
-- Kiné/Infi: il est de facto impossible de facturer les AMU aujourd'hui. 
+- **Kiné/Infi**: il est de facto impossible de facturer les soins AMU kiné/infi aujourd'hui. 
 
 ## [FEDASIL]
 Pour les consultations des [FEDASIL] il faut normalement demander un réquisitoire avant la consultation. Mais ils tolèrent les demandes aussi jusqu'au trois mois après. Dans le passé cela ne fonctionnait pas bien, l'accueil oubliait dans la majorité des cas. 
