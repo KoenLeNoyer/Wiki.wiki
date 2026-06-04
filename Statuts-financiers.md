@@ -73,7 +73,7 @@ Il y a aussi des gens qui ont statut gratuit pour des raisons purement administr
 
 __ACTION__:
 - **Accueil** : assurer qu'il y a un accord de AS / soignant
-- **Soignants**: le médecin fait une attestation de soin
+- **Soignants**: rechercher la situation du patient, envoyer vers AS? 
 - **AS**: rechercher la situation du patient, aider à obtenir un statut AMU, mutuelle etc si possible. 
 — **Gestion**: contrôle annuel sur ce groupe, pour assurer le bien suivi. 
 
