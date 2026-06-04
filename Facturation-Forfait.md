@@ -14,5 +14,6 @@
 ## Facturation refusée
 [[Renvoyez une facturation|Facturation forfait Renvoyez]]
 
-# Théorie
+# Règles et exceptions
+[[Règles du forfait]]
 [[Exceptions dans le forfait|Facturation Forfait - exceptions]] (patients en institution, hospitalisés, en prison, etc)
