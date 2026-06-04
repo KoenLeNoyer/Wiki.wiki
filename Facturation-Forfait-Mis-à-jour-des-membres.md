@@ -4,7 +4,7 @@ Au début du mois, nous allons synchroniser les données d'assurabilité (mutuel
 
 **Traitez le retour de le MDA avant d'envoyer une nouvelle facturation!**
 
-**Les données sont téléchargées de MyCareNet vers Beoogo et le résultat se retrouve dans l'onglet 'historique de l'assurabilité'.** Si les données sont différentes qu'avant, une nouvelle ligne y est ajoutée. 
+Les données sont téléchargées de MyCareNet vers Beoogo et le résultat se retrouve dans l'onglet 'historique de l'assurabilité'. Si les données sont différentes qu'avant, une nouvelle ligne y est ajoutée. 
 
 La synchronisation est lente pour protéger les serveurs du MyCareNet contre une surcharge au début de chaque mois. 
 
