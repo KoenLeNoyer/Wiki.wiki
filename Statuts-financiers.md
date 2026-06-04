@@ -74,7 +74,7 @@ Dans certaines situations le système forfaitaire, ni autre système permet de n
 Il y a aussi des gens qui ont statut gratuit pour des raisons purement administratif: Ils tombent entre les systèmes. Par exemple un enfant en co-parenting qui n'est pas inscrit dans le forfait chez nous. 
 
 __ACTION__:
-- **Accueil** : assurer qu'il y a un accord de AS / soignant
+- **Accueil** : assurer qu'il y a un accord de AS / soignant, ne jamais mettre [gratuit] sans analyse de la situation par un AS / soignant.
 - **Soignants**: rechercher la situation du patient, envoyer vers AS? 
 - **AS**: rechercher la situation du patient, aider à obtenir un statut AMU, mutuelle etc si possible. 
 - **Gestion**: contrôle annuel sur ce groupe, pour assurer le bien suivi: a t il des gens qu'on droit au forfait? etc. 
