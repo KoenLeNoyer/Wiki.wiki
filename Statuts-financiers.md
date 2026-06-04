@@ -64,7 +64,9 @@ __ACTION__:
 - **Soignants**: le médecin fait une attestation de soin
 
 ## [gratuit]
+
 **Seulement avec l'accord de l'AS ou un soignant (après consultation)**
+
 Dans certaines situations le système forfaitaire, ni autre système permet de nous faire payer pour la consultation. Nous allons voir les gens alors gratuit. Par contre, pour éviter qu'on voit des gens gratuits, qui ont qmême droit au autre statut de financement, il est important qu'on voie seulement les gens [gratuit] avec l'accord du AS ou un soignant **qui a vu et parlé au patient**. 
 
 Il y a aussi des gens qui ont statut gratuit pour des raisons purement administratif: Ils tombent entre les systèmes. Par exemple un enfant en co-parenting qui n'est pas inscrit dans le forfait chez nous. 
