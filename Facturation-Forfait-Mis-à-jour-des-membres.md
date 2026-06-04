@@ -21,10 +21,12 @@ Dans Beoogo:
 ## traiter le retour
 * après +-36 heures, la synchronisation sera fini:  
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/1adb666e-4fd3-4cf9-9f8e-f0997c5343b4)
-L'interface marche un peu contre-intuitive, comme des filtres : si tu cliques sur deux catégories, il faut que le patient est dans les deux catégories. Il faut donc souvent d'abord _dé-clicker_ la catégorie précédent avant de continuer au nouvelle catégorie. 
+
 
 * il y a plusieurs catégories de réponses:
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/293291d1-eddd-4c98-98fc-ca6baa8222b8)
+L'interface marche un peu contre-intuitive, comme des filtres : si tu cliques sur deux catégories, il faut que le patient est dans les deux catégories. Il faut donc souvent d'abord _dé-clicker_ la catégorie précédent avant de continuer au nouvelle catégorie. 
+
 - **Déces**
     * informer le médecin traitant
     * à désactiver en Medispring + note administrative ('Décédé + date')
