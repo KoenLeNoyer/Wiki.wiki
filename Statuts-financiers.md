@@ -34,7 +34,7 @@ Un patient AMU aura toujours un BIS ou NISS. S'il n'a pas il n'est probablement 
 
 ACTION:
 - Médecins: le médecin eFacture au moment de la consultation. Une fois par semaine il envoie ces eFacturations.
-- Accueil: l'accueil voie qu'on ils coche le patient comme 'présent dans la salle d'attente' le statut et lui demande la validité de sa carte de santé. 
+- Accueil: au moment 'présent dans la salle d'attente' l'accueil voie le statut et vérifie la validité de la carte de santé. Si la carte n'est pas valable demande au patient de contacter CPAS ou donne RDV chez AS interne. 
 - Gestion: faire liste mensuelle (ou plus) des consultations AMU pour permettre au médecins de controler leur facturations AMU oublié. 
 
 ## [FEDASIL]
