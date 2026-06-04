@@ -97,7 +97,7 @@ __ACTION__:
 # Autres _[codes]_ utilisé:
 
 ## [SISTERHOUSE]
-Résidence de BelRefugée pour femmes et enfants: [[https://www.belrefugees.be/en/shelter-and-welcome/]https://www.belrefugees.be/en/shelter-and-welcome/]
+Résidence de BelRefugée pour femmes et enfants: [https://www.belrefugees.be/en/shelter-and-welcome/](https://www.belrefugees.be/en/shelter-and-welcome/)
 
 _The Sister’s House welcomes single migrant women in a non-mixed, safe, and supportive environment._ 
 
