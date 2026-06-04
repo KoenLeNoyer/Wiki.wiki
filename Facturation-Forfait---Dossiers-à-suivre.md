@@ -1,9 +1,11 @@
 C'est important de garder un fichier avec les dossiers que tu ne sais pas toute suite résoudre. 
 
 Regardez: 
+
 `
-\ORGANE DE GESTION\Facturation des SOINS\FORFAIT\ **DOSSIERS A SUIVRE 2026.xlsx**
+\ORGANE DE GESTION\Facturation des SOINS\FORFAIT\DOSSIERS A SUIVRE 2026.xlsx
 `
+
 Par exemple
 * un dossier ou t'as demandé une correction à la mutuelle. 
 * tu as demandé à l'accueil de désabonner le patient. Souvent le patient ne renvoie pas le document signé, donc il faut parfois rappeler  l'accueil de poursuivre. 
