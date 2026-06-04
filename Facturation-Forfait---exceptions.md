@@ -6,11 +6,11 @@ Malheureusement les données de l'hospitalisation ne sont pas visibles à nous. 
  
 Donc si un mois de forfait est refuse dans la facturation à cause du 'hospitalisation', essaie de la refacturer encore une fois. Si c'est refusé deuxième fois, laisse tombé ce mois (refusé, ne pas refacturer)
 
-# institution (psychiatrique et autre)
-un peu pareille que pour les hospitalisations. Les gens en traitement dans certaines institutions peuvent aller chez le Médecin là-bas. La MM n'a pas droit au forfait pour ce mois. Parfois les gens vont _in and out_ de ces institutions donc le forfait sera payé parfois oui, parfois non. 
+# institution 
+un peu pareille que pour les hospitalisations. Les gens en traitement dans certaines institutions (psychiatrique et autre) peuvent aller chez le Médecin là-bas. La MM n'a pas droit au forfait pour ce mois. Parfois les gens vont _in and out_ de ces institutions donc le forfait sera payé parfois oui, parfois non. 
 
 # en détention
-Pour certaines catégories de détention le patient est censé d'aller vers le médecin du ministère de la justice. La mutuelle va automatiquement désabonner ces patients du forfait sans nous informer. En réalité ces patients consultent encore chez nous de temps en temps. Nous allons simplement les voir gratuits. Le dossier sera donc noté comme les autres [gratuit], **sans autre indication**. 
+Pour certaines catégories de détention le patient est sensé aller vers le médecin du SPF Justice. **La mutuelle va automatiquement désabonner ces patients du forfait sans nous informer**. En réalité ces patients consultent encore chez nous de temps en temps. Nous allons simplement les voir gratuits. Le dossier sera donc noté comme les autres [gratuit], **sans autre indication**. 
 
 La donnée d'être en détention est sensible et donc la mutuelle et nous en interne doivent être très attentive de ne pas la noter dans le dossier. 
 
