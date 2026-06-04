@@ -16,4 +16,5 @@
 
 # Règles et exceptions
 [[Règles du forfait]]
+
 [[Exceptions dans le forfait|Facturation Forfait - exceptions]] (patients en institution, hospitalisés, en prison, etc)
