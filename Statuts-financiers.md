@@ -1,4 +1,4 @@
-# En forfait:
+# En forfait
 Le patient est en forfait. Cela ce voi facilement avec le petite monde qui est verte ou orange 
 <img width="43" height="33" alt="image" src="https://github.com/user-attachments/assets/76e3ce63-89d1-4f4d-8a34-54cde455a6f2" />
 
