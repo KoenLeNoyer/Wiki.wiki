@@ -13,6 +13,6 @@ Cela vous permet de **bien suivre les dossiers** qui clochent et évite qu'on le
 
 L'idée que le dossier va se régler elle-même, ou qu'on tombera déçu plus tard n'est pas de la bonne gestion. 
 
-**Suis les dossiers qui ne vont pas ! **
+**Suis les dossiers qui ne vont pas !**
 
 Dans les périodes plus calme (Eté, Noel) vous pouvez aller regarder les anciens dossiers sur cette liste pour vérifier s'ils ont évolué ou pas. 
