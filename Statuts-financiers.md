@@ -94,15 +94,15 @@ Patient à inscrire urgentement! si patient ne veut pas s'inscrire, expliquer le
 __ACTION__:
 - **tous**: inscrire le patients! chaque mois qu'on attend et un forfait perdu.
 
-#autres codes parfois utilisé:
+# Autres _[codes]_ utilisé:
 
-# [SISTERHOUSE]
+## [SISTERHOUSE]
 Le patient est suivi par le Sisterhouse du FEDASIL. Soyez attentive qu'ils sont des femmes en détrèsse. Ne donnez pas des infos sur leur dossier à aucune autre personne. Toujours avec code [FEDASIL]. La facturation est la même que pour les autres gens avec statut Fedasil. 
 
-# [FORFAIT]
+## [FORFAIT]
 Code inutile, ce statut est le standard pour 85% de nos patients, donc c'est pas nécessaire pour le mettre dans la note administrative.
 
-# Dépannage
+## Dépannage
 Les dossiers dépannage doivent être fermé dès que le dépannage est fini. Donc à la première consultation, mettez surement le mot Dépannage au début de la note admin! comme ça on peut retrouver tous les dossiers dépannage et les clôturer si oublie. **Demander toujours adresse et numéro de télephone au patient!** 
 
 
