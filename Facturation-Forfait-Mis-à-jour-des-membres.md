@@ -26,12 +26,12 @@ Dans Beoogo:
     * informer le médecin traitant
     * à désactiver en Medispring
     * changer date fin forfait avec 🖍️ en Beoogo
-  - **forfait non-confirmé**
+- **forfait non-confirmé**
     * souvant des bugs, mais si patient re-apparait dans cette catégorie pendant plusieurs mois, il faut investiguer. 
     * parfois des simple désabonnements et transferts qui apparaisse aussi dans les autres catégorie comme 'changement MM'
-  - **nouvellement en ordre** 
+- **nouvellement en ordre** 
     * changer Note Admin dans Medispring
     * renouvèle l'historique d'Assurabilité en Beoogo (la mis à jour des membres rénouvelle pas des anciens lignes dans l'historique, mais ils ont souvant changé. 
-  - **nouvellement non-en-ordre**
+- **nouvellement non-en-ordre**
     * ajoute Note Admin 'NEO + date début NEO'
     * suivez [[procédure NEO]] (donc au minimum un coup de tel)
