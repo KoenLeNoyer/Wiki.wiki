@@ -1,8 +1,8 @@
-# En forfait
+## En forfait
 Le patient est en forfait. Cela ce voi facilement avec le petite monde qui est verte ou orange 
 <img width="43" height="33" alt="image" src="https://github.com/user-attachments/assets/76e3ce63-89d1-4f4d-8a34-54cde455a6f2" />
 
-# [NEO]
+## [NEO]
 Un patient en forfait qui n'est pas en ordre avec la mutuelle est Non En Ordre ou NEO. 
 Tant que le patient reste NEO nous recevons pas de forfait mensuelle. 
 
@@ -11,14 +11,14 @@ __ACTION__:
 - soignants: demander au patient de contacter la mutuelle et / ou prendre RDV chez AS pour rechercher la situation. 
 - gestion: il y a toute une procédure NEO (appelez, envoyez des lettres, etc)
 
-# [AMU]
+## [AMU]
 Le patient à droite à l'Aide Médicale Urgent via le CPAS. Cette aide peut aussi être non-urgent. Normallement il aura aussi un petit macaron orange 'AMU' sous le nom du patient en Medispring. 
 
 Le macaron AMU apparait seulement après qu'un médecin ouvre le dossier. Cela fait en arrière une synchronisation avec la base de données de la mutuelle 600 (CAAMI). Si le macaron AMU ne apparait pas, vérifie le numéro NISS ou BIS. Le médecin a un bouton pour rechercher les numéros BIS/NISS. 
 
 Un patient AMU aura toujours un BIS ou NISS. S'il n'a pas il n'est probablement pas (encore) AMU. Dans ces cas, envoyer un email vers la gestion '[AMU]' pour rechercher le dossier. 
 
-# [FEDASIL]
+## [FEDASIL]
 Pour les consultations des [FEDASIL] il faut normalement demander un réquisitoire avant la consultation. Mais ils tolèrent les demandes aussi jusqu'au trois mois après. Dans le passé cela ne fonctionnait pas bien, l'accueil oubliait dans la majorité des cas. 
 
 __ACTION__:
@@ -27,11 +27,64 @@ __ACTION__:
 - soignants: rien. 
 
 
-# [CEE]
+## [CEE]
 Les gens qui ont une assurance via la commission européenne (ou autres institutions supranationales)
 
 __ACTION__:
 - Accueil : les gens payent le plein prix par Bancontact, mettez preuve de paiement sur feuille vert. 
 - Soignants: le médecin fait une attestation de soin
+
+
+## [Plein Prix]
+Souvent des gens qui résident officiellement dans un autre pays et qui résident seulement un parti de l'année en Belgique.
+Doivent payer le plein prix et demander le remboursement dans leur pays de résidence. Possible de voir [gratuit] met uniquement avec accord AS ou Soignant.
+
+__ACTION__:
+- Accueil : les gens payent le plein prix par Bancontact, mettez preuve de paiement sur feuille vert. 
+- Soignants: le médecin fait une attestation de soin
+
+## [gratuit]
+**Seulement avec l'accord de l'AS ou un soignant (après consultation)**
+Dans certaines situations le système forfaitaire, ni autre système permet de nous faire payer pour la consultation. Nous allons voir les gens alors gratuit. Par contre, pour éviter qu'on voit des gens gratuits, qui ont qmême droit au autre statut de financement, il est important qu'on voie seulement les gens [gratuit] avec l'accord du AS ou un soignant **qui a vu et parlé au patient**. 
+
+Il y a aussi des gens qui ont statut gratuit pour des raisons purement administratif: Ils tombent entre les systèmes. Par exemple un enfant en co-parenting qui n'est pas inscrit dans le forfait chez nous. 
+
+__ACTION__:
+- Accueil : assurer qu'il y a un accord de AS / soignant
+- Soignants: le médecin fait une attestation de soin
+- AS: rechercher la situation du patient, aider à obtenir un statut AMU, mutuelle etc si possible. 
+— Gestion: contrôle annuel sur ce groupe, pour assurer le bien suivi. 
+
+## [???] 
+Le statut doit être rechercher. Souvent des dossiers fait très rapide ou le patient à dit qu'il est en train de régler la situation. 
+
+__ACTION__:
+- Accueil : rechercher le statut!! ne pas laisser passé, cela se règle pas toute seule. 
+- Soignants: demander à l'accueil ou gestion ou AS de rechercher le dossier. Votre signal est important! 
+- Gestion: faire des listes 2x par ans de tous les dossiers 'flottants' à rechercher, supporter l'accueil dans des dossier compliqué.
+- AS: inviter les gens??
+
+## [A INSCRIRE]
+Patient à inscrire urgentement! si patient ne veut pas s'inscrire, expliquer le fonctionnement du système du forfait et solidarité. Impossible de continuer à consulter sauf avec accord exceptionel de L'OS!!
+
+__ACTION__:
+- tous: inscrire le patients! chaque mois qu'on attend et un forfait perdu.
+
+#autres codes parfois utilisé:
+
+# [SISTERHOUSE]
+Le patient est suivi par le Sisterhouse du FEDASIL. Soyez attentive qu'ils sont des femmes en détrèsse. Ne donnez pas des infos sur leur dossier à aucune autre personne. 
+
+# [FORFAIT]
+Code inutile, ce statut est le standard pour 85% de nos patients, donc c'est pas nécessaire pour le mettre dans la note administrative.
+
+# Dépannage
+Les dossiers dépannage doivent être fermé dès que le dépannage est fini. Donc à la première consultation, mettez surement le mot Dépannage au début de la note admin! comme ça on peut retrouver tous les dossiers dépannage et les clôturer si oublie. **Demander toujours adresse et numéro de télephone au patient!** 
+
+
+
+
+
+
 
 
