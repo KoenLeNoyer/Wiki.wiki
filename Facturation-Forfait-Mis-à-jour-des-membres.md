@@ -1,12 +1,14 @@
 
-# Mise à jour des membres
-Au début du mois, nous allons synchroniser les données d'assurabilité (mutuelle, AFF, code titulaire etc) de MyCareNet vers Beoogo. Cela va fortement diminuer le nombre de refus dans la prochaine facturation. Sinon, chaque patient qui changeait de mutuelle ou même seulement code titulaire serait refusé.
+# Mise à jour des membres (MDA)
+Au début du mois, nous allons synchroniser les données d'assurabilité (mutuelle, AFF, code titulaire etc) de MyCareNet vers Beoogo. Cela va fortement diminuer le nombre de refus / taux d'erreur dans la prochaine facturation. Sinon, chaque patient qui changeait de mutuelle ou même seulement change code titulaire serait refusé.
+
+**Traitez le retour de le MDA avant d'envoyer une nouvelle facturation!**
 
 **Les données sont téléchargées de MyCareNet vers Beoogo et le résultat se retrouve dans l'onglet 'historique de l'assurabilité'.** Si les données sont différentes qu'avant, une nouvelle ligne y est ajoutée. 
 
 La synchronisation est lente pour protéger les serveurs du MyCareNet contre une surcharge au début de chaque mois. 
 
-Garder en tête d'aussi faire les changements nécessaires en Medispring (désactiver dossiers, laisser une note administrative etc)
+Garder en tête d'aussi faire les changements nécessaires en Medispring (désactiver dossiers, laisser une note administrative etc). 
 
 ## Initialiser
 
@@ -27,7 +29,6 @@ Dans Beoogo:
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/293291d1-eddd-4c98-98fc-ca6baa8222b8)
 L'interface marche un peu contre-intuitive, comme des filtres : si tu cliques sur deux catégories, il faut que le patient est dans les deux catégories. Il faut donc souvent d'abord _dé-clicker_ la catégorie précédent avant de continuer au nouvelle catégorie. 
 
-**traiter le retour avant d'envoyer une nouvelle facturation!**
 
 ## catégories d'erreurs 
 en ordre d'importance:
@@ -40,7 +41,7 @@ en ordre d'importance:
     * ouvrir dossier en Beoogo: 
         * check les donners chez mutuelle. Si inscrit dans une autre maison médicale:
         * changer date fin forfait avec 🖍️ en Beoogo
-        * désactiver le dossier en Medispring: 'changé de médecin', ajoute 'Transfert vers MM xx (date)' dans la note administrative.
+        * **désactiver** le dossier en Medispring: 'changé de médecin', ajoute 'Transfert vers MM xx (date)' dans la note administrative.
 - **nouvellement en ordre** 
     * changer Note Admin dans Medispring
     * **renouvèle l'historique d'Assurabilité** en Beoogo (la mis à jour des membres ne renouvelle pas des anciennes lignes dans l'historique, mais ils ont souvent changé. Cette petite action peut nous gagner bcp si le patient c'est mis en ordre dans une période défini dans le passé. 
