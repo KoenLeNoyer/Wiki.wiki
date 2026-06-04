@@ -1,8 +1,8 @@
 
 # Mise à jour des membres (MDA)
-Au début du mois, nous allons synchroniser les données d'assurabilité (mutuelle, AFF, code titulaire etc) de MyCareNet vers Beoogo. Cela va fortement diminuer le nombre de refus / taux d'erreur dans la prochaine facturation. Sinon, chaque patient qui changeait de mutuelle ou même seulement change code titulaire serait refusé.
+**Au début du mois**, nous allons synchroniser les données d'assurabilité (mutuelle, AFF, code titulaire etc) de MyCareNet vers Beoogo. Cela va fortement diminuer le nombre de refus / taux d'erreur dans la prochaine facturation. Sinon, chaque patient qui changeait de mutuelle ou même seulement change code titulaire serait refusé.
 
-**Traitez le retour de le MDA avant d'envoyer une nouvelle facturation!**
+**Traitez le retour de le MDA avant d'envoyer une nouvelle facturation!** Si vous essayez de créer une nouvelle facturation sans faire une MDA, Beoogo te donnera un avertissement. 
 
 Les données sont téléchargées de MyCareNet vers Beoogo et le résultat se retrouve dans l'onglet 'historique de l'assurabilité'. Si les données sont différentes qu'avant, une nouvelle ligne y est ajoutée. 
 
