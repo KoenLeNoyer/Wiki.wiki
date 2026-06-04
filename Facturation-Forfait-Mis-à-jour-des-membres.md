@@ -26,6 +26,12 @@ Dans Beoogo:
     * informer le médecin traitant
     * à désactiver en Medispring
     * changer date fin forfait avec 🖍️ en Beoogo
+- **Changement MM**
+    * très important de les traiter! si non reste comme 'inscrit au forfait' chez nous, tant qu'ils sont plus. Et ça augmentera le taux d'erreurs.    
+    * ouvrir dossier en Beoogo: 
+        * check les donners chez mutuelle. Si inscrit dans une autre maison médicale:
+        * changer date fin forfait avec 🖍️ en Beoogo
+        * désactiver le dossier en Medispring: 'changé de médecin', ajoute 'Transfert vers MM xx (date)' dans la note administrative.
 - **forfait non-confirmé**
     * souvant des bugs, mais si patient re-apparait dans cette catégorie pendant plusieurs mois, il faut investiguer. 
     * parfois des simple désabonnements et transferts qui apparaisse aussi dans les autres catégorie comme 'changement MM'
