@@ -8,6 +8,9 @@ Désinscription :
 - [[Désinscription d'un patient]]
 - [[Demande de copie du dossier médical]]
 
+Statuts financiers : 
+- [[Statuts financiers]]
+
 Archivage :
 
 - [[Archivage Dossiers Medicales]] (procédure standard)
