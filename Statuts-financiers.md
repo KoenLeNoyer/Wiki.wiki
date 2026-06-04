@@ -30,7 +30,7 @@ Le patient à droite à l'Aide Médicale Urgent via le CPAS. Cette aide peut aus
 
 Le macaron AMU apparait seulement après qu'un médecin ouvre le dossier. Cela fait en arrière une synchronisation avec la base de données de la mutuelle 600 (CAAMI). Si le macaron AMU ne apparait pas, vérifie le numéro NISS ou BIS. Le médecin a un bouton pour rechercher les numéros BIS/NISS. 
 
-Un patient AMU aura toujours un BIS ou NISS. S'il n'a pas il n'est probablement pas (encore) AMU. Dans ces cas, envoyer un email vers la gestion '[AMU]' pour rechercher le dossier. 
+**Un patient AMU aura toujours un BIS ou NISS**. S'il n'a pas il n'est probablement pas (encore) AMU. Dans ces cas, envoyer un email vers la gestion '[AMU]' pour rechercher le dossier. 
 
 ACTION:
 - **Médecins**: le médecin eFacture au moment de la consultation. Une fois par semaine il envoie ces eFacturations.
