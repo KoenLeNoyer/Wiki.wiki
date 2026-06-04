@@ -2,7 +2,7 @@ Le statut financier nous indique comment la consultation des soins sera payé à
 Il est important d'essayer que nous sommes rémunérés pour les soins que nous donnent. 
 
 ## En forfait
-Le patient est en forfait. La mutuelle nous paiera un foirfait mensuelle pour chaue patient
+Le patient est en forfait. La mutuelle nous paiera un forfait mensuelle pour chaque patient
 
 Cela ce voie facilement en Medispring avec le petit monde qui est:
 - <img width="43" height="33" alt="image" src="https://github.com/user-attachments/assets/76e3ce63-89d1-4f4d-8a34-54cde455a6f2" /> le patient est bien en forfait
