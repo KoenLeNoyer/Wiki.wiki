@@ -107,7 +107,11 @@ Toujours avec code [FEDASIL]. La facturation est la même que pour les autres ge
 Code inutile, ce statut est le standard pour 85% de nos patients, donc c'est pas nécessaire pour le mettre dans la note administrative.
 
 ## Dépannage
-Les dossiers dépannage doivent être fermé dès que le dépannage est fini. Donc à la première consultation, mettez surement le mot Dépannage au début de la note admin! comme ça on peut retrouver tous les dossiers dépannage et les clôturer si oublie. **Demander toujours adresse et numéro de télephone au patient!** 
+Donc à la première consultation, mettez surement le mot Dépannage au début de la note admin! Comme ça on peut retrouver tous les dossiers dépannage.
+
+**Demander toujours adresse et numéro de télephone au patient!** 
+
+**Les dossiers dépannage doivent être fermé dès que le dépannage est fini.**
 
 
 
