@@ -43,23 +43,23 @@ Pour les consultations des [FEDASIL] il faut normalement demander un réquisitoi
 __ACTION__:
 - **Accueil**: L'accueil ne doit plus demander le réquisitoire au moment de la consultation ! Vous pouvez tjs vérifier les données de contact du patient, car change bcp. 
 - **Gestion**: lister tous les deux mois les consultations FEDASIL. Un accueillant demandera les réquisitoires. Après la gestion facture la liste. 
-- **Soignants**: rien. 
+– Soignants : faire des attestations de soins après la demande de la gestion ou à la fin du traitement (pour kiné). 
 
 
 ## [CEE]
-Les gens qui ont une assurance via la commission européenne (ou autres institutions supranationales)
+Les personnes qui ont une assurance via la Commission Européenne (ou autres institutions supranationales)
 
 __ACTION__:
-- Accueil : les gens payent le plein prix par Bancontact, mettez preuve de paiement sur feuille vert. 
-- Soignants: le médecin fait une attestation de soin
+- **Accueil** : les patients payent le plein prix par Bancontact, mettez preuve de paiement sur feuille vert. 
+- **Soignants**: le médecin fait une attestation de soin
 
 
 ## [Plein Prix]
-Souvent des gens qui résident officiellement dans un autre pays et qui résident seulement un parti de l'année en Belgique.
+Souvent des patients qui résident officiellement dans un autre pays et qui résident seulement un parti de l'année en Belgique.
 Doivent payer le plein prix et demander le remboursement dans leur pays de résidence. Possible de voir [gratuit] met uniquement avec accord AS ou Soignant.
 
 __ACTION__:
-- **Accueil** : les gens payent le plein prix par Bancontact, mettez preuve de paiement sur feuille vert. 
+- **Accueil** : les patients payent le plein prix par Bancontact, mettez preuve de paiement sur feuille vert. 
 - **Soignants**: le médecin fait une attestation de soin
 
 ## [gratuit]
