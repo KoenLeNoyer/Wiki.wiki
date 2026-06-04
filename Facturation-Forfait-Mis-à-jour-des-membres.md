@@ -27,6 +27,10 @@ Dans Beoogo:
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/293291d1-eddd-4c98-98fc-ca6baa8222b8)
 L'interface marche un peu contre-intuitive, comme des filtres : si tu cliques sur deux catégories, il faut que le patient est dans les deux catégories. Il faut donc souvent d'abord _dé-clicker_ la catégorie précédent avant de continuer au nouvelle catégorie. 
 
+**traiter le retour avant d'envoyer une nouvelle facturation!**
+
+## catégories d'erreurs 
+en ordre d'importance:
 - **Déces**
     * informer le médecin traitant
     * à désactiver en Medispring + note administrative ('Décédé + date')
@@ -37,12 +41,15 @@ L'interface marche un peu contre-intuitive, comme des filtres : si tu cliques s
         * check les donners chez mutuelle. Si inscrit dans une autre maison médicale:
         * changer date fin forfait avec 🖍️ en Beoogo
         * désactiver le dossier en Medispring: 'changé de médecin', ajoute 'Transfert vers MM xx (date)' dans la note administrative.
-- **forfait non-confirmé**
-    * souvant des bugs, mais si patient re-apparait dans cette catégorie pendant plusieurs mois, il faut investiguer. 
-    * parfois des simples désabonnements et transferts qui apparaissent aussi dans les autres catégories comme 'changement MM'
 - **nouvellement en ordre** 
     * changer Note Admin dans Medispring
     * **renouvèle l'historique d'Assurabilité** en Beoogo (la mis à jour des membres ne renouvelle pas des anciennes lignes dans l'historique, mais ils ont souvent changé. Cette petite action peut nous gagner bcp si le patient c'est mis en ordre dans une période défini dans le passé. 
 - **nouvellement non-en-ordre**
     * ajoute Note Admin 'NEO + date début NEO'
     * suivez [[procédure NEO]] (au minimum **fait un coup de tel** au patient tout de suite, la moitié des NEO sont des problèmes administratifs ou c'est important de ne pas laisser trainer. L'autre moitié est plutôt liée aux problèmes financiers et du statut de résidence)
+- **forfait non-confirmé**
+    * souvant des bugs, mais si patient re-apparait dans cette catégorie pendant plusieurs mois, il faut investiguer. 
+    * parfois des simples désabonnements et transferts qui apparaissent aussi dans les autres catégories comme 'changement MM'
+- **erreurs**
+    * ce sont les dossiers pour la quelle la mutuelle n'a pas répondu. C'est normal qu'il y a toujours une dixaine. Souvant des dossiers en plein migration entre mutuelle etc. 
+    * s'il y a plus que 20-30 cela veut dire qu'il y une mutuelle qui n'a pas répondu. Souvent le 300 et 306 ne répondent pas, il y donc >900 erreurs. La sollution est de refaire le MDA. Mais il y a des mois ou les socialistes ne répondent pas du tout, même après trois tentatives. Alors vous n'avez pas les derniers données de la mutuelle dans les dossiers et le taux d'erreur dans la facturation sera légèrement plus haut. rien à faire. 
