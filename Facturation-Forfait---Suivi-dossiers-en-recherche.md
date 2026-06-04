@@ -1,6 +1,6 @@
 C'est important de garder un fichier avec les dossiers que tu ne sais pas toute suite résoudre. 
 
-regardez: \ORGANE DE GESTION\Facturation des SOINS\FORFAIT\**DOSSIERS A SUIVRE 2026.xlsx**
+regardez: \ORGANE DE GESTION\Facturation des SOINS\FORFAIT\ **DOSSIERS A SUIVRE 2026.xlsx**
 
 Par exemple
 * un dossier ou t'as demandé une correction à la mutuelle. 
