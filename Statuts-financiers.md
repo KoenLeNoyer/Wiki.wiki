@@ -95,7 +95,7 @@ __ACTION__:
 #autres codes parfois utilisé:
 
 # [SISTERHOUSE]
-Le patient est suivi par le Sisterhouse du FEDASIL. Soyez attentive qu'ils sont des femmes en détrèsse. Ne donnez pas des infos sur leur dossier à aucune autre personne. 
+Le patient est suivi par le Sisterhouse du FEDASIL. Soyez attentive qu'ils sont des femmes en détrèsse. Ne donnez pas des infos sur leur dossier à aucune autre personne. Toujours avec code [FEDASIL]. La facturation est la même que pour les autres gens avec statut Fedasil. 
 
 # [FORFAIT]
 Code inutile, ce statut est le standard pour 85% de nos patients, donc c'est pas nécessaire pour le mettre dans la note administrative.
