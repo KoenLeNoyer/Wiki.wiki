@@ -1,6 +1,15 @@
+Le statut financier nous indique comment la consultation des soins sera payé à nous. 
+Il est important d'essayer que nous sommes rémunérés pour les soins que nous donnent. 
+
 ## En forfait
-Le patient est en forfait. Cela ce voi facilement avec le petite monde qui est verte ou orange 
-<img width="43" height="33" alt="image" src="https://github.com/user-attachments/assets/76e3ce63-89d1-4f4d-8a34-54cde455a6f2" />
+Le patient est en forfait. La mutuelle nous paiera un foirfait mensuelle pour chaue patient
+
+Cela ce voie facilement en Medispring avec le petit monde qui est:
+- <img width="43" height="33" alt="image" src="https://github.com/user-attachments/assets/76e3ce63-89d1-4f4d-8a34-54cde455a6f2" /> le patient est bien en forfait
+- <img width="41" height="32" alt="image" src="https://github.com/user-attachments/assets/b25b6359-a67d-410e-95ea-c6e73487acc3" /> le patient est récemment inscrit au forfait, nous pouvons facturer le Tiers Payant via eFact!
+- <img width="41" height="31" alt="image" src="https://github.com/user-attachments/assets/85a74527-e358-40fa-8a00-31651f3053d5" /> le patient n'est plus en forfait! S'il consulte encore cela n'est pas normal, recherche le statut financier! 
+— Purpre: le patient est en forfait, mais il s'est désabonné pour le premier du mois suivant. 
+
 
 ## [NEO]
 Un patient en forfait qui n'est pas en ordre avec la mutuelle est Non En Ordre ou NEO. 
