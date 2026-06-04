@@ -39,7 +39,7 @@ Dans Beoogo:
     * parfois des simples désabonnements et transferts qui apparaissent aussi dans les autres catégories comme 'changement MM'
 - **nouvellement en ordre** 
     * changer Note Admin dans Medispring
-    * renouvèle l'historique d'Assurabilité en Beoogo (la mis à jour des membres ne renouvelle pas des anciennes lignes dans l'historique, mais ils ont souvent changé. 
+    * **renouvèle l'historique d'Assurabilité** en Beoogo (la mis à jour des membres ne renouvelle pas des anciennes lignes dans l'historique, mais ils ont souvent changé. Cette petite action peut nous gagner bcp si le patient c'est mis en ordre dans une période défini dans le passé. 
 - **nouvellement non-en-ordre**
     * ajoute Note Admin 'NEO + date début NEO'
     * suivez [[procédure NEO]] (au minimum **fait un coup de tel** au patient tout de suite, la moitié des NEO sont des problèmes administratifs ou c'est important de ne pas laisser trainer. L'autre moitié est plutôt liée aux problèmes financiers et du statut de résidence)
