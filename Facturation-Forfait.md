@@ -15,4 +15,4 @@
 [[Renvoyez une facturation|Facturation forfait Renvoyez]]
 
 # Théorie
-[[Cas spéciaux du forfait]] (patients en institution, hospitalisés, en prison, etc)
+[[Exceptions dans le forfait|Facturation Forfait - exceptions]] (patients en institution, hospitalisés, en prison, etc)
