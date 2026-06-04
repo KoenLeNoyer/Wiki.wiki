@@ -6,6 +6,8 @@ Au début du mois, nous allons synchroniser les données d'assurabilité (mutuel
 
 La synchronisation est lente pour protéger les serveurs du MyCareNet contre une surcharge au début de chaque mois. 
 
+Garder en tête d'aussi faire les changements nécessaires en Medispring (désactiver dossiers, laisser une note administrative etc)
+
 ## Initialiser
 
 Dans Beoogo:
@@ -24,20 +26,20 @@ Dans Beoogo:
 ![image](https://github.com/KoenLeNoyer/Y/assets/150908102/293291d1-eddd-4c98-98fc-ca6baa8222b8)
 - **Déces**
     * informer le médecin traitant
-    * à désactiver en Medispring
-    * changer date fin forfait avec 🖍️ en Beoogo
+    * à désactiver en Medispring + note administrative ('Décédé + date')
+    * changer date fin forfait avec 🖍️ en Beoogo avec remarque 'Décédé'
 - **Changement MM**
-    * très important de les traiter! si non reste comme 'inscrit au forfait' chez nous, tant qu'ils sont plus. Et ça augmentera le taux d'erreurs.    
+    * très important de les traiter ! sinon reste comme 'inscrit au forfait' chez nous, tant qu'ils sont plus. Et ça augmentera le taux d'erreurs.    
     * ouvrir dossier en Beoogo: 
         * check les donners chez mutuelle. Si inscrit dans une autre maison médicale:
         * changer date fin forfait avec 🖍️ en Beoogo
         * désactiver le dossier en Medispring: 'changé de médecin', ajoute 'Transfert vers MM xx (date)' dans la note administrative.
 - **forfait non-confirmé**
     * souvant des bugs, mais si patient re-apparait dans cette catégorie pendant plusieurs mois, il faut investiguer. 
-    * parfois des simple désabonnements et transferts qui apparaisse aussi dans les autres catégorie comme 'changement MM'
+    * parfois des simples désabonnements et transferts qui apparaissent aussi dans les autres catégories comme 'changement MM'
 - **nouvellement en ordre** 
     * changer Note Admin dans Medispring
-    * renouvèle l'historique d'Assurabilité en Beoogo (la mis à jour des membres rénouvelle pas des anciens lignes dans l'historique, mais ils ont souvant changé. 
+    * renouvèle l'historique d'Assurabilité en Beoogo (la mis à jour des membres ne renouvelle pas des anciennes lignes dans l'historique, mais ils ont souvent changé. 
 - **nouvellement non-en-ordre**
     * ajoute Note Admin 'NEO + date début NEO'
-    * suivez [[procédure NEO]] (donc au minimum un coup de tel)
+    * suivez [[procédure NEO]] (au minimum **fait un coup de tel** au patient tout de suite, la moitié des NEO sont des problèmes administratifs ou c'est important de ne pas laisser trainer. L'autre moitié est plutôt liée aux problèmes financiers et du statut de résidence)
