@@ -16,9 +16,9 @@ Un patient en forfait qui n'est pas en ordre avec la mutuelle est Non En Ordre o
 Tant que le patient reste NEO nous recevons pas de forfait mensuelle. 
 
 __ACTION__:
-- Accueil: demander au patient de contacter la mutuelle et / ou prendre RDV chez AS pour rechercher la situation. 
-- soignants: demander au patient de contacter la mutuelle et / ou prendre RDV chez AS pour rechercher la situation. 
-- gestion: il y a toute une procédure NEO (appelez, envoyez des lettres, etc)
+- **Accueil**: demander au patient de contacter la mutuelle et / ou prendre RDV chez AS pour rechercher la situation. 
+- **soignants**: demander au patient de contacter la mutuelle et / ou prendre RDV chez AS pour rechercher la situation. 
+- **Gestion**: il y a toute une procédure NEO (appelez, envoyez des lettres, etc)
 # Hors Forfait
 **Ce statut se trouve sur la première ligne dans la note administrative.**
 
@@ -33,17 +33,17 @@ Le macaron AMU apparait seulement après qu'un médecin ouvre le dossier. Cela f
 Un patient AMU aura toujours un BIS ou NISS. S'il n'a pas il n'est probablement pas (encore) AMU. Dans ces cas, envoyer un email vers la gestion '[AMU]' pour rechercher le dossier. 
 
 ACTION:
-- Médecins: le médecin eFacture au moment de la consultation. Une fois par semaine il envoie ces eFacturations.
-- Accueil: au moment 'présent dans la salle d'attente' l'accueil voie le statut et vérifie la validité de la carte de santé. Si la carte n'est pas valable demande au patient de contacter CPAS ou donne RDV chez AS interne. 
-- Gestion: faire liste mensuelle (ou plus) des consultations AMU pour permettre au médecins de controler leur facturations AMU oublié. 
+- **Médecins**: le médecin eFacture au moment de la consultation. Une fois par semaine il envoie ces eFacturations.
+- **Accueil**: au moment 'présent dans la salle d'attente' l'accueil voie le statut et vérifie la validité de la carte de santé. Si la carte n'est pas valable demande au patient de contacter CPAS ou donne RDV chez AS interne. 
+- **Gestion**: faire liste mensuelle (ou plus) des consultations AMU pour permettre au médecins de controler leur facturations AMU oublié. 
 
 ## [FEDASIL]
 Pour les consultations des [FEDASIL] il faut normalement demander un réquisitoire avant la consultation. Mais ils tolèrent les demandes aussi jusqu'au trois mois après. Dans le passé cela ne fonctionnait pas bien, l'accueil oubliait dans la majorité des cas. 
 
 __ACTION__:
-- accueil: L'accueil ne doit plus demander le réquisitoire au moment de la consultation ! Vous pouvez tjs vérifier les données de contact du patient, car change bcp. 
-- gestion: lister tous les deux mois les consultations FEDASIL. Un accueillant demandera les réquisitoires. Après la gestion facture la liste. 
-- soignants: rien. 
+- **Accueil**: L'accueil ne doit plus demander le réquisitoire au moment de la consultation ! Vous pouvez tjs vérifier les données de contact du patient, car change bcp. 
+- **Gestion**: lister tous les deux mois les consultations FEDASIL. Un accueillant demandera les réquisitoires. Après la gestion facture la liste. 
+- **Soignants**: rien. 
 
 
 ## [CEE]
@@ -59,8 +59,8 @@ Souvent des gens qui résident officiellement dans un autre pays et qui résiden
 Doivent payer le plein prix et demander le remboursement dans leur pays de résidence. Possible de voir [gratuit] met uniquement avec accord AS ou Soignant.
 
 __ACTION__:
-- Accueil : les gens payent le plein prix par Bancontact, mettez preuve de paiement sur feuille vert. 
-- Soignants: le médecin fait une attestation de soin
+- **Accueil** : les gens payent le plein prix par Bancontact, mettez preuve de paiement sur feuille vert. 
+- **Soignants**: le médecin fait une attestation de soin
 
 ## [gratuit]
 **Seulement avec l'accord de l'AS ou un soignant (après consultation)**
@@ -69,25 +69,25 @@ Dans certaines situations le système forfaitaire, ni autre système permet de n
 Il y a aussi des gens qui ont statut gratuit pour des raisons purement administratif: Ils tombent entre les systèmes. Par exemple un enfant en co-parenting qui n'est pas inscrit dans le forfait chez nous. 
 
 __ACTION__:
-- Accueil : assurer qu'il y a un accord de AS / soignant
-- Soignants: le médecin fait une attestation de soin
-- AS: rechercher la situation du patient, aider à obtenir un statut AMU, mutuelle etc si possible. 
-— Gestion: contrôle annuel sur ce groupe, pour assurer le bien suivi. 
+- **Accueil** : assurer qu'il y a un accord de AS / soignant
+- **Soignants**: le médecin fait une attestation de soin
+- **AS**: rechercher la situation du patient, aider à obtenir un statut AMU, mutuelle etc si possible. 
+— **Gestion**: contrôle annuel sur ce groupe, pour assurer le bien suivi. 
 
 ## [???] 
 Le statut doit être rechercher. Souvent des dossiers fait très rapide ou le patient à dit qu'il est en train de régler la situation. 
 
 __ACTION__:
-- Accueil : rechercher le statut!! ne pas laisser passé, cela se règle pas toute seule. 
-- Soignants: demander à l'accueil ou gestion ou AS de rechercher le dossier. Votre signal est important! 
-- Gestion: faire des listes 2x par ans de tous les dossiers 'flottants' à rechercher, supporter l'accueil dans des dossier compliqué.
-- AS: inviter les gens??
+- **Accueil** : rechercher le statut!! ne pas laisser passé, cela se règle pas toute seule. 
+- **Soignants**: demander à l'accueil ou gestion ou AS de rechercher le dossier. Votre signal est important! 
+- **Gestion**: faire des listes 2x par ans de tous les dossiers 'flottants' à rechercher, supporter l'accueil dans des dossier compliqué.
+- **AS**: inviter les gens??
 
 ## [A INSCRIRE]
 Patient à inscrire urgentement! si patient ne veut pas s'inscrire, expliquer le fonctionnement du système du forfait et solidarité. Impossible de continuer à consulter sauf avec accord exceptionel de L'OS!!
 
 __ACTION__:
-- tous: inscrire le patients! chaque mois qu'on attend et un forfait perdu.
+- **tous**: inscrire le patients! chaque mois qu'on attend et un forfait perdu.
 
 #autres codes parfois utilisé:
 
