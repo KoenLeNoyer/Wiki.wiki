@@ -43,9 +43,11 @@ en ordre d'importance:
         * changer date fin forfait avec 🖍️ en Beoogo
         * **désactiver** le dossier en Medispring: 'changé de médecin', ajoute 'Transfert vers MM xx (date)' dans la note administrative.
 - **nouvellement en ordre** 
+    * dans l'onglet de l'historique de l'assurabilité il aura une nouvelle ligne avec un code titulaire qui n'est pas 000/000.
     * changer Note Admin dans Medispring
     * **renouvèle l'historique d'Assurabilité** en Beoogo (la mis à jour des membres ne renouvelle pas des anciennes lignes dans l'historique, mais ils ont souvent changé. Cette petite action peut nous gagner bcp si le patient c'est mis en ordre dans une période défini dans le passé. 
 - **nouvellement non-en-ordre**
+    * dans l'onglet de l'historique de l'assurabilité il aura une nouvelle ligne avec code titulaire 000/000
     * ajoute Note Admin 'NEO + date début NEO'
     * suivez [[procédure NEO]] (au minimum **fait un coup de tel** au patient tout de suite, la moitié des NEO sont des problèmes administratifs ou c'est important de ne pas laisser trainer. L'autre moitié est plutôt liée aux problèmes financiers et du statut de résidence)
 - **forfait non-confirmé**
