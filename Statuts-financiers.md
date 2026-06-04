@@ -2,6 +2,8 @@ Le statut financier nous indique comment la consultation des soins sera payé à
 Il est important d'essayer que nous sommes rémunérés pour les soins que nous donnent. 
 Mais, il est aussi crucial qu'on aide le patient à obtenir le statut financier auquel il a droit. Enfin d'optimaliser l'accès aux soins pour nos patients. 
 
+Chaque patient doit avoir un des 'statuts financiers' suivants: 
+
 # En forfait
 Le patient est en forfait. La mutuelle nous paiera un forfait mensuelle pour chaque patient
 
