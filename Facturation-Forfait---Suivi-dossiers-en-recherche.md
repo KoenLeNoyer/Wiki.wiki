@@ -1,6 +1,6 @@
-C'est important de garder un fichier avec les dossiers que tu ne sait pas toute suite résoudre. 
+C'est important de garder un fichier avec les dossiers que tu ne sais pas toute suite résoudre. 
 
-regardez: \ORGANE DE GESTION\Facturation des SOINS\FORFAIT\DOSSIERS A SUIVRE 2026.xlsx
+regardez: \ORGANE DE GESTION\Facturation des SOINS\FORFAIT\**DOSSIERS A SUIVRE 2026.xlsx**
 
 Par exemple
 * un dossier ou t'as demandé une correction à la mutuelle. 
@@ -13,6 +13,6 @@ Cela vous permet de **bien suivre les dossiers** qui clochent et évite qu'on le
 
 L'idée qu'on dossier va se régler elle même, ou qu'on tombera déçu plus tard est pas du bonne gestion. 
 
-** Suis les dossiers qui ne vont pas! **
+**Suis les dossiers qui ne vont pas! **
 
 Dans les périodes plus calme (été, Noel) vous pouvez aller regarder les anciens dossiers sur cette liste pour vérifier s'ils ont évolué ou pas. 
