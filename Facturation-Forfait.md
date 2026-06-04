@@ -9,12 +9,10 @@
 1. [[Dossiers à suivre|Facturation Forfait - Dossiers à suivre]]
 1. [[Vérifier montant mensuel Forfait|Facturation Forfait Vérifier montant mensuel Forfait]]
 1. [[Envoyer la facturation|Facturation Forfait - Envoyer la facturation]]
+1. [[Chiffres et comptabilité|Facturation Forfait - Chiffres et comptabilité]]
 
 ## Facturation refusée
 [[Renvoyez une facturation|Facturation forfait Renvoyez]]
 
-# Chiffres
-
 # Théorie
-
-[[Cas spéciaux du forfait]] (patients en institution ou hospitalisés)
+[[Cas spéciaux du forfait]] (patients en institution, hospitalisés, en prison, etc)
