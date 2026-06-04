@@ -20,7 +20,7 @@ Après la détention, nous ne recevons aucun message ni de la mutuelle, ni de la
 
 Nous pouvons potentiellement facturer les visites vers le SPF justice, mais aucune personne sait comment... _à rechercher_. 
 
-# partie à l'étranger
+# réside à l'étranger
 Les patients partie à l'étranger vont souvent apparaitre dans les NEO après un certain temps. La mutuelle va clôturer leur dossier. Une fois le dossier est clôturé, le flux de désabonnement ne marche plus via la eFacturation! Vous devez envoyer le désabonnement manuellement à la mutuelle. Si vous ne faites pas et les gens retournent en Belgique, rouvre leur mutuelle, ils seront encore inscrits au forfait!! 
 
 Souvent les gens continuent encore à visiter la Belgique (famille) ou parfois, ils résident même une partie de l'année encore en Belgique. S'ils ont plus une mutuelle en Belgique, ils seront dans le statut [Plein Prix]! ils doivent donc payer la consultation et demander le remboursement dans leur pays de résidence officiel. Dans certains pays cela fonctionne bien, pour des autres (notamment dehors EU) nous pouvons aussi considérer les gens comme [gratuit] dès que l'AS ou un soignant donne son accord. 
