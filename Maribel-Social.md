@@ -33,7 +33,7 @@ En automne, Maribel envoie une demande de rapport comprenant un questionnaire et
 - Si demandé : sélectionner que nous ne disposons pas d'organe de concertation / cocher "oui" pour dire que nous dépendons d'un "délégué syndical inter-centre"
 
 
-**remplit comme ça en 2026: **
+### Les 4 questions sur la representation syndicale: 
 
 <img width="475" height="390" alt="image" src="https://github.com/user-attachments/assets/c362df3c-76b4-49f7-ab3e-88025f7409fd" />
 la réponse juste est : Non, oui, oui, oui! 
@@ -42,7 +42,7 @@ la réponse juste est : Non, oui, oui, oui!
 
 <img width="789" height="166" alt="image" src="https://github.com/user-attachments/assets/96bd2a89-3bed-4356-8152-bfb4693facc1" />
 - inclure l'excel signé par le responsable/directeur (**pas **par tous les travailleurs).
-- ne inclure rien sous 'Annexe preuve de concertation'
+- ne inclure rien sous 'Annexe preuve de concertation', car nous n'avons pas une organe de concertation interne. 
 
 
 - Créer une nouvelle demande et compléter le formulaire (en 2023 -> oui à toute les questions)
