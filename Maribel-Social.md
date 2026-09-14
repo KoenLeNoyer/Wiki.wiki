@@ -32,6 +32,10 @@ En automne, Maribel envoie une demande de rapport comprenant un questionnaire et
 
 - Si demandé : sélectionner que nous ne disposons pas d'organe de concertation / cocher "oui" pour dire que nous dépendons d'un "délégué syndical inter-centre"
 
+remplit comme ça en 2026: 
+<img width="600" height="493" alt="image" src="https://github.com/user-attachments/assets/0d58024c-1400-48df-a159-60b908704be0" />
+
+
 - Créer une nouvelle demande et compléter le formulaire (en 2023 -> oui à toute les questions)
 
 - Imprimer l'aperçu des employés maribel en annexe du mail de maribel, le faire signer par les membres de l'OA et le joindre au formaulaire
