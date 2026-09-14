@@ -37,6 +37,8 @@ En automne, Maribel envoie une demande de rapport comprenant un questionnaire et
 
 <img width="600" height="493" alt="image" src="https://github.com/user-attachments/assets/0d58024c-1400-48df-a159-60b908704be0" />
 
+En bas il faut inclure l'excel signé par le responsable/directeur (**pas **par tous les travailleurs)
+<img width="789" height="166" alt="image" src="https://github.com/user-attachments/assets/96bd2a89-3bed-4356-8152-bfb4693facc1" />
 
 - Créer une nouvelle demande et compléter le formulaire (en 2023 -> oui à toute les questions)
 
