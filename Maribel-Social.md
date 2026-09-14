@@ -36,7 +36,9 @@ En automne, Maribel envoie une demande de rapport comprenant un questionnaire et
 **remplit comme ça en 2026: **
 
 <img width="600" height="493" alt="image" src="https://github.com/user-attachments/assets/0d58024c-1400-48df-a159-60b908704be0" />
+
 C'est pas juste! la réponse juste est : Non, oui, oui, oui! 
+
 
 
 <img width="789" height="166" alt="image" src="https://github.com/user-attachments/assets/96bd2a89-3bed-4356-8152-bfb4693facc1" />
