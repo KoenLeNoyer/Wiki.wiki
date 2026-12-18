@@ -65,7 +65,7 @@ __ACTION__:
 - **Accueil** : les patients payent le plein prix par Bancontact, mettez preuve de paiement sur feuille vert. 
 - **Soignants**: le médecin fait une attestation de soin
 
-## [gratuit]
+## [PRO DEO] (avant [gratuit])
 
 **Seulement avec l'accord de l'AS ou un soignant (après consultation)**
 
